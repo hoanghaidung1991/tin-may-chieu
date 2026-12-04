@@ -57,6 +57,22 @@ CATEGORY_RULES = [
     ("ra-mat", re.compile(r"announc|launch|unveil|debut|introduc|pre-?order|coming|teas|reveal|release|\bnew\b|\badds?\b|expands?|lineup|first|arriv|\bces\b|\bifa\b|ra mắt|công bố|trình làng|giới thiệu|sắp|mới", re.I)),
 ]
 
+# Loại máy chiếu (một tin có thể thuộc nhiều loại). Thứ tự = thứ tự hiển thị trong app.
+TYPES = {
+    "Siêu gần (UST)": r"ultra[- ]?short[- ]?throw|\bust\b|laser tv|siêu gần|cực gần|tia cực ngắn",
+    "Chiếu gần": r"(?<!ultra )(?<!ultra-)(?<!ultra)short[- ]?throw|chiếu gần|khoảng cách ngắn",
+    "Chiếu xa": r"long[- ]?throw|standard[- ]?throw|chiếu xa|ống kính zoom|lens shift",
+    "4K": r"\b4k\b|\buhd\b|2160p",
+    "8K": r"\b8k\b",
+    "Laser": r"laser|\brgb\b|tri-?laser",
+    "Mini / di động": r"portable|\bmini\b|\bpico\b|pocket|battery|outdoor|camping|di động|cầm tay|bỏ túi|nhỏ gọn|\bpin\b",
+    "Rạp gia đình": r"home (?:theater|theatre|cinema)|rạp (?:phim )?(?:tại|gia đình)|giải trí gia đình|phòng khách|living room",
+    "Gaming": r"gaming|gamer|\bgames?\b|1[24]0 ?hz|240 ?hz|input lag|low latency|chơi game",
+    "Văn phòng / giáo dục": r"business|office|classroom|education|school|meeting|conference|corporate|văn phòng|giáo dục|lớp học|trường học|hội nghị|doanh nghiệp",
+    "Trình chiếu lớn": r"lumens? (?:of|and)? ?\d{2},?\d{3}|\b\d{2},?\d{3}[- ]lumen|large venue|installation|projection mapping|planetari|sân khấu|sự kiện",
+}
+TYPE_RE = {k: re.compile(v, re.I) for k, v in TYPES.items()}
+
 NS = {
     "atom": "http://www.w3.org/2005/Atom",
     "media": "http://search.yahoo.com/mrss/",
@@ -145,6 +161,7 @@ def parse_feed(data: bytes, src: dict) -> list[dict]:
 def classify(item: dict) -> None:
     text = f"{item['title']} {item['summary']}"
     item["brands"] = [b for b, r in BRAND_RE.items() if r.search(text)]
+    item["types"] = [t for t, r in TYPE_RE.items() if r.search(text)]
     item["category"] = next((c for c, r in CATEGORY_RULES if r.search(item["title"])), "tin-khac")
 
 

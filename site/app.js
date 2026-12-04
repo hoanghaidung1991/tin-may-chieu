@@ -10,6 +10,9 @@ const CATS = [
   { id: 'saved', label: 'Đã lưu' },
 ];
 const CAT_BY_ID = Object.fromEntries(CATS.map(c => [c.id, c]));
+// Cùng thứ tự với TYPES trong scripts/fetch_news.py
+const TYPES = ['Siêu gần (UST)', 'Chiếu gần', 'Chiếu xa', '4K', '8K', 'Laser', 'Mini / di động',
+  'Rạp gia đình', 'Gaming', 'Văn phòng / giáo dục', 'Trình chiếu lớn'];
 const PAGE = 30;
 const STALE_MS = 30 * 60 * 1000;
 
@@ -22,7 +25,7 @@ const store = {
 const state = {
   items: [],
   updated: null,
-  filter: store.get('filter', { cat: '', brand: '', lang: '' }),
+  filter: { cat: '', brand: '', lang: '', type: '', ...store.get('filter', {}) },
   q: '',
   shown: PAGE,
   saved: store.get('saved', {}),           // id -> item
@@ -78,9 +81,10 @@ function pool() {
     : state.items;
 }
 
-function matches(it, { ignoreBrand = false, ignoreCat = false } = {}) {
+function matches(it, { ignoreBrand = false, ignoreCat = false, ignoreType = false } = {}) {
   const f = state.filter;
   if (!ignoreCat && f.cat && f.cat !== 'saved' && it.category !== f.cat) return false;
+  if (!ignoreType && f.type && !(it.types || []).includes(f.type)) return false;
   if (!ignoreBrand && f.brand && !(it.brands || []).includes(f.brand)) return false;
   if (f.lang && it.lang !== f.lang) return false;
   if (state.q) {
@@ -124,6 +128,14 @@ function renderChips() {
     return chip(c.label, state.filter.cat === c.id, () => setFilter({ cat: c.id }), count);
   }));
 
+  const tCounts = {};
+  for (const it of pool()) if (matches(it, { ignoreType: true })) for (const t of it.types || []) tCounts[t] = (tCounts[t] || 0) + 1;
+  const types = TYPES.filter(t => tCounts[t] || state.filter.type === t);
+  $('#types').replaceChildren(
+    chip('Mọi loại máy', !state.filter.type, () => setFilter({ type: '' })),
+    ...types.map(t => chip(t, state.filter.type === t, () => setFilter({ type: state.filter.type === t ? '' : t }), tCounts[t] || 0)),
+  );
+
   const counts = {};
   for (const it of pool()) if (matches(it, { ignoreBrand: true })) for (const b of it.brands || []) counts[b] = (counts[b] || 0) + 1;
   if (state.filter.brand && !counts[state.filter.brand]) counts[state.filter.brand] = 0;
@@ -161,9 +173,9 @@ function card(it) {
     img.decoding = 'async';
     img.referrerPolicy = 'no-referrer';
     img.alt = '';
-    img.onload = () => { thumb.style.backgroundImage = `url("${encodeURI(it.image).replace(/"/g, '%22')}")`; };
-    img.onerror = setPlaceholder;
+    img.onerror = () => { img.remove(); setPlaceholder(); };
     img.src = it.image;
+    thumb.append(img);
   } else {
     setPlaceholder();
   }
@@ -182,7 +194,7 @@ function card(it) {
   t.title = fmtDate(it.published);
   node.querySelector('.title').textContent = it.title;
   node.querySelector('.summary').textContent = it.summary || '';
-  node.querySelector('.tags').textContent = [...(it.brands || []), it.lang === 'vi' ? 'Tiếng Việt' : 'English'].join(' · ');
+  node.querySelector('.tags').textContent = [...(it.brands || []), ...(it.types || []), it.lang === 'vi' ? 'Tiếng Việt' : 'English'].join(' · ');
 
   const tr = node.querySelector('.translate');
   if (it.lang === 'vi') tr.remove();
