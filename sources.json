@@ -1,0 +1,54 @@
+{
+  "_ghi_chu": "Danh sách nguồn tin. Thêm/bớt nguồn ở đây. lang: en hoặc vi. require_keyword: true = chỉ giữ bài có chữ projector/máy chiếu. exclude_title_regex: tiêu đề khớp mẫu này sẽ bị bỏ.",
+  "max_age_days": 45,
+  "max_items": 400,
+  "sources": [
+    {
+      "name": "Google News – Máy chiếu ra mắt",
+      "lang": "en",
+      "url": "https://news.google.com/rss/search?q=projector+(announces+OR+launches+OR+unveils+OR+debuts+OR+%22pre-order%22+OR+%22coming+soon%22)+when:30d&hl=en-US&gl=US&ceid=US:en",
+      "require_keyword": true
+    },
+    {
+      "name": "Google News – Các hãng máy chiếu",
+      "lang": "en",
+      "url": "https://news.google.com/rss/search?q=(Epson+OR+BenQ+OR+XGIMI+OR+Hisense+OR+Dangbei+OR+Optoma+OR+ViewSonic+OR+JVC+OR+Valerion+OR+Formovie+OR+AWOL+OR+Yaber+OR+Samsung+Freestyle+OR+LG+CineBeam)+projector+when:30d&hl=en-US&gl=US&ceid=US:en",
+      "require_keyword": true
+    },
+    {
+      "name": "Google News – ProjectorCentral",
+      "lang": "en",
+      "url": "https://news.google.com/rss/search?q=site:projectorcentral.com+(announces+OR+launches+OR+unveils+OR+review+OR+new+OR+debuts)+when:30d&hl=en-US&gl=US&ceid=US:en",
+      "require_keyword": false
+    },
+    {
+      "name": "Google News – Máy chiếu (tiếng Việt)",
+      "lang": "vi",
+      "url": "https://news.google.com/rss/search?q=%22m%C3%A1y+chi%E1%BA%BFu%22+when:30d&hl=vi&gl=VN&ceid=VN:vi",
+      "require_keyword": true
+    },
+    {
+      "name": "Google News – Hãng máy chiếu (tiếng Việt)",
+      "lang": "vi",
+      "url": "https://news.google.com/rss/search?q=m%C3%A1y+chi%E1%BA%BFu+(XGIMI+OR+Epson+OR+BenQ+OR+Samsung+OR+LG+OR+Xiaomi+OR+TCL+OR+Wanbo+OR+Hisense+OR+Dangbei+OR+ViewSonic+OR+Optoma+OR+Sony)&hl=vi&gl=VN&ceid=VN:vi",
+      "require_keyword": true
+    },
+    {
+      "name": "TechRadar – Projectors",
+      "lang": "en",
+      "url": "https://www.techradar.com/feeds/tag/projectors",
+      "require_keyword": false
+    },
+    {
+      "name": "Digital Trends – Home Theater",
+      "lang": "en",
+      "url": "https://www.digitaltrends.com/home-theater/feed/",
+      "require_keyword": true
+    }
+  ],
+  "exclude_title_regex": "comparison|compared to the competition|where to repair|authorized retailers|buy .* online|e-z quotes|calculator|popcorn|^top \\d+ |best selling .* under",
+  "min_title_words": 5,
+  "max_age_days_by_lang": {
+    "vi": 120
+  }
+}

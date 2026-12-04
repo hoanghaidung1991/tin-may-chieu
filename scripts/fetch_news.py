@@ -1,0 +1,219 @@
+"""Gom tin máy chiếu từ các nguồn RSS trong sources.json -> site/data/feed.json.
+
+Chỉ dùng thư viện chuẩn của Python 3.9+. Chạy: python scripts/fetch_news.py
+"""
+from __future__ import annotations
+
+import email.utils
+import hashlib
+import html
+import json
+import re
+import sys
+import time
+import urllib.request
+import xml.etree.ElementTree as ET
+from datetime import datetime, timedelta, timezone
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+SOURCES = ROOT / "sources.json"
+OUT = ROOT / "site" / "data" / "feed.json"
+UA = "Mozilla/5.0 (Linux; Android 14) ProjectorNews/1.0"
+
+BRANDS = {
+    "Epson": r"epson",
+    "BenQ": r"benq",
+    "XGIMI": r"xgimi",
+    "Hisense": r"hisense",
+    "Dangbei": r"dangbei",
+    "Optoma": r"optoma",
+    "ViewSonic": r"viewsonic",
+    "Sony": r"sony",
+    "JVC": r"\bjvc\b",
+    "LG": r"\blg\b|cinebeam",
+    "Samsung": r"samsung|freestyle",
+    "Valerion": r"valerion",
+    "Formovie": r"formovie|fengmi",
+    "AWOL": r"\bawol\b",
+    "Yaber": r"yaber",
+    "Anker Nebula": r"nebula|anker",
+    "Acer": r"\bacer\b",
+    "Panasonic": r"panasonic",
+    "Christie": r"christie",
+    "Barco": r"barco",
+    "NEC/Sharp": r"\bnec\b|sharp",
+    "Xiaomi": r"xiaomi|wanbo",
+    "TCL": r"\btcl\b",
+    "Philips": r"philips",
+}
+BRAND_RE = {k: re.compile(v, re.I) for k, v in BRANDS.items()}
+
+KEYWORD_RE = re.compile(r"projector|beamer|máy chiếu|laser tv|\bust\b|home cinema", re.I)
+CATEGORY_RULES = [
+    ("khuyen-mai", re.compile(r"\bdeals?\b|\bsale\b|discount|price drop|black friday|cyber monday|prime day|\d+% off|\$\d+ off|lowest price|giảm giá|khuyến mãi|ưu đãi", re.I)),
+    ("tu-van", re.compile(r"\bbest\b|buying guide|top \d+|how to choose|readers' choice|\bawards?\b|nên mua|tư vấn|chọn mua|cách chọn", re.I)),
+    ("danh-gia", re.compile(r"\breview\b|hands[- ]on|\btested\b|\bvs\.?\b|compared|first look|đánh giá|trải nghiệm|so sánh", re.I)),
+    ("ra-mat", re.compile(r"announc|launch|unveil|debut|introduc|pre-?order|coming|teas|reveal|release|\bnew\b|\badds?\b|expands?|lineup|first|arriv|\bces\b|\bifa\b|ra mắt|công bố|trình làng|giới thiệu|sắp|mới", re.I)),
+]
+
+NS = {
+    "atom": "http://www.w3.org/2005/Atom",
+    "media": "http://search.yahoo.com/mrss/",
+    "content": "http://purl.org/rss/1.0/modules/content/",
+}
+
+
+def fetch(url: str) -> bytes:
+    req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept": "application/rss+xml, application/xml, text/xml, */*"})
+    with urllib.request.urlopen(req, timeout=30) as r:
+        return r.read()
+
+
+def clean_text(s: str | None, limit: int = 300) -> str:
+    if not s:
+        return ""
+    s = re.sub(r"<[^>]+>", " ", s)
+    s = html.unescape(s)
+    s = re.sub(r"\s+", " ", s).strip()
+    return s if len(s) <= limit else s[: limit - 1].rsplit(" ", 1)[0] + "…"
+
+
+def parse_date(s: str | None) -> datetime | None:
+    if not s:
+        return None
+    s = s.strip()
+    try:
+        d = email.utils.parsedate_to_datetime(s)
+    except (TypeError, ValueError):
+        try:
+            d = datetime.fromisoformat(s.replace("Z", "+00:00"))
+        except ValueError:
+            return None
+    if d.tzinfo is None:
+        d = d.replace(tzinfo=timezone.utc)
+    return d.astimezone(timezone.utc)
+
+
+def find_image(el: ET.Element, raw_desc: str) -> str:
+    for tag in ("media:content", "media:thumbnail"):
+        for m in el.findall(tag, NS):
+            url = m.get("url", "")
+            if url and (m.get("medium") in (None, "image") or re.search(r"\.(jpe?g|png|webp)", url, re.I)):
+                return url
+    enc = el.find("enclosure")
+    if enc is not None and (enc.get("type", "").startswith("image") or re.search(r"\.(jpe?g|png|webp)", enc.get("url", ""), re.I)):
+        return enc.get("url", "")
+    m = re.search(r'<img[^>]+src="([^"]+)"', raw_desc or "")
+    return html.unescape(m.group(1)) if m else ""
+
+
+def parse_feed(data: bytes, src: dict) -> list[dict]:
+    root = ET.fromstring(data)
+    items = root.findall(".//item") or root.findall(".//atom:entry", NS)
+    out = []
+    for el in items:
+        title = el.findtext("title") or el.findtext("atom:title", namespaces=NS) or ""
+        link = el.findtext("link") or ""
+        if not link:
+            a = el.find("atom:link", NS)
+            link = a.get("href", "") if a is not None else ""
+        raw_desc = el.findtext("description") or el.findtext("atom:summary", namespaces=NS) or el.findtext("content:encoded", namespaces=NS) or ""
+        date = parse_date(el.findtext("pubDate") or el.findtext("atom:updated", namespaces=NS) or el.findtext("atom:published", namespaces=NS))
+        source_el = el.find("source")
+        site = (source_el.text or "").strip() if source_el is not None else ""
+        title = clean_text(title, 220)
+        if site and title.endswith(" - " + site):
+            title = title[: -len(site) - 3].strip()
+        desc = clean_text(raw_desc)
+        # Google News chỉ lặp lại tiêu đề trong mô tả -> bỏ
+        if "news.google.com" in src["url"] or desc.startswith(title[:40]):
+            desc = ""
+        out.append({
+            "title": title,
+            "link": link.strip(),
+            "summary": desc,
+            "image": find_image(el, raw_desc),
+            "site": site or src["name"].split(" – ")[0],
+            "published": date.isoformat() if date else None,
+            "lang": src.get("lang", "en"),
+            "_require": src.get("require_keyword", True),
+        })
+    return out
+
+
+def classify(item: dict) -> None:
+    text = f"{item['title']} {item['summary']}"
+    item["brands"] = [b for b, r in BRAND_RE.items() if r.search(text)]
+    item["category"] = next((c for c, r in CATEGORY_RULES if r.search(item["title"])), "tin-khac")
+
+
+def norm_key(title: str) -> str:
+    t = re.sub(r"[^\w]+", " ", title.lower()).strip()
+    return hashlib.sha1(t[:90].encode()).hexdigest()[:16]
+
+
+def main() -> int:
+    cfg = json.loads(SOURCES.read_text(encoding="utf-8"))
+    now = datetime.now(timezone.utc)
+    cutoff = now - timedelta(days=cfg.get("max_age_days", 45))
+    exclude = re.compile(cfg.get("exclude_title_regex") or r"(?!x)x", re.I)
+    min_words = cfg.get("min_title_words", 0)
+    lang_cutoff = {k: now - timedelta(days=v) for k, v in cfg.get("max_age_days_by_lang", {}).items()}
+
+    merged: dict[str, dict] = {}
+    if OUT.exists():
+        try:
+            for it in json.loads(OUT.read_text(encoding="utf-8")).get("items", []):
+                merged[it["id"]] = it
+        except (ValueError, KeyError):
+            pass
+
+    status = []
+    for n, src in enumerate(cfg["sources"]):
+        if n:
+            time.sleep(2)  # tránh bị Google News chặn (HTTP 429)
+        try:
+            items = parse_feed(fetch(src["url"]), src)
+            kept = 0
+            for it in items:
+                need = it.pop("_require")
+                if not it["title"] or not it["link"]:
+                    continue
+                if exclude.search(it["title"]) or len(it["title"].split()) < min_words:
+                    continue
+                if need and not KEYWORD_RE.search(it["title"] + " " + it["summary"]):
+                    continue
+                classify(it)
+                it["id"] = norm_key(it["title"])
+                it.setdefault("published", None)
+                it["published"] = it["published"] or now.isoformat()
+                old = merged.get(it["id"])
+                if old:
+                    if not old.get("image") and it["image"]:
+                        old["image"] = it["image"]
+                    continue
+                merged[it["id"]] = it
+                kept += 1
+            status.append({"name": src["name"], "ok": True, "new": kept})
+            print(f"OK   {src['name']}: {len(items)} bài, {kept} mới")
+        except Exception as e:  # một nguồn lỗi không làm hỏng cả bản tin
+            status.append({"name": src["name"], "ok": False, "error": str(e)[:120]})
+            print(f"LỖI {src['name']}: {e}", file=sys.stderr)
+
+    items = [i for i in merged.values()
+             if datetime.fromisoformat(i["published"]) >= lang_cutoff.get(i.get("lang"), cutoff)
+             and not exclude.search(i["title"]) and len(i["title"].split()) >= min_words]
+    for i in items:
+        classify(i)
+    items.sort(key=lambda i: i["published"], reverse=True)
+    items = items[: cfg.get("max_items", 400)]
+
+    OUT.parent.mkdir(parents=True, exist_ok=True)
+    OUT.write_text(json.dumps({"updated": now.isoformat(), "sources": status, "items": items}, ensure_ascii=False, indent=1), encoding="utf-8")
+    print(f"Đã ghi {len(items)} bài vào {OUT.relative_to(ROOT)}")
+    return 0 if any(s["ok"] for s in status) else 1
+
+
+if __name__ == "__main__":
+    sys.exit(main())
