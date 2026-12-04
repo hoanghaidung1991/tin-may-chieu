@@ -1,8 +1,29 @@
 {
-  "_ghi_chu": "Danh sách nguồn tin. Thêm/bớt nguồn ở đây. lang: en hoặc vi. require_keyword: true = chỉ giữ bài có chữ projector/máy chiếu. exclude_title_regex: tiêu đề khớp mẫu này sẽ bị bỏ.",
+  "_ghi_chu": "Danh sách nguồn tin. Thêm/bớt nguồn ở đây. lang: en hoặc vi. require_keyword: true = chỉ giữ bài có chữ projector/máy chiếu. exclude_title_regex: tiêu đề khớp mẫu này sẽ bị bỏ. official: true = nguồn chính thức của hãng (nhãn 'Từ hãng').",
   "max_age_days": 45,
   "max_items": 400,
   "sources": [
+    {
+      "name": "Website chính thức của hãng (Việt Nam)",
+      "lang": "vi",
+      "official": true,
+      "require_keyword": true,
+      "url": "https://news.google.com/rss/search?q=m%C3%A1y+chi%E1%BA%BFu+%28site%3Aepson.com.vn+OR+site%3Abenq.com+OR+site%3Aviewsonic.com+OR+site%3Aoptoma.com+OR+site%3Axgimi.com+OR+site%3Asony.com.vn+OR+site%3Alg.com+OR+site%3Asamsung.com+OR+site%3Apanasonic.com%29+when%3A120d&hl=vi&gl=VN&ceid=VN:vi"
+    },
+    {
+      "name": "Website chính thức của hãng",
+      "lang": "en",
+      "official": true,
+      "require_keyword": true,
+      "url": "https://news.google.com/rss/search?q=projector+%28site%3Aepson.com+OR+site%3Anews.epson.com+OR+site%3Abenq.com+OR+site%3Aoptoma.com+OR+site%3Aviewsonic.com+OR+site%3Axgimi.com+OR+site%3Adangbei.com+OR+site%3Aawolvision.com+OR+site%3Avalerion.com+OR+site%3Ahisense-usa.com+OR+site%3Ajvc.com+OR+site%3Asony.com+OR+site%3Anews.samsung.com+OR+site%3Alg.com+OR+site%3Apanasonic.com+OR+site%3Ajmgo.com+OR+site%3Aformovie.com+OR+site%3Aseenebula.com%29+when%3A45d&hl=en-US&gl=US&ceid=US:en"
+    },
+    {
+      "name": "Thông cáo báo chí của hãng",
+      "lang": "en",
+      "official": true,
+      "require_keyword": "brand",
+      "url": "https://news.google.com/rss/search?q=projector+%28site%3Aprnewswire.com+OR+site%3Abusinesswire.com+OR+site%3Aglobenewswire.com+OR+site%3Aprweb.com+OR+site%3Aaccessnewswire.com%29+when%3A45d&hl=en-US&gl=US&ceid=US:en"
+    },
     {
       "name": "Google News – Máy chiếu ra mắt",
       "lang": "en",
@@ -34,6 +55,24 @@
       "require_keyword": true
     },
     {
+      "name": "Google News – Đánh giá máy chiếu",
+      "lang": "en",
+      "url": "https://news.google.com/rss/search?q=projector+(review+OR+%22hands-on%22+OR+tested+OR+vs)+when:30d&hl=en-US&gl=US&ceid=US:en",
+      "require_keyword": true
+    },
+    {
+      "name": "Google News – Khuyến mãi máy chiếu",
+      "lang": "en",
+      "url": "https://news.google.com/rss/search?q=projector+(deal+OR+sale+OR+discount+OR+%22price+drop%22)+when:14d&hl=en-US&gl=US&ceid=US:en",
+      "require_keyword": true
+    },
+    {
+      "name": "Google News – Đánh giá & giá máy chiếu (tiếng Việt)",
+      "lang": "vi",
+      "url": "https://news.google.com/rss/search?q=m%C3%A1y+chi%E1%BA%BFu+(%C4%91%C3%A1nh+gi%C3%A1+OR+tr%E1%BA%A3i+nghi%E1%BB%87m+OR+gi%E1%BA%A3m+gi%C3%A1+OR+khuy%E1%BA%BFn+m%C3%A3i+OR+n%C3%AAn+mua)&hl=vi&gl=VN&ceid=VN:vi",
+      "require_keyword": true
+    },
+    {
       "name": "TechRadar – Projectors",
       "lang": "en",
       "url": "https://www.techradar.com/feeds/tag/projectors",
@@ -46,7 +85,7 @@
       "require_keyword": true
     }
   ],
-  "exclude_title_regex": "comparison|compared to the competition|where to repair|authorized retailers|buy .* online|e-z quotes|calculator|popcorn|^top \\d+ |best selling .* under",
+  "exclude_title_regex": "comparison|compared to the competition|where to repair|authorized retailers|buy .* online|e-z quotes|calculator|popcorn|^top \\d+ |best selling .* under|support|hỗ trợ|hướng dẫn sử dụng|manual|driver|warranty|bảo hành|cart\b|accessor|phụ kiện|replacement lamp|bóng đèn",
   "min_title_words": 5,
   "max_age_days_by_lang": {
     "vi": 120

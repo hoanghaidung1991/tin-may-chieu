@@ -157,5 +157,55 @@ main { padding: 14px 12px calc(env(safe-area-inset-bottom) + 24px); max-width: 1
   margin-bottom: 12px; padding: 10px 14px; border-radius: 10px; font-size: .88rem;
   background: color-mix(in srgb, var(--accent) 15%, var(--surface)); border: 1px solid color-mix(in srgb, var(--accent) 40%, transparent);
 }
+/* ---------- Thanh chuyển chế độ (dưới cùng) ---------- */
+body { padding-bottom: calc(env(safe-area-inset-bottom) + 64px); }
+.tabbar {
+  position: fixed; left: 0; right: 0; bottom: 0; z-index: 20;
+  display: flex; justify-content: center; gap: 4px;
+  background: var(--surface); border-top: 1px solid var(--line);
+  padding: 6px 8px calc(env(safe-area-inset-bottom) + 6px);
+}
+.tab {
+  flex: 1; max-width: 220px; display: flex; flex-direction: column; align-items: center; gap: 2px;
+  border: 0; background: transparent; color: var(--muted); font-size: .76rem; padding: 4px 0; border-radius: 12px; cursor: pointer;
+}
+.tab[aria-pressed="true"] { color: var(--accent); font-weight: 700; }
+.tab[aria-pressed="true"] svg { background: color-mix(in srgb, var(--accent) 16%, transparent); border-radius: 999px; padding: 2px 14px; box-sizing: content-box; }
+.filters.selects { gap: 8px; padding-top: 2px; }
+.filters.selects select { flex: 1; height: 34px; font-size: .85rem; }
+
+/* ---------- Thẻ sản phẩm ---------- */
+.product {
+  display: grid; grid-template-columns: 112px 1fr; gap: 12px;
+  background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 12px;
+}
+@media (min-width: 640px) { .product { grid-template-columns: 1fr; } .p-img { aspect-ratio: auto; height: 150px; } }
+.p-img { background: #fff; border-radius: 10px; display: grid; place-items: center; overflow: hidden; aspect-ratio: 1; }
+.p-img img { width: 100%; height: 100%; object-fit: contain; }
+.p-body { min-width: 0; display: flex; flex-direction: column; gap: 6px; }
+.p-brand { font-size: .74rem; font-weight: 700; color: var(--muted); text-transform: uppercase; letter-spacing: .04em; }
+.p-name { margin: 0; font-size: .95rem; line-height: 1.35; font-weight: 650;
+  display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
+.p-specs { display: flex; flex-wrap: wrap; gap: 4px; }
+.p-specs span { font-size: .72rem; padding: 2px 7px; border-radius: 6px; background: var(--chip); color: var(--text); }
+.p-specs .seg { background: color-mix(in srgb, var(--c-tu-van) 16%, transparent); color: var(--c-tu-van); font-weight: 600; }
+.p-price { display: flex; align-items: baseline; gap: 8px; flex-wrap: wrap; }
+.p-price b { color: var(--c-khuyen-mai); font-size: 1.08rem; }
+.p-price s { color: var(--muted); font-size: .8rem; }
+.p-price .off { font-size: .72rem; font-weight: 700; color: #fff; background: var(--c-khuyen-mai); padding: 1px 6px; border-radius: 6px; }
+.p-price .off:empty, .p-price s:empty { display: none; }
+.p-offers { list-style: none; margin: 0; padding: 0; border-top: 1px dashed var(--line); }
+.p-offers a {
+  display: flex; justify-content: space-between; align-items: center; gap: 8px;
+  padding: 7px 0; color: inherit; text-decoration: none; font-size: .84rem; border-bottom: 1px dashed var(--line);
+}
+.p-offers li:last-child a { border-bottom: 0; }
+.p-offers .shop { font-weight: 600; }
+.p-offers .shop small { font-weight: 400; color: var(--muted); }
+.p-offers .pr { white-space: nowrap; }
+.p-offers .pr::after { content: " ›"; color: var(--muted); }
+.p-offers .best .pr { color: var(--c-khuyen-mai); font-weight: 700; }
+.official { color: var(--accent); font-weight: 700; }
+
 .empty { text-align: center; color: var(--muted); padding: 48px 0; }
 .more { display: block; margin: 18px auto 0; padding: 10px 22px; border-radius: 999px; border: 1px solid var(--line); background: var(--surface); cursor: pointer; }

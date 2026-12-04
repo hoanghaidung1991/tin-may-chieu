@@ -29,11 +29,15 @@ jobs:
       - name: Gom tin
         run: python scripts/fetch_news.py
 
-      - name: Lưu feed.json vào repo (giữ lịch sử tin)
+      - name: Lấy danh sách máy đang bán (mỗi ngày một lần)
+        run: python scripts/fetch_catalog.py
+        continue-on-error: true   # shop lỗi thì vẫn đăng bản tin bình thường
+
+      - name: Lưu dữ liệu vào repo (giữ lịch sử)
         run: |
           git config user.name "news-bot"
           git config user.email "news-bot@users.noreply.github.com"
-          git add site/data/feed.json
+          git add site/data/feed.json site/data/catalog.json
           git diff --cached --quiet || (git commit -m "Cập nhật bản tin" && git push)
 
       - uses: actions/configure-pages@v5

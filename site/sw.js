@@ -1,5 +1,5 @@
 // Service worker: giữ giao diện và bản tin gần nhất để mở được khi không có mạng.
-const VERSION = 'v2';
+const VERSION = 'v3';
 const SHELL = `shell-${VERSION}`;
 const DATA = 'data';
 const SHELL_FILES = ['./', 'index.html', 'style.css', 'app.js', 'manifest.webmanifest', 'icons/icon-192.png', 'icons/icon-512.png'];
@@ -20,16 +20,18 @@ self.addEventListener('fetch', e => {
   const url = new URL(e.request.url);
   if (e.request.method !== 'GET' || url.origin !== location.origin) return;
 
-  // Bản tin: ưu tiên mạng, mất mạng thì dùng bản đã lưu.
-  if (url.pathname.endsWith('/data/feed.json')) {
+  // Dữ liệu (bản tin, danh sách máy): ưu tiên mạng, mất mạng thì dùng bản đã lưu.
+  const dataFile = url.pathname.match(/\/data\/(\w+)\.json$/);
+  if (dataFile) {
+    const key = dataFile[1];
     e.respondWith((async () => {
       const cache = await caches.open(DATA);
       try {
         const res = await fetch(e.request);
-        if (res.ok) await cache.put('feed', res.clone());
+        if (res.ok) await cache.put(key, res.clone());
         return res;
       } catch {
-        const cached = await cache.match('feed');
+        const cached = await cache.match(key);
         if (!cached) throw new Error('offline');
         const headers = new Headers(cached.headers);
         headers.set('x-from-cache', '1');

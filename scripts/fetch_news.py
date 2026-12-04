@@ -43,11 +43,22 @@ BRANDS = {
     "Christie": r"christie",
     "Barco": r"barco",
     "NEC/Sharp": r"\bnec\b|sharp",
-    "Xiaomi": r"xiaomi|wanbo",
+    "Xiaomi": r"xiaomi|redmi",
+    "Wanbo": r"wanbo",
+    "Beecube": r"beecube",
     "TCL": r"\btcl\b",
     "Philips": r"philips",
+    "JMGO": r"jmgo",
+    "Aurzen": r"aurzen",
+    "Vivitek": r"vivitek",
+    "Vimgo": r"vimgo",
+    "Eroc": r"\beroc\b",
+    "SIM2": r"\bsim2\b",
 }
 BRAND_RE = {k: re.compile(v, re.I) for k, v in BRANDS.items()}
+# Hãng chủ yếu làm máy chiếu: nhắc tên là đủ biết tin liên quan (không gồm các tập đoàn đa ngành như Sony, LG…)
+PROJECTOR_FOCUSED = ["Epson", "BenQ", "XGIMI", "Dangbei", "Optoma", "ViewSonic", "Valerion", "Formovie", "AWOL",
+                     "Yaber", "Anker Nebula", "Christie", "Barco", "JMGO", "Aurzen", "Vivitek", "Vimgo", "Eroc", "SIM2"]
 
 KEYWORD_RE = re.compile(r"projector|beamer|máy chiếu|laser tv|\bust\b|home cinema", re.I)
 CATEGORY_RULES = [
@@ -154,6 +165,7 @@ def parse_feed(data: bytes, src: dict) -> list[dict]:
             "published": date.isoformat() if date else None,
             "lang": src.get("lang", "en"),
             "_require": src.get("require_keyword", True),
+            "official": bool(src.get("official")),
         })
     return out
 
@@ -199,7 +211,13 @@ def main() -> int:
                     continue
                 if exclude.search(it["title"]) or len(it["title"].split()) < min_words:
                     continue
-                if need and not KEYWORD_RE.search(it["title"] + " " + it["summary"]):
+                text = it["title"] + " " + it["summary"]
+                # require_keyword: true = phải có chữ "máy chiếu/projector";
+                # "brand" = có chữ đó HOẶC tên một hãng máy chiếu (dùng cho thông cáo báo chí)
+                if need == "brand":
+                    if not (KEYWORD_RE.search(text) or any(BRAND_RE[b].search(text) for b in PROJECTOR_FOCUSED)):
+                        continue
+                elif need and not KEYWORD_RE.search(text):
                     continue
                 classify(it)
                 it["id"] = norm_key(it["title"])
@@ -209,6 +227,8 @@ def main() -> int:
                 if old:
                     if not old.get("image") and it["image"]:
                         old["image"] = it["image"]
+                    if it["official"]:
+                        old["official"] = True
                     continue
                 merged[it["id"]] = it
                 kept += 1
