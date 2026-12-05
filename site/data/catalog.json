@@ -1,15 +1,17 @@
 {
- "updated": "2026-12-04T20:46:23.079451+00:00",
+ "updated": "2026-12-05T19:00:46.875882+00:00",
  "shops": [
   {
    "name": "FPT Shop",
-   "ok": true,
+   "ok": false,
+   "error": "HTTP Error 403: Forbidden",
    "count": 24
   },
   {
    "name": "Phong Vũ",
-   "ok": true,
-   "count": 80
+   "ok": false,
+   "error": "HTTP Error 403: Forbidden",
+   "count": 40
   },
   {
    "name": "HDradio",
@@ -18,31 +20,6 @@
   }
  ],
  "products": [
-  {
-   "key": "apollo:tv",
-   "name": "Máy chiếu Mini Led TV Apollo – 11 (Trắng)",
-   "brand": "Apollo",
-   "image": "https://lh3.googleusercontent.com/IIIKYcs311nYC8gl2mr605L8K7ZEdGc-TFyH5W3IdyfWI5xj7CMsv4sZar7I24Q02PTlT-Yyfa9Bq2A1HaR7ByuvGFbNgt87",
-   "offers": [
-    {
-     "shop": "Phong Vũ",
-     "url": "https://phongvu.vn/may-chieu-mini-led-tv-apollo-11-trang--s210602351",
-     "price": 8789000,
-     "old_price": null,
-     "in_stock": false,
-     "name": "Máy chiếu Mini Led TV Apollo – 11 (Trắng)"
-    }
-   ],
-   "resolution": "",
-   "lumens": null,
-   "lumen_unit": "",
-   "types": [
-    "Mini / di động"
-   ],
-   "min_price": 8789000,
-   "in_stock": false,
-   "segment": "Gia đình / giải trí"
-  },
   {
    "key": "beecube:x1 gen 3",
    "name": "Beecube X1 Gen 3/HD 720p/250 ANSI/Android",
@@ -2196,31 +2173,6 @@
    "segment": "Gia đình / giải trí"
   },
   {
-   "key": "khac:vankyo leisure 470",
-   "name": "Máy chiếu Mini VANKYO Leisure 470",
-   "brand": "Khác",
-   "image": "https://lh3.googleusercontent.com/wP3SxQgBdrqK4bMjtLJHmNF0ydDfoFtikZU8bbZJg-7Q45hwZtCBpVzuIvimVwHoqkafqa-krU00wslTkg",
-   "offers": [
-    {
-     "shop": "Phong Vũ",
-     "url": "https://phongvu.vn/may-chieu-mini-vankyo-leisure-470--s201101070",
-     "price": 4829000,
-     "old_price": null,
-     "in_stock": false,
-     "name": "Máy chiếu Mini VANKYO Leisure 470"
-    }
-   ],
-   "resolution": "",
-   "lumens": null,
-   "lumen_unit": "",
-   "types": [
-    "Mini / di động"
-   ],
-   "min_price": 4829000,
-   "in_stock": false,
-   "segment": "Gia đình / giải trí"
-  },
-  {
    "key": "lg:hu710pb",
    "name": "Máy chiếu 4K LG HU710PB, 500 ANSI Lumens, 4K UHD (3840 x 2160) 50-120 inch, Tay cầm 360 độ, HDMI, USB, Bluetooth, Wifi, AirPlay",
    "brand": "LG",
@@ -2616,6 +2568,31 @@
    ],
    "min_price": 148990000,
    "in_stock": true,
+   "segment": "Gia đình / giải trí"
+  },
+  {
+   "key": "led:tv apollo",
+   "name": "Máy chiếu Mini Led TV Apollo – 11 (Trắng)",
+   "brand": "Led",
+   "image": "https://lh3.googleusercontent.com/IIIKYcs311nYC8gl2mr605L8K7ZEdGc-TFyH5W3IdyfWI5xj7CMsv4sZar7I24Q02PTlT-Yyfa9Bq2A1HaR7ByuvGFbNgt87",
+   "offers": [
+    {
+     "shop": "Phong Vũ",
+     "url": "https://phongvu.vn/may-chieu-mini-led-tv-apollo-11-trang--s210602351",
+     "price": 8789000,
+     "old_price": null,
+     "in_stock": false,
+     "name": "Máy chiếu Mini Led TV Apollo – 11 (Trắng)"
+    }
+   ],
+   "resolution": "",
+   "lumens": null,
+   "lumen_unit": "",
+   "types": [
+    "Mini / di động"
+   ],
+   "min_price": 8789000,
+   "in_stock": false,
    "segment": "Gia đình / giải trí"
   },
   {
@@ -3729,6 +3706,31 @@
    "segment": "Chuyên nghiệp / sự kiện"
   },
   {
+   "key": "vankyo:leisure 470",
+   "name": "Máy chiếu Mini VANKYO Leisure 470",
+   "brand": "VANKYO",
+   "image": "https://lh3.googleusercontent.com/wP3SxQgBdrqK4bMjtLJHmNF0ydDfoFtikZU8bbZJg-7Q45hwZtCBpVzuIvimVwHoqkafqa-krU00wslTkg",
+   "offers": [
+    {
+     "shop": "Phong Vũ",
+     "url": "https://phongvu.vn/may-chieu-mini-vankyo-leisure-470--s201101070",
+     "price": 4829000,
+     "old_price": null,
+     "in_stock": false,
+     "name": "Máy chiếu Mini VANKYO Leisure 470"
+    }
+   ],
+   "resolution": "",
+   "lumens": null,
+   "lumen_unit": "",
+   "types": [
+    "Mini / di động"
+   ],
+   "min_price": 4829000,
+   "in_stock": false,
+   "segment": "Gia đình / giải trí"
+  },
+  {
    "key": "viewsonic:pa503xb do sang 3800 lumens",
    "name": "Máy chiếu Viewsonic PA503XB Độ sáng 3800 Lumens, XGA (1024x768)",
    "brand": "ViewSonic",
@@ -4100,7 +4102,7 @@
   },
   {
    "key": "viewsonic:doanh nghiep",
-   "name": "Máy chiếu Laser doanh nghiệp/giáo dục ViewSonic LS630HD (DLP/ Full HD 1080p/ 4000 ANSI Lumen)",
+   "name": "Máy chiếu Laser doanh nghiệp/giáo dục ViewSonic LS630W (DLP/ WXGA/ 4500 ANSI Lumen)",
    "brand": "ViewSonic",
    "image": "https://lh3.googleusercontent.com/gKgwHAi2-IB35jWx0cgcb0cV7uvs2De7AjkG81_kSwouSkwdiQOq2XLVlA668XCPubpkHIuwAK7uCwTp9Yjuf9NLO2oOuzYw",
    "offers": [
@@ -4128,6 +4130,7 @@
     "Laser",
     "Văn phòng / giáo dục"
    ],
+   "name_long": "Máy chiếu Laser doanh nghiệp/giáo dục ViewSonic LS630HD (DLP/ Full HD 1080p/ 4000 ANSI Lumen)",
    "min_price": 27500000,
    "in_stock": false,
    "segment": "Văn phòng / giáo dục"
