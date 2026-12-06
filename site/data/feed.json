@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-05T21:54:37.697689+00:00",
+ "updated": "2026-12-06T01:20:55.813579+00:00",
  "sources": [
   {
    "name": "Website chính thức của hãng (Việt Nam)",
-   "ok": true,
-   "new": 0
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "name": "Website chính thức của hãng",
@@ -19,7 +19,7 @@
   {
    "name": "Google News – Máy chiếu ra mắt",
    "ok": true,
-   "new": 0
+   "new": 1
   },
   {
    "name": "Google News – Các hãng máy chiếu",
@@ -29,7 +29,7 @@
   {
    "name": "Google News – ProjectorCentral",
    "ok": true,
-   "new": 6
+   "new": 5
   },
   {
    "name": "Google News – Máy chiếu (tiếng Việt)",
@@ -39,17 +39,17 @@
   {
    "name": "Google News – Hãng máy chiếu (tiếng Việt)",
    "ok": true,
-   "new": 65
+   "new": 66
   },
   {
    "name": "Google News – Đánh giá máy chiếu",
    "ok": true,
-   "new": 4
+   "new": 1
   },
   {
    "name": "Google News – Khuyến mãi máy chiếu",
    "ok": true,
-   "new": 1
+   "new": 0
   },
   {
    "name": "Google News – Đánh giá & giá máy chiếu (tiếng Việt)",
@@ -917,6 +917,22 @@
    "id": "d65056d19b6f4fc1"
   },
   {
+   "title": "Best Ultra Short Throw Projectors",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBrbzJEUVBkamdYdEU2MGJVOEhrejVEUzdvcm5sZUxRbmtZeEV3LS1UVENfQ3RaZUlIUnJHV0RVYXhxVTBWSGZIdXhjSlBZdjJxTHVnQXdjbVlYUEMydGZUUi01SU9jYmJpeUJ6ODhwdndiR1MwSVM2MDR30gF_QVVfeXFMT1Q3MWdPX19HR0JPU09FWnFkN2laTlpTVG5GdWlua2JEQ0oxNnE4enlvNlRVaDFiU0xUOFpROWdEUmZ5RWY5clNsdHlsWDdDaHpDYlMyX1JLRVRDanhfN0k2cWE2bnZsYXMzRXFJb2J2cDNhOWh2bXhsemlSR2lxOA?oc=5",
+   "summary": "",
+   "image": "",
+   "site": "Gagadget.com",
+   "published": "2026-11-27T22:37:00+00:00",
+   "lang": "en",
+   "official": false,
+   "brands": [],
+   "types": [
+    "Siêu gần (UST)"
+   ],
+   "category": "tu-van",
+   "id": "4781ecb5ae8544ff"
+  },
+  {
    "title": "What’s the Best New Lifestyle Projector? The 2026 Projector Showdown Has The Answers",
    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5qZ3ZGdm5XbEt1UjM2bm1mdHJIMnh6SXF0VjduS280QVRnZXFjbE9WS0xjUEZmQ1N5LWtoS3d4aEVhZWRUN2xubGY0cVV3b195TWc5dkFtRkw4WXY3bEdQSTlzRDZDdlNiM3BsZ3FOZmFiQUJlR1RsaUhJdDdZSGM?oc=5",
    "summary": "",
@@ -1297,6 +1313,25 @@
    "types": [],
    "category": "tin-khac",
    "id": "e047e1ffb27230f6"
+  },
+  {
+   "title": "Epson Korea launches two 4K home cinema projectors with screen sizes up to 500 inches",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBRQXhhZ0RteFN4WS04TnRxbnlmWDlLLTJpUHo0eHVhTTh0QVcwWDItWVpUNS0wazlMVW9FaDVjWkJ0ZlZZR1JUZDVYWVJhYnFXQnVuY3Rod1k2Z0h0LV91Rk1aXzFERFRHcnJz?oc=5",
+   "summary": "",
+   "image": "",
+   "site": "머니투데이",
+   "published": "2026-11-26T08:00:00+00:00",
+   "lang": "en",
+   "official": false,
+   "brands": [
+    "Epson"
+   ],
+   "types": [
+    "4K",
+    "Rạp gia đình"
+   ],
+   "category": "ra-mat",
+   "id": "ac351a7b75c55089"
   },
   {
    "title": "JMGO Announces Black Friday Deals with Up to 59% Off",
