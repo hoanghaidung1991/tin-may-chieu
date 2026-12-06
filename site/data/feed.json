@@ -1,15 +1,15 @@
 {
- "updated": "2026-12-06T07:20:53.538535+00:00",
+ "updated": "2026-12-06T09:59:51.152917+00:00",
  "sources": [
   {
    "name": "Website chính thức của hãng (Việt Nam)",
    "ok": true,
-   "new": 0
+   "new": 1
   },
   {
    "name": "Website chính thức của hãng",
    "ok": true,
-   "new": 57
+   "new": 59
   },
   {
    "name": "Thông cáo báo chí của hãng",
@@ -19,7 +19,7 @@
   {
    "name": "Google News – Máy chiếu ra mắt",
    "ok": true,
-   "new": 0
+   "new": 1
   },
   {
    "name": "Google News – Các hãng máy chiếu",
@@ -33,23 +33,23 @@
   },
   {
    "name": "Google News – Máy chiếu (tiếng Việt)",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "new": 0
   },
   {
    "name": "Google News – Hãng máy chiếu (tiếng Việt)",
    "ok": true,
-   "new": 66
+   "new": 67
   },
   {
    "name": "Google News – Đánh giá máy chiếu",
    "ok": true,
-   "new": 1
+   "new": 0
   },
   {
    "name": "Google News – Khuyến mãi máy chiếu",
    "ok": true,
-   "new": 0
+   "new": 1
   },
   {
    "name": "Google News – Đánh giá & giá máy chiếu (tiếng Việt)",
@@ -68,6 +68,22 @@
   }
  ],
  "items": [
+  {
+   "title": "Christie 108-336103-xx HB Zoom Lens",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9iQl9jd3A5c1ZFNEhZS24wc0hjZlBVMHpaaG1xdmZNRG1OUXdVSkdpQllhRzlGZ016VHV2S1hVZlRlbjBXOVJwVTAzVWowQ0thTE5venFtX2NxanpaaTJyMmt5dHU2S3JDcHQydFoxdEM5QQ?oc=5",
+   "summary": "",
+   "image": "",
+   "site": "Projector Central",
+   "published": "2026-12-06T00:37:07+00:00",
+   "lang": "en",
+   "official": false,
+   "brands": [
+    "Christie"
+   ],
+   "types": [],
+   "category": "tin-khac",
+   "id": "33ed7f28cbf933e0"
+  },
   {
    "title": "TCL PlayCube Review: A Top-Notch Mini Projector With a Twist",
    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPamF6VFhFSDNxMWp3RV8wclhtbU9ZeTBRLTFEcmtDelc2Y3VRQm5sS25BQ21QWHJmRFdwSlhWaUtXVW41Q2NEOVVuMGphV2lyZC01MURORk1JSnFuOENGS1oxaWVDQUFGd1BRTng2QkdEY3dJNVhOLXFENlVIbUVuTzFXYUFBOUU0R0U3b0gyNnlBeUZCN2o4V1UxWVVRR0E?oc=5",
@@ -196,6 +212,25 @@
    ],
    "category": "tin-khac",
    "id": "cda8bff279cd859e"
+  },
+  {
+   "title": "JVC Targets Professional Market With New 8K Laser Projector",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNNjJhZzNNWHNTUHBZcThpOWpvRDJ1UWFfdS1XWlptNGxPLUt6MW56Tld6Um1PS2RVZW5jN0p1Y1ZWTVNaVkdjUmRRVHJUWUNZVF9CZmVvRU5ZN09nZ2x2RTA3NlRicWNrUUluTEVoX203LWtjWFlxaXAtbjBBTnBGYVFxMy0zcHBqNThONVdKM1dXRmlkMWc?oc=5",
+   "summary": "",
+   "image": "",
+   "site": "ChannelNews.com.au",
+   "published": "2026-12-04T00:40:37+00:00",
+   "lang": "en",
+   "official": false,
+   "brands": [
+    "JVC"
+   ],
+   "types": [
+    "8K",
+    "Laser"
+   ],
+   "category": "ra-mat",
+   "id": "e9487498a0190bb9"
   },
   {
    "title": "Panasonic Launches PT-VMZ52 LCD Laser Projector",
@@ -2334,6 +2369,22 @@
    ]
   },
   {
+   "title": "LH740 | Máy Chiếu Laser 5000AL 1080P Dành Cho Phòng Họp",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBYZDRSUmlqb1VMajROTU13bmx6NGQtc09RbkxMYWI5aTQwdEdKMlZmaEYwbDN2czVsRDZscXlLaTJsZ04tWm9PZmw4UzhmYUZjZ2VWTGRwMWZGQjVYdVNlMzIwRndsMEU?oc=5",
+   "summary": "",
+   "image": "",
+   "site": "BenQ",
+   "published": "2026-11-11T17:21:41+00:00",
+   "lang": "vi",
+   "official": true,
+   "brands": [],
+   "types": [
+    "Laser"
+   ],
+   "category": "tin-khac",
+   "id": "cd62ad430124915f"
+  },
+  {
    "title": "Leica Cine Play 1 Plus: 4K Laser Projector Launches in Europe for 2,995 euros",
    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPRFpES21jZG9yckJPN1VpUXFQLWJPSklZZnRocGtlbkZKMWVlbWw3aklMN2I4dW81bWxxYWtSVWxieTJ6NF91TUhkenRGOXJSM25UeFJzVWRXZTdhSUVQb3JjNmpkMVAyWTctOS1qYmEyWXlIdkZzSll5dlFKS0JKb1NWY1p0TVJhYTQwUTY5RXN4dDhXc1pWYldSX2xlVkxBMjhOWmVyMHJaT0Z4Z2c?oc=5",
    "summary": "",
@@ -2579,6 +2630,24 @@
    ],
    "category": "tin-khac",
    "id": "e31a3278f446ca4f"
+  },
+  {
+   "title": "Optoma Photon Life PK31 4K projector available for around $599",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQaFpDalFmVk1NeXViTFlRSXFkNlBERHRUMjB0Yzk1UEZsNnd1ZWVmSjU1ckxsSEFweThWeEo4b3dmdjJJZHd6S3BDbEdfV1lCM3hLM21kTzJyQU1uajNBYlltWXI5NzVTc0FDMnNoOWpYNmdaZ0MzUmF4Y3FVdW9mQWhCMms3QQ?oc=5",
+   "summary": "",
+   "image": "",
+   "site": "Gizmochina",
+   "published": "2026-11-10T08:00:00+00:00",
+   "lang": "en",
+   "official": false,
+   "brands": [
+    "Optoma"
+   ],
+   "types": [
+    "4K"
+   ],
+   "category": "tin-khac",
+   "id": "d26645bb5ba52820"
   },
   {
    "title": "Optoma HCPro-5400: Superb 4K Video Projection for Day and Night",
