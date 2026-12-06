@@ -1,15 +1,15 @@
 {
- "updated": "2026-12-06T09:59:51.152917+00:00",
+ "updated": "2026-12-06T13:07:40.604004+00:00",
  "sources": [
   {
    "name": "Website chính thức của hãng (Việt Nam)",
    "ok": true,
-   "new": 1
+   "new": 0
   },
   {
    "name": "Website chính thức của hãng",
    "ok": true,
-   "new": 59
+   "new": 58
   },
   {
    "name": "Thông cáo báo chí của hãng",
@@ -29,7 +29,7 @@
   {
    "name": "Google News – ProjectorCentral",
    "ok": true,
-   "new": 6
+   "new": 5
   },
   {
    "name": "Google News – Máy chiếu (tiếng Việt)",
@@ -49,12 +49,12 @@
   {
    "name": "Google News – Khuyến mãi máy chiếu",
    "ok": true,
-   "new": 1
+   "new": 0
   },
   {
    "name": "Google News – Đánh giá & giá máy chiếu (tiếng Việt)",
-   "ok": true,
-   "new": 24
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "name": "TechRadar – Projectors",
@@ -503,6 +503,20 @@
     "Laser",
     "Trình chiếu lớn"
    ]
+  },
+  {
+   "title": "Projector Black Screen With Sound? Fix Streaming and HDCP Errors",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPXzBxcy1lcjZfelI3aGI1WDJkbjZJdTRQTmdtaWlGOG41cTBsbUllLW9tT3hCVzAxYVFsbDZTcGxOVEZ5OHRNY2tMMW1TNWt1MkNzUFZ2MTAyWFFOM29FejQxWDd3aU5SR1YyMnRLQVdtRlllU2I0T2NjcmRXbVdkSXhSRTBoM0NZaHlwYmVscW5HWE5NZFljc0ltNDFPMlJZ?oc=5",
+   "summary": "",
+   "image": "",
+   "site": "XGIMI Official Store US",
+   "published": "2026-12-02T08:00:00+00:00",
+   "lang": "en",
+   "official": true,
+   "brands": [],
+   "types": [],
+   "category": "tin-khac",
+   "id": "4e4fbc758335b0d1"
   },
   {
    "title": "This Post-Cyber Monday Deal Slashes $1,000 Off CNET’s Favorite Portable Projector, the Anker Nebula X1",
@@ -1228,6 +1242,25 @@
    "category": "khuyen-mai",
    "id": "320a603981ed29dc",
    "types": []
+  },
+  {
+   "title": "XGIMI Horizon 30 Projectors Add Higher Brightness, Dolby Vision, HDR10+ and 4K/120Hz Gaming",
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE41b2diRlVfMi1vRmQ2WnJ3bWFjOC02VWVPRDhZdkNueHUwMEEtLTd6aDJLWXlYaDFhVDdHQVNyRWg0azh5MnNmYldLMFVVMjJycmVxbGRSUEw2cUY3RXUzd0l3?oc=5",
+   "summary": "",
+   "image": "",
+   "site": "eCoustics",
+   "published": "2026-11-27T02:23:05+00:00",
+   "lang": "en",
+   "official": false,
+   "brands": [
+    "XGIMI"
+   ],
+   "types": [
+    "4K",
+    "Gaming"
+   ],
+   "category": "ra-mat",
+   "id": "a0931d914d1e2b7f"
   },
   {
    "title": "Hisense-Owned REGZA Launches RGB Laser Projectors in Japan; No Independent Brightness Tests",
