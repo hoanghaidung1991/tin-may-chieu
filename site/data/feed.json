@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T04:05:11.083341+00:00",
+ "updated": "2026-12-06T07:20:53.538535+00:00",
  "sources": [
   {
    "name": "Website chính thức của hãng (Việt Nam)",
@@ -9,7 +9,7 @@
   {
    "name": "Website chính thức của hãng",
    "ok": true,
-   "new": 56
+   "new": 57
   },
   {
    "name": "Thông cáo báo chí của hãng",
@@ -29,12 +29,12 @@
   {
    "name": "Google News – ProjectorCentral",
    "ok": true,
-   "new": 5
+   "new": 6
   },
   {
    "name": "Google News – Máy chiếu (tiếng Việt)",
-   "ok": true,
-   "new": 0
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "name": "Google News – Hãng máy chiếu (tiếng Việt)",
@@ -44,12 +44,12 @@
   {
    "name": "Google News – Đánh giá máy chiếu",
    "ok": true,
-   "new": 0
+   "new": 1
   },
   {
    "name": "Google News – Khuyến mãi máy chiếu",
    "ok": true,
-   "new": 1
+   "new": 0
   },
   {
    "name": "Google News – Đánh giá & giá máy chiếu (tiếng Việt)",
@@ -1146,6 +1146,20 @@
    ],
    "category": "tu-van",
    "id": "8dcbb25d359ef512"
+  },
+  {
+   "title": "Best Drawing Projector for Kids",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5CSUxzYkR0R2drckxoakVhc0ROT054Wnh1SlE0bmhOSjBNaHFsVzQ0SnJWT1FqOFpyVUU2dERMSlBfbndCLWdfMjdUd1lzTWh4S1ZMQ3hya1ZVV0YyQW5WekpDS0hhN3QtZEHSAW9BVV95cUxPTWZhLVJtYTJoWlczRnFiRWZlY2xuaGlhbDc4OURYemRKMjA3dlFkakdWaFJxMTIzNGt1SnBFMm83Mkczb3cySEVGUS1jQ3NfeFp6TVZwb1BTdGx0YXBHWTgtN2ZqR1FNVlAwRjlYNjQ?oc=5",
+   "summary": "",
+   "image": "",
+   "site": "Gagadget.com",
+   "published": "2026-11-27T08:00:00+00:00",
+   "lang": "en",
+   "official": false,
+   "brands": [],
+   "types": [],
+   "category": "tu-van",
+   "id": "abbd0882239cddc8"
   },
   {
    "title": "Epson Korea launches two 4K laser projectors with 500-inch displays",
