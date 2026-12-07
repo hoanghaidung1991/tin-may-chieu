@@ -1,15 +1,15 @@
 {
- "updated": "2026-12-07T01:24:07.959001+00:00",
+ "updated": "2026-12-07T04:25:02.349567+00:00",
  "sources": [
   {
    "name": "Website chính thức của hãng (Việt Nam)",
-   "ok": true,
-   "new": 0
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "name": "Website chính thức của hãng",
    "ok": true,
-   "new": 57
+   "new": 59
   },
   {
    "name": "Thông cáo báo chí của hãng",
@@ -19,7 +19,7 @@
   {
    "name": "Google News – Máy chiếu ra mắt",
    "ok": true,
-   "new": 0
+   "new": 1
   },
   {
    "name": "Google News – Các hãng máy chiếu",
@@ -2727,6 +2727,22 @@
    ],
    "category": "tin-khac",
    "id": "d26645bb5ba52820"
+  },
+  {
+   "title": "Leica update their premium projector to create the ultimate home cinema companion",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPVm42TUNjNUhSTE9icVRTYnJVVGFOYmgxVXR4eFd5T1FwUTNUSkM4X2NJLUZQMGttNTRmWC0zc1ZNcElyWTI2ZUNIdU5CaS1hZXBJOFF1a28za0hkaXN6R3c3SV9OejRZTk5BdUpWM0VHdXhTN0Vfd0xkMFk0eEJNazYwSE9DV3VydHl3dHhhLXBsT0NybTI5OXRtd1NwV09IbEhQTmU1Wmo4STh2WnRkUlFR?oc=5",
+   "summary": "",
+   "image": "",
+   "site": "Wallpaper*",
+   "published": "2026-11-10T08:00:00+00:00",
+   "lang": "en",
+   "official": false,
+   "brands": [],
+   "types": [
+    "Rạp gia đình"
+   ],
+   "category": "tin-khac",
+   "id": "57e4c044e74a1d96"
   },
   {
    "title": "Optoma HCPro-5400: Superb 4K Video Projection for Day and Night",
