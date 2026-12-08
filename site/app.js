@@ -17,6 +17,7 @@ const TYPES = ['Siêu gần (UST)', 'Chiếu gần', 'Chiếu xa', '4K', '8K', '
 const SEGMENTS = ['Gia đình / giải trí', 'Văn phòng / giáo dục', 'Chuyên nghiệp / sự kiện'];
 const PAGE = 30;
 const STALE_MS = 30 * 60 * 1000;
+const STALE_PRICE_MS = 2 * 24 * 3600 * 1000;   // giá cũ hơn 2 ngày thì ghi rõ ngày
 
 const $ = s => document.querySelector(s);
 const store = {
@@ -342,6 +343,7 @@ function renderNews() {
 /* =================== MÁY ĐANG BÁN =================== */
 function priceIn(p, range) {
   if (!range) return true;
+  if (p.min_price == null) return false;
   const [lo, hi] = range.split('-').map(x => (x === '' ? null : Number(x) * 1e6));
   return (lo == null || p.min_price >= lo) && (hi == null || p.min_price < hi);
 }
@@ -365,12 +367,14 @@ function setShopFilter(patch) {
 
 function discount(p) {
   const best = p.offers[0];
-  return best.old_price && best.old_price > best.price ? Math.round((1 - best.price / best.old_price) * 100) : 0;
+  return best.price && best.old_price && best.old_price > best.price ? Math.round((1 - best.price / best.old_price) * 100) : 0;
 }
 
+// Máy "Liên hệ" (không có giá) luôn xếp cuối khi sắp theo giá
+const NOPRICE = Number.MAX_SAFE_INTEGER;
 const SORTS = {
-  'price-asc': (a, b) => a.min_price - b.min_price,
-  'price-desc': (a, b) => b.min_price - a.min_price,
+  'price-asc': (a, b) => (a.min_price ?? NOPRICE) - (b.min_price ?? NOPRICE),
+  'price-desc': (a, b) => (b.min_price ?? -1) - (a.min_price ?? -1),
   lumens: (a, b) => (b.lumens || 0) - (a.lumens || 0),
   discount: (a, b) => discount(b) - discount(a),
   name: (a, b) => (a.brand + a.name).localeCompare(b.brand + b.name, 'vi'),
@@ -421,8 +425,10 @@ function productCard(p) {
 
   const best = p.offers[0];
   const price = node.querySelector('.p-price');
-  const inStock = p.offers.filter(o => o.in_stock).length;
-  price.querySelector('b').textContent = (inStock > 1 ? 'từ ' : '') + vnd(best.price) + (best.in_stock ? '' : ' (hết hàng)');
+  const priced = p.offers.filter(o => o.in_stock && o.price).length;
+  price.querySelector('b').textContent = best.price
+    ? (priced > 1 ? 'từ ' : '') + vnd(best.price) + (best.in_stock ? '' : ' (hết hàng)')
+    : 'Liên hệ để biết giá';
   const off = discount(p);
   if (off) {
     price.querySelector('s').textContent = vnd(best.old_price);
@@ -440,14 +446,20 @@ function productCard(p) {
     const shop = document.createElement('span');
     shop.className = 'shop';
     shop.textContent = o.shop;
-    if (!o.in_stock) {
+    const notes = [];
+    if (!o.in_stock) notes.push('hết hàng');
+    if (o.checked && Date.now() - new Date(o.checked) > STALE_PRICE_MS) {
+      const d = new Date(o.checked);
+      notes.push(`giá ngày ${String(d.getDate()).padStart(2, '0')}/${String(d.getMonth() + 1).padStart(2, '0')}`);
+    }
+    if (notes.length) {
       const sm = document.createElement('small');
-      sm.textContent = ' · hết hàng';
+      sm.textContent = ' · ' + notes.join(' · ');
       shop.append(sm);
     }
     const pr = document.createElement('span');
     pr.className = 'pr';
-    pr.textContent = vnd(o.price);
+    pr.textContent = o.price ? vnd(o.price) : 'Liên hệ';
     a.append(shop, pr);
     li.append(a);
     ul.append(li);
@@ -457,8 +469,10 @@ function productCard(p) {
 
 function renderShop() {
   const ok = state.shopStatus.filter(s => s.ok).map(s => s.name);
+  const bad = state.shopStatus.filter(s => !s.ok).map(s => s.name);
   $('#updated').textContent = state.shopUpdated
     ? `Giá cập nhật ${timeAgo(state.shopUpdated)} · ${state.products.length} máy · ${ok.join(', ')}`
+      + (bad.length ? ` · giá cũ: ${bad.join(', ')}` : '')
     : 'Đang tải…';
   renderShopChips();
   const list = state.products.filter(p => pMatches(p)).sort(SORTS[state.sf.sort] || SORTS['price-asc']);

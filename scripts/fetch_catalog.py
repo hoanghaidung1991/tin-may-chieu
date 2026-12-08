@@ -155,7 +155,64 @@ def shop_hdradio() -> list[dict]:
     return list(found.values())
 
 
-SHOPS = {"FPT Shop": shop_fpt, "Phong Vũ": shop_phongvu, "HDradio": shop_hdradio}
+# Danh mục của Zamaco -> phân khúc / loại máy (do chính shop phân loại, chính xác hơn đoán từ tên)
+ZAMACO_HOME = {"may-chieu-gia-dinh", "may-chieu-home-cinema", "may-chieu-phong-ngu", "may-chieu-gaming", "may-chieu-mini"}
+ZAMACO_TYPES = {
+    "may-chieu-sieu-gan": "Siêu gần (UST)", "may-chieu-gan": "Chiếu gần", "may-chieu-mini": "Mini / di động",
+    "may-chieu-gaming": "Gaming", "may-chieu-4k": "4K", "may-chieu-8k": "8K", "may-chieu-laser": "Laser",
+    "may-chieu-home-cinema": "Rạp gia đình", "may-chieu-van-phong": "Văn phòng / giáo dục",
+    "may-chieu-hoi-truong": "Trình chiếu lớn",
+}
+
+
+def shop_zamaco() -> list[dict]:
+    """Zamaco (WooCommerce): dùng API sản phẩm công khai của cửa hàng, danh mục 'Máy chiếu'."""
+    items, page, pages = [], 1, 1
+    fields = "name,permalink,prices,images,categories,brands,attributes,is_in_stock,short_description"
+    while page <= pages and page <= 10:
+        req = urllib.request.Request(
+            f"https://zamaco.vn/wp-json/wc/store/v1/products?category=126&per_page=100&page={page}&_fields={fields}",
+            headers={"User-Agent": UA, "Accept": "application/json"})
+        with urllib.request.urlopen(req, timeout=60) as r:
+            pages = int(r.headers.get("X-WP-TotalPages") or 1)
+            data = json.loads(r.read().decode("utf-8"))
+        for p in data:
+            cats = {c["slug"] for c in p.get("categories", [])}
+            attrs = {a["name"]: ", ".join(t["name"] for t in a.get("terms", [])) for a in p.get("attributes", [])}
+            pr = p.get("prices") or {}
+            price = int(pr.get("price") or 0) or None          # 0 = "Liên hệ"
+            regular = int(pr.get("regular_price") or 0) or None
+            imgs = p.get("images") or []
+            if cats & ZAMACO_HOME:
+                seg = "Gia đình / giải trí"
+            elif "may-chieu-hoi-truong" in cats:
+                seg = "Chuyên nghiệp / sự kiện"
+            elif "may-chieu-van-phong" in cats:
+                seg = "Văn phòng / giáo dục"
+            else:
+                seg = None
+            items.append({
+                "shop": "Zamaco",
+                "name": html.unescape(p["name"]),
+                "url": p["permalink"],
+                "image": (imgs[0].get("thumbnail") or imgs[0].get("src", "")) if imgs else "",
+                "brand": (p.get("brands") or [{}])[0].get("name", ""),
+                "price": price,
+                "old_price": regular if price and regular and regular > price else None,
+                "in_stock": bool(p.get("is_in_stock", True)),
+                # gợi ý thông số cho phần phân tích bên dưới
+                "hint": " ".join(filter(None, [attrs.get("Độ phân giải", ""), attrs.get("Nguồn sáng", "")])),
+                "lumen_text": re.sub(r"<[^>]+>", " ", html.unescape(p.get("short_description", ""))),
+                "seg_hint": seg,
+                "type_hints": [t for c, t in ZAMACO_TYPES.items() if c in cats],
+            })
+        page += 1
+        time.sleep(DELAY)
+    return items
+
+
+SHOPS = {"FPT Shop": shop_fpt, "Phong Vũ": shop_phongvu, "HDradio": shop_hdradio, "Zamaco": shop_zamaco}
+STALE_DROP = timedelta(days=7)  # giá cũ hơn mức này (shop chặn/lỗi lâu ngày) thì bỏ, tránh hiện giá sai
 
 # ---------------- Đọc thông số từ tên sản phẩm ----------------
 
@@ -251,23 +308,33 @@ def main() -> int:
 
     offers, status = [], []
     old_offers = {}
+    old_time = old.get("updated") or now.isoformat()
     for p in old.get("products", []):
         for o in p.get("offers", []):
-            old_offers.setdefault(o["shop"], []).append({**o, "name": o.get("name") or p["name"], "image": p.get("image", "")})
+            old_offers.setdefault(o["shop"], []).append({
+                **o, "name": o.get("name") or p["name"], "image": p.get("image", ""),
+                "checked": o.get("checked") or old_time,
+                "seg_hint": p.get("seg_hint"), "type_hints": p.get("types", []) if p.get("seg_hint") else [],
+            })
+    old_status = {s["name"]: s for s in old.get("shops", [])}
 
-    for shop, fn in SHOPS.items():
+    for n, (shop, fn) in enumerate(SHOPS.items()):
         try:
             got = fn()
             if not got:
                 raise RuntimeError("không đọc được sản phẩm nào (có thể shop đổi giao diện)")
+            for o in got:
+                o["checked"] = now.isoformat()
             offers.extend(got)
-            status.append({"name": shop, "ok": True, "count": len(got)})
+            status.append({"name": shop, "ok": True, "count": len(got), "checked": now.isoformat()})
             print(f"OK   {shop}: {len(got)} sản phẩm")
         except Exception as e:
-            # giữ dữ liệu cũ của shop này để app không bị trống
-            kept = old_offers.get(shop, [])
+            # giữ dữ liệu cũ của shop này (tối đa 7 ngày) để app không bị trống
+            kept = [o for o in old_offers.get(shop, [])
+                    if now - datetime.fromisoformat(o["checked"]) <= STALE_DROP]
             offers.extend(kept)
-            status.append({"name": shop, "ok": False, "error": str(e)[:150], "count": len(kept)})
+            last_ok = (old_status.get(shop) or {}).get("checked") or (min(o["checked"] for o in kept) if kept else None)
+            status.append({"name": shop, "ok": False, "error": str(e)[:150], "count": len(kept), "checked": last_ok})
             print(f"LỖI {shop}: {e} (giữ {len(kept)} sản phẩm cũ)", file=sys.stderr)
 
     products: dict[str, dict] = {}
@@ -279,31 +346,41 @@ def main() -> int:
             continue
         brand = detect_brand(name, o.get("brand", ""))
         key = model_key(name, brand)
+        sp = specs((name + " " + o.get("hint", "")).strip())
+        if not sp["lumens"] and o.get("lumen_text"):
+            ls = specs(o["lumen_text"])
+            sp["lumens"], sp["lumen_unit"] = ls["lumens"], ls["lumen_unit"]
+        sp["types"] = list(dict.fromkeys(sp["types"] + (o.get("type_hints") or [])))
         p = products.get(key)
         if not p:
-            p = products[key] = {"key": key, "name": name, "brand": brand, "image": o.get("image", ""), "offers": [], **specs(name)}
+            p = products[key] = {"key": key, "name": name, "brand": brand, "image": o.get("image", ""), "offers": [], **sp}
         else:
-            # tên dài hơn thường chứa nhiều thông số hơn
-            if len(name) > len(p["name"]):
-                sp = specs(name)
-                p.update({k: v or p[k] for k, v in sp.items() if k != "types"})
-                p["types"] = list(dict.fromkeys(p["types"] + sp["types"]))
-                p["name_long"] = name
+            # bổ sung thông số còn thiếu từ shop khác
+            if not p["resolution"]:
+                p["resolution"] = sp["resolution"]
+            if not p["lumens"] and sp["lumens"]:
+                p["lumens"], p["lumen_unit"] = sp["lumens"], sp["lumen_unit"]
+            p["types"] = list(dict.fromkeys(p["types"] + sp["types"]))
+            if len(name) > len(p.get("name_long", p["name"])):
+                p["name_long"] = name   # tên dài hơn thường chứa nhiều thông số hơn
             p["image"] = p["image"] or o.get("image", "")
+        if o.get("seg_hint"):
+            p["seg_hint"] = o["seg_hint"]
         if any(x["shop"] == o["shop"] and x["url"] == o["url"] for x in p["offers"]):
             continue
-        p["offers"].append({k: o[k] for k in ("shop", "url", "price", "old_price", "in_stock")} | {"name": name})
+        p["offers"].append({k: o[k] for k in ("shop", "url", "price", "old_price", "in_stock", "checked")} | {"name": name})
 
     out = []
     for p in products.values():
-        p["offers"].sort(key=lambda x: (not x["in_stock"], x["price"]))
-        # giá hiển thị = giá rẻ nhất ở shop còn hàng (offers đã xếp: còn hàng trước, rẻ trước)
-        p["min_price"] = p["offers"][0]["price"]
+        # còn hàng & có giá trước, rẻ trước; "Liên hệ" (không giá) xuống cuối
+        p["offers"].sort(key=lambda x: (not x["in_stock"], x["price"] is None, x["price"] or 0))
+        priced = [x for x in p["offers"] if x["price"]]
+        p["min_price"] = priced[0]["price"] if priced else None
         p["in_stock"] = p["offers"][0]["in_stock"]
         full = p.get("name_long", p["name"])
-        p["segment"] = segment(full, p["resolution"], p["lumens"])
+        p["segment"] = p.get("seg_hint") or segment(full, p["resolution"], p["lumens"])
         out.append(p)
-    out.sort(key=lambda p: (p["brand"], p["min_price"]))
+    out.sort(key=lambda p: (p["brand"], p["min_price"] or 10**12))
 
     OUT.parent.mkdir(parents=True, exist_ok=True)
     OUT.write_text(json.dumps({"updated": now.isoformat(), "shops": status, "products": out},
