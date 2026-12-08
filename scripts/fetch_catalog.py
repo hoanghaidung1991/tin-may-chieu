@@ -1,6 +1,7 @@
 """Lấy danh sách máy chiếu đang bán (giá, ảnh, thông số) từ cửa hàng Việt Nam -> site/data/catalog.json.
 
-Nguồn: FPT Shop, Phong Vũ, HDradio (chỉ đọc trang danh mục công khai, robots.txt cho phép).
+Nguồn: HDradio (trang danh mục công khai) và Zamaco (API sản phẩm công khai); robots.txt đều cho phép.
+(FPT Shop và Phong Vũ đã bỏ vì chặn máy chủ GitHub.)
 Mặc định chỉ chạy lại khi dữ liệu cũ hơn 20 giờ, để không gọi shop quá dày. Thêm --force để chạy ngay.
 """
 from __future__ import annotations
@@ -50,61 +51,6 @@ def ld_json(page: str) -> list:
 
 
 # ---------------- Từng cửa hàng ----------------
-
-def shop_fpt() -> list[dict]:
-    page = get("https://fptshop.com.vn/may-chieu")
-    items = []
-    for d in ld_json(page):
-        if d.get("@type") != "CollectionPage":
-            continue
-        for li in d.get("mainEntity", {}).get("itemListElement", []):
-            p = li.get("item", {})
-            offer = p.get("offers") or {}
-            if not p.get("name") or not offer.get("price"):
-                continue
-            items.append({
-                "shop": "FPT Shop",
-                "name": p["name"],
-                "url": p.get("url") or offer.get("url"),
-                "image": p.get("image") if isinstance(p.get("image"), str) else (p.get("image") or [""])[0],
-                "brand": (p.get("brand") or {}).get("name", ""),
-                "price": int(float(offer["price"])),
-                "old_price": None,
-                "in_stock": "InStock" in str(offer.get("availability", "InStock")),
-            })
-    return items
-
-
-def shop_phongvu() -> list[dict]:
-    items, page_no, pages = [], 1, 1
-    while page_no <= pages and page_no <= 5:
-        page = get(f"https://phongvu.vn/c/may-chieu?p={page_no}")
-        m = re.search(r'<script id="__NEXT_DATA__"[^>]*>(.*?)</script>', page, re.S)
-        if not m:
-            break
-        pp = json.loads(m.group(1))["props"]["pageProps"]
-        pages = (pp.get("serverPagination") or {}).get("totalPages", 1)
-        for p in pp.get("serverProducts", []):
-            price = (p.get("price") or {})
-            latest = price.get("latestPrice")
-            if not latest:
-                continue
-            path = ((p.get("link") or {}).get("as") or {}).get("pathname", "")
-            retail = price.get("supplierRetailPrice")
-            items.append({
-                "shop": "Phong Vũ",
-                "name": p["name"],
-                "url": "https://phongvu.vn" + path if path else "https://phongvu.vn/c/may-chieu",
-                "image": p.get("imageUrl", ""),
-                "brand": (p.get("brand") or {}).get("name", ""),
-                "price": int(latest),
-                "old_price": int(retail) if retail and retail > latest else None,
-                "in_stock": (p.get("stockQuantity") or 0) > 0 or bool(p.get("isPreOrder")),
-            })
-        page_no += 1
-        time.sleep(DELAY)
-    return items
-
 
 def _vnd(s: str | None) -> int | None:
     if not s:
@@ -211,7 +157,7 @@ def shop_zamaco() -> list[dict]:
     return items
 
 
-SHOPS = {"FPT Shop": shop_fpt, "Phong Vũ": shop_phongvu, "HDradio": shop_hdradio, "Zamaco": shop_zamaco}
+SHOPS = {"HDradio": shop_hdradio, "Zamaco": shop_zamaco}
 STALE_DROP = timedelta(days=7)  # giá cũ hơn mức này (shop chặn/lỗi lâu ngày) thì bỏ, tránh hiện giá sai
 
 # ---------------- Đọc thông số từ tên sản phẩm ----------------
