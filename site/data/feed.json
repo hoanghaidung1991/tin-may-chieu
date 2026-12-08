@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T07:29:54.679148+00:00",
+ "updated": "2026-12-08T10:19:10.377753+00:00",
  "sources": [
   {
    "name": "Website chính thức của hãng (Việt Nam)",
@@ -9,17 +9,17 @@
   {
    "name": "Website chính thức của hãng",
    "ok": true,
-   "new": 59
+   "new": 60
   },
   {
    "name": "Thông cáo báo chí của hãng",
    "ok": true,
-   "new": 1
+   "new": 0
   },
   {
    "name": "Google News – Máy chiếu ra mắt",
    "ok": true,
-   "new": 0
+   "new": 2
   },
   {
    "name": "Google News – Các hãng máy chiếu",
@@ -29,12 +29,12 @@
   {
    "name": "Google News – ProjectorCentral",
    "ok": true,
-   "new": 5
+   "new": 3
   },
   {
    "name": "Google News – Máy chiếu (tiếng Việt)",
    "ok": true,
-   "new": 0
+   "new": 1
   },
   {
    "name": "Google News – Hãng máy chiếu (tiếng Việt)",
@@ -44,17 +44,17 @@
   {
    "name": "Google News – Đánh giá máy chiếu",
    "ok": true,
-   "new": 0
+   "new": 1
   },
   {
    "name": "Google News – Khuyến mãi máy chiếu",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "new": 1
   },
   {
    "name": "Google News – Đánh giá & giá máy chiếu (tiếng Việt)",
    "ok": true,
-   "new": 24
+   "new": 22
   },
   {
    "name": "TechRadar – Projectors",
@@ -68,6 +68,52 @@
   }
  ],
  "items": [
+  {
+   "title": "Portronics Beem 590 Smart LED Projector Launched in India With 1080P Full HD and 6000 Lumens",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBFbzFRTHJRZzdrYjBFVi11ampFYUZtczZmeVhhUUxRaDRxVmhkRVFUa2NLbXdrS3NUaTFZaFljS0RQMm5xWGhDanBFVDdkOFl4bmx2ZW5qWk5aR1JwNlFmdU9sVGlOYzNw?oc=5",
+   "summary": "",
+   "image": "",
+   "site": "TechnoSports Media Group",
+   "published": "2026-12-08T08:10:28+00:00",
+   "lang": "en",
+   "official": false,
+   "brands": [],
+   "types": [],
+   "category": "ra-mat",
+   "id": "8eafb1b47663ed8a"
+  },
+  {
+   "title": "Barco Launches the SP2K-E mFusion, a 2K Laser Projector for Small Cinemas",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQeVJ4M1Q4QkJmOEVCc0M0bVJxVnMtZ1NYUl93UDA4VzFnaEp3UElLNlF3a182NU9qR2hxUTZhamJtOXl1WFFQQXJ1MFB3UlczTm1lT215eUVybTdndFVCOC1aWjRORmFNR01yN3Z2YWRkanBGQlQ2OThjaFlmR0Z6a3ZlV2VyT0RIbmN2dFJINDctbG10cGVMRzRGenFieE5YYVhJYzZqd3ZUUC1zM3dCUjdIQXBVMExwZ25RdEdKQXRKcjhxVEtINFhsdw?oc=5",
+   "summary": "",
+   "image": "",
+   "site": "Idéal Investisseur",
+   "published": "2026-12-08T08:03:00+00:00",
+   "lang": "en",
+   "official": false,
+   "brands": [
+    "Barco"
+   ],
+   "types": [
+    "Laser"
+   ],
+   "category": "ra-mat",
+   "id": "d801366002f65c81"
+  },
+  {
+   "title": "Portronics Beem 590 Launched at ₹11,499: 1080p Projector That Can Run on a 65W Power Bank",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1scTVKNlhIS3hkaEE3b21POEltMVNNdjNtOUZOQnVVX0JWMmNWMDRXUWxJT1FwX1hWZWlnZFJrd05ETlkyX1VjUzlMaG5qTlBzZ0FQUldORnBGZU1qN0VIdkVwUEF4Yzd1ZFRsQXRfSXVBQUU?oc=5",
+   "summary": "",
+   "image": "",
+   "site": "Geekman",
+   "published": "2026-12-08T07:45:36+00:00",
+   "lang": "en",
+   "official": false,
+   "brands": [],
+   "types": [],
+   "category": "ra-mat",
+   "id": "38c8289a107d2d86"
+  },
   {
    "title": "Mechasys Introduces Adaptive Surface Intelligence and Multi-Zone Layout for the XR Projector",
    "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPWFd0eEx2YlVlRTJ3ZlpDWTZuSXBjalZtcTlXaWJtWkQtSjdNcGlYSHF1ajlFSk8tY2NUNjUybVVvWjlDR0xUMVhOLTBsODFSbWNKVWpGZnRHWlZMZGZKd1h2ZjAtWG1fYTctQXR1WWd1QV9ZYlBnWGU3b2lINDlpZ1J3U3gtLUdsOXRhUkVJMEZPbGlwRGNBRGFJMUlYY0lFcTljTkVPR3BzTTZHbEx2NjB3MGY5SHNtOVlDSm1CTWtabmFLZ1BvS3NCOHdpUWhxeTQzUXBNQXIyQ3NNcnNuTkE2aw?oc=5",
@@ -181,6 +227,24 @@
    "types": [],
    "category": "tin-khac",
    "id": "0c00e07f8a4efe8c"
+  },
+  {
+   "title": "I saw Xgimi’s latest UST projector – and I’m starting to be sold on replacing my TV",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPR2Z5ZWowZnc5bHdfWnpQRDE0MjV1MkREWEYxSnBJamVSUFc2Mms0RzhRRzNDb3A3SndjZFNsYi1ZWThTQnNsM09aWkNzUEpKTE9xc1JoN2pPTzh5YjR3Mmh0NHFxd3BfTE1kX0MydkNWdHd1aHJZbkxUcks2dk56V2JYdUZZLXdjcGdqVG95cG1lT0pXU0pPMS1TSVJDdUV0SkxEOXY5WkxOdDFwTFE4eHBXbTBzQjlKZmliMXZabmd4MzdTWkk2UW5R?oc=5",
+   "summary": "",
+   "image": "",
+   "site": "What Hi-Fi?",
+   "published": "2026-12-07T15:19:34+00:00",
+   "lang": "en",
+   "official": false,
+   "brands": [
+    "XGIMI"
+   ],
+   "types": [
+    "Siêu gần (UST)"
+   ],
+   "category": "tin-khac",
+   "id": "010b56ba904bf854"
   },
   {
    "title": "Turn your bedroom into a private cinema with these 4 mini projectors",
@@ -2124,6 +2188,22 @@
    "types": [],
    "category": "danh-gia",
    "id": "272a73f9b86d9d77"
+  },
+  {
+   "title": "SẢN PHẨM MỚI - MÀN CHIẾU QUANG HỌC DÀNH CHO MÁY CHIẾU XA",
+   "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE9pOGs4R3gtWV9reV8xSlR6V1hKcWVEMzRWZDNETFZWaUpaWk9JQU5WVlBieEU3NEEyZDZVQVlqcWRRdw?oc=5",
+   "summary": "",
+   "image": "",
+   "site": "YouTube",
+   "published": "2026-11-22T08:00:00+00:00",
+   "lang": "vi",
+   "official": false,
+   "brands": [],
+   "types": [
+    "Chiếu xa"
+   ],
+   "category": "ra-mat",
+   "id": "7cbe9eff0d874784"
   },
   {
    "title": "XElectron launches CineLux 4K projector in India with 4,000 ANSI lumens & 20W Dolby Audio speakers",
