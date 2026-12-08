@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T04:16:53.346441+00:00",
+ "updated": "2026-12-08T07:29:54.679148+00:00",
  "sources": [
   {
    "name": "Website chính thức của hãng (Việt Nam)",
@@ -9,12 +9,12 @@
   {
    "name": "Website chính thức của hãng",
    "ok": true,
-   "new": 58
+   "new": 59
   },
   {
    "name": "Thông cáo báo chí của hãng",
    "ok": true,
-   "new": 0
+   "new": 1
   },
   {
    "name": "Google News – Máy chiếu ra mắt",
@@ -23,8 +23,8 @@
   },
   {
    "name": "Google News – Các hãng máy chiếu",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "new": 0
   },
   {
    "name": "Google News – ProjectorCentral",
@@ -39,7 +39,7 @@
   {
    "name": "Google News – Hãng máy chiếu (tiếng Việt)",
    "ok": true,
-   "new": 66
+   "new": 68
   },
   {
    "name": "Google News – Đánh giá máy chiếu",
@@ -48,8 +48,8 @@
   },
   {
    "name": "Google News – Khuyến mãi máy chiếu",
-   "ok": true,
-   "new": 0
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "name": "Google News – Đánh giá & giá máy chiếu (tiếng Việt)",
@@ -68,6 +68,20 @@
   }
  ],
  "items": [
+  {
+   "title": "Mechasys Introduces Adaptive Surface Intelligence and Multi-Zone Layout for the XR Projector",
+   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPWFd0eEx2YlVlRTJ3ZlpDWTZuSXBjalZtcTlXaWJtWkQtSjdNcGlYSHF1ajlFSk8tY2NUNjUybVVvWjlDR0xUMVhOLTBsODFSbWNKVWpGZnRHWlZMZGZKd1h2ZjAtWG1fYTctQXR1WWd1QV9ZYlBnWGU3b2lINDlpZ1J3U3gtLUdsOXRhUkVJMEZPbGlwRGNBRGFJMUlYY0lFcTljTkVPR3BzTTZHbEx2NjB3MGY5SHNtOVlDSm1CTWtabmFLZ1BvS3NCOHdpUWhxeTQzUXBNQXIyQ3NNcnNuTkE2aw?oc=5",
+   "summary": "",
+   "image": "",
+   "site": "Business Wire",
+   "published": "2026-12-08T07:00:00+00:00",
+   "lang": "en",
+   "official": true,
+   "brands": [],
+   "types": [],
+   "category": "ra-mat",
+   "id": "7ec87161637b07d7"
+  },
   {
    "title": "Barco Introduces SP2K-E mFusion Cinema Projector",
    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQOEhvSWNJNFpkZG1TaHBqMlFxWVpIS1pGLUZ6ZjFHaVQ5ZnIxN21vQ2xxMFdaS2tKT01tQTZlaHN2aDJJLWVwS1lPbkhsclY0R3ZaTDNqNEZFWDBxZUNNODcwRktPMDRqQjBKWUlhdkttNlNFcmdfSjY5TEdOUnptVWRB?oc=5",
@@ -3268,6 +3282,24 @@
    "category": "tu-van",
    "id": "742c4f57b2ba8278",
    "types": []
+  },
+  {
+   "title": "Đánh giá máy chiếu mini Beecube X1 Gen 3 HD: Nhỏ gọn, dễ dàng trình chiếu mọi nơi",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNelZTTHlkdEVLajQ4blUxM21FNkJUV2tIalFwY2xjVml2Zjl6WmxVRS0tNG1nNm9XczF3LS1mZ2VXMXNuTWZUOUpzYXFscU9mVVMwa1VBdnhFQ3ptUkNZTVJ2QWhTTm1DU0ZPVm5wZXBJVjNHY2lZRlBLV3BUVzBFR1Z1T0hMeG5aS2tDU3Y3MVJJVjI4?oc=5",
+   "summary": "",
+   "image": "",
+   "site": "FPT Shop",
+   "published": "2026-10-24T01:39:47+00:00",
+   "lang": "vi",
+   "official": false,
+   "brands": [
+    "Beecube"
+   ],
+   "types": [
+    "Mini / di động"
+   ],
+   "category": "danh-gia",
+   "id": "efb9c354d312c10b"
   },
   {
    "title": "Xgimi giới thiệu dòng máy chiếu Horizon 30 với độ phân giải 4K 120Hz và độ sáng lên đến 6000 ISO lumen",
