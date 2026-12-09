@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T07:56:41.662575+00:00",
+ "updated": "2026-12-09T10:56:06.054607+00:00",
  "sources": [
   {
    "name": "Website chính thức của hãng (Việt Nam)",
@@ -9,12 +9,12 @@
   {
    "name": "Website chính thức của hãng",
    "ok": true,
-   "new": 57
+   "new": 56
   },
   {
    "name": "Thông cáo báo chí của hãng",
    "ok": true,
-   "new": 0
+   "new": 1
   },
   {
    "name": "Google News – Máy chiếu ra mắt",
@@ -28,8 +28,8 @@
   },
   {
    "name": "Google News – ProjectorCentral",
-   "ok": true,
-   "new": 5
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "name": "Google News – Máy chiếu (tiếng Việt)",
@@ -39,22 +39,22 @@
   {
    "name": "Google News – Hãng máy chiếu (tiếng Việt)",
    "ok": true,
-   "new": 68
+   "new": 67
   },
   {
    "name": "Google News – Đánh giá máy chiếu",
    "ok": true,
-   "new": 0
+   "new": 1
   },
   {
    "name": "Google News – Khuyến mãi máy chiếu",
    "ok": true,
-   "new": 0
+   "new": 1
   },
   {
    "name": "Google News – Đánh giá & giá máy chiếu (tiếng Việt)",
    "ok": true,
-   "new": 21
+   "new": 22
   },
   {
    "name": "TechRadar – Projectors",
@@ -68,6 +68,36 @@
   }
  ],
  "items": [
+  {
+   "title": "IND vs SL ODI Series Starts Dec 13: Turn Your Living Room Into a 100 Inch Stadium with E GATE Projectors | Her Zindagi Your Picks",
+   "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNSncwZHhiMkRKd3prZDJpTGxGemZWUXVBVkhSemc5bXgzeUxpR01sRDJDLWpZWEc3YVJ2YnpCYVlJZGtudzFRMkh0ZW43aFhlQ0hHc214c0lseS00YVlkN016N0ZyM0NmTkZtN0lJdVF2bEQxZVV0UEIwRFBRVU5ZdFJfQVZtN3RJS3drYm4wUU9YTGdSdkZybWVxNWRXdFBIWUt5WlRsX3ZRVkxWNnFkUUlYUWlJX3BaVGlJekxPQkdpeUhLb195TUhXNzVod3p4cGV1cVJHNnd2ZDV4eHlXX1QwdDdPM0JzU2fSAfABQVVfeXFMUFVyZ043a0w4ZVhteVpaMU5pOXNhQ0Z6YWpBUDQzQ1pudXlkdmlidzVHME9Oem5XZVlvUVV3TnB2dkhZT3ZsbkVPdDByLWFOZ04wMExLMmFVcENmUzVOU0ZHVW9zZDhJNmZzbnhqNWpoZTRhVmQxV2taOFl3WFZnRV9LY1BiYm93VmpBd2o5aDNpNzlCdFF6ZDdENHZXOVJZZUEzclRTeGRNSDh0TGdueUtvUVlRSFpFcVN5UHJ2WU9raXJNR2pzNXMwd0pjWDZnZGFyOWNhRVhraFlKRzZ3c0poU1lqLWF0Vm05eHh2NlJm?oc=5",
+   "summary": "",
+   "image": "",
+   "site": "Herzindagi",
+   "published": "2026-12-09T10:07:04+00:00",
+   "lang": "en",
+   "official": false,
+   "brands": [],
+   "types": [
+    "Rạp gia đình"
+   ],
+   "category": "danh-gia",
+   "id": "aa90394beb2ebc59"
+  },
+  {
+   "title": "ETOE Whale Pro Projector Review: Native 1080P, 1,500 ANSI Lumens and Built-In Android TV",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNSDEyZGVrcl9hemlHbmRwaC05Wm5BNlR3cU5RZHBySEU5b1B1SE5MR21aaGZRVWRGendkTU9yMlNzaTFtN1lJM2Y1YVZkMFBjdUFqYlFkWGlsSmRSZERjMnR1YXhxaWJDaWRVNFhWVVhmVWg5UGNCenM1VkwzamZVaXlEcTY1bHlRc282bjd2b0dBNXBYby1zZ0NsSHVmUEF4VGItTDY3eG90T2J5ZUdfVHV6aw?oc=5",
+   "summary": "",
+   "image": "",
+   "site": "www.igeekphone.com",
+   "published": "2026-12-09T07:53:20+00:00",
+   "lang": "en",
+   "official": false,
+   "brands": [],
+   "types": [],
+   "category": "danh-gia",
+   "id": "a371b4983e9799ce"
+  },
   {
    "title": "Portronics launches Beem 590 1080p projector in India at ₹11,499",
    "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNSnZHY0tvY2s4YUxlcHhHbnd0cmtkQmdJTlVkbS0xWFJmVnB6MlFSS0xqdmRUWjNhamxsYlo2Vjk5MVVvVzdoa2plS0xaaXpMNGR4aTZmYmRRVlg1SnJFalFQUTFiQkNQbkdFLW8zcnNaVXlidWpWUmFWQ3J5aDBKbnRadXV4S2cyWEJJ?oc=5",
@@ -742,6 +772,22 @@
    "types": [
     "Laser"
    ]
+  },
+  {
+   "title": "Top tech announcements of the day: Acer Swift Air 14 launched, Portronics Beem 590 projector unveile",
+   "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQNUJBTHJsSllNRDdKVVJ6UlVFSlVidW1ocEplWUkxZC1oUGE0cFYwM3A0WDNpOFdILS1McVJkLTBLWFBkaXRITTlZaDRkeVpGRFVSeGZSMElFRGtQR1c3UnRDdU4yZGNNaTlMTEplWm90NXFjSW9lWks4UFJvTElvUXFJbFg4NjRiRzFXY0lCR25rU0ZrazhjWm1HT01lZ284UzVaWHFVNG5XOTNtdmVXOE54REJfY0VqUEhBdlpkdHZkXzdKVjNVckNKMjBnMThRZE9hWnJ3RndVR245dk45Y0ZJd0RFLWVJLXdzSmFKZE5VVWh6cGtWa3VmNXBxNHfSAYQCQVVfeXFMUGRiWHNkdElLLTJhQld0Wm1zTzRIUzNfN01oSklfbEljOUhwZGV2MHFRYnFOR0hTQ2ZYWk1QR1VpaC04OXRuVm5iaXRhMExfVWt4MG12SXJMNENnS0VPZ1JsR3Z3MUdVYldhRi1tLXY3ZzBfcnZNZ0hKNXR2b3JNbVhZakFJSXI3SmtrU0pOSk9fZXd4MnJ0T1lqaEhieEZEVjVlcDhkS0Vaeng5UlRONWtjRk9zZHNIV1VROXdNdmxCbDFBUmJHSFVKQ3BnUWI5cEpVdXZpYndybjJJd1RxSW1pUHljb2JmU1ViYlhxbGVlcmkxZUZjdVBCYnkyOGdHeHBFVzk?oc=5",
+   "summary": "",
+   "image": "",
+   "site": "Moneycontrol.com",
+   "published": "2026-12-03T06:27:20+00:00",
+   "lang": "en",
+   "official": false,
+   "brands": [
+    "Acer"
+   ],
+   "types": [],
+   "category": "ra-mat",
+   "id": "1d70c709fa8b0fcd"
   },
   {
    "title": "JVC launches the DLA-VS7000 8K laser projector",
@@ -2091,6 +2137,24 @@
     "4K",
     "Mini / di động"
    ]
+  },
+  {
+   "title": "LG Electronics Elevates Home Cinema in Saudi Arabia with AI-Powered LG Sound Suite",
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOY04yODRiamxtRE9vZDlCMmlfRWZBTUhqWHc4R2ZFSTE3aEc5N0JTVkt5VWFZaEM2T2d4Z21adUZ3c0gyLUk0ZUFiNi00OWhDcXpZRGJrOFVSblFsSGtzMVZaMTVOSmhFX3VYQ3RBN29GSVNTb1dFamRXNF9RTUJzVE43YUhiUW1seWJOQnFtUGxSdFVUdkYyR2k5S044dEZxaDNvbG5NOWRTcnM3Y1JianJpRjI2eERSTVM3aVg1TlhySVhTZi1UNjVQTUY0Z2lqTWxuSA?oc=5",
+   "summary": "",
+   "image": "",
+   "site": "PR Newswire",
+   "published": "2026-11-24T11:07:00+00:00",
+   "lang": "en",
+   "official": true,
+   "brands": [
+    "LG"
+   ],
+   "types": [
+    "Rạp gia đình"
+   ],
+   "category": "tin-khac",
+   "id": "7b363e730f7bdb4d"
   },
   {
    "title": "The best projectors for all budgets, including portable and 4K projectors, all real-world tested by home theater experts",
