@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T16:53:10.650366+00:00",
+ "updated": "2026-12-09T19:12:15.002060+00:00",
  "sources": [
   {
    "name": "Website chính thức của hãng (Việt Nam)",
@@ -9,12 +9,12 @@
   {
    "name": "Website chính thức của hãng",
    "ok": true,
-   "new": 54
+   "new": 55
   },
   {
    "name": "Thông cáo báo chí của hãng",
    "ok": true,
-   "new": 1
+   "new": 0
   },
   {
    "name": "Google News – Máy chiếu ra mắt",
@@ -34,7 +34,7 @@
   {
    "name": "Google News – Máy chiếu (tiếng Việt)",
    "ok": true,
-   "new": 0
+   "new": 1
   },
   {
    "name": "Google News – Hãng máy chiếu (tiếng Việt)",
@@ -49,12 +49,12 @@
   {
    "name": "Google News – Khuyến mãi máy chiếu",
    "ok": true,
-   "new": 2
+   "new": 0
   },
   {
    "name": "Google News – Đánh giá & giá máy chiếu (tiếng Việt)",
-   "ok": true,
-   "new": 22
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "name": "TechRadar – Projectors",
@@ -1551,6 +1551,23 @@
    "types": [],
    "category": "khuyen-mai",
    "id": "f09d51d4aa48c169"
+  },
+  {
+   "title": "Sốc với giá máy chiếu mini dịp Black Friday: Chỉ hơn 1 triệu đã có rạp phim tại gia, mẫu sáng nhất giảm cực đậm!",
+   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5BckloeTRKYWU0b1pNMTlSTkZsVFp1TjcwTzNqSFRQLVg4WGp4QklUSG9mUUdfcU5HTUNaQmhrOElGMFdITFBCWTZfYXFnX0R2bEpXSmRGM3BjaVlNVHlKVm9PejNYb0k1WHZwZHl5MElkLWwxV25TYg?oc=5",
+   "summary": "",
+   "image": "",
+   "site": "CellphoneS",
+   "published": "2026-11-29T08:00:00+00:00",
+   "lang": "vi",
+   "official": false,
+   "brands": [],
+   "types": [
+    "Mini / di động",
+    "Rạp gia đình"
+   ],
+   "category": "khuyen-mai",
+   "id": "9f590f4896c8e549"
   },
   {
    "title": "The XGIMI Horizon Pro 30 4K Laser Projector Is $600 Off During Black Friday",
