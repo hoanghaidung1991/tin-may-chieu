@@ -83,6 +83,42 @@
       "lang": "en",
       "url": "https://www.digitaltrends.com/home-theater/feed/",
       "require_keyword": true
+    },
+    {
+      "name": "Tom's Guide – Projectors",
+      "lang": "en",
+      "url": "https://www.tomsguide.com/feeds/tag/projectors",
+      "require_keyword": false
+    },
+    {
+      "name": "What Hi-Fi – Projectors",
+      "lang": "en",
+      "url": "https://www.whathifi.com/feeds/tag/projectors",
+      "require_keyword": false
+    },
+    {
+      "name": "T3 – Projectors",
+      "lang": "en",
+      "url": "https://www.t3.com/feeds/tag/projectors",
+      "require_keyword": false
+    },
+    {
+      "name": "Google News – Projector Reviews",
+      "lang": "en",
+      "url": "https://news.google.com/rss/search?q=site:projectorreviews.com+when:30d&hl=en-US&gl=US&ceid=US:en",
+      "require_keyword": false
+    },
+    {
+      "name": "Google News – Trang AV chuyên sâu",
+      "lang": "en",
+      "url": "https://news.google.com/rss/search?q=projector+(site:soundandvision.com+OR+site:flatpanelshd.com+OR+site:hometheaterreview.com+OR+site:cepro.com+OR+site:audioholics.com)+when:45d&hl=en-US&gl=US&ceid=US:en",
+      "require_keyword": true
+    },
+    {
+      "name": "Google News – Báo công nghệ Việt Nam",
+      "lang": "vi",
+      "url": "https://news.google.com/rss/search?q=%22m%C3%A1y+chi%E1%BA%BFu%22+(site:genk.vn+OR+site:tinhte.vn+OR+site:vnexpress.net+OR+site:vnreview.vn+OR+site:dantri.com.vn+OR+site:thanhnien.vn+OR+site:znews.vn)+when:120d&hl=vi&gl=VN&ceid=VN:vi",
+      "require_keyword": true
     }
   ],
   "exclude_title_regex": "comparison|compared to the competition|where to repair|authorized retailers|buy .* online|e-z quotes|calculator|popcorn|^top \\d+ |best selling .* under|support|hỗ trợ|hướng dẫn sử dụng|manual|driver|warranty|bảo hành|cart\b|accessor|phụ kiện|replacement lamp|bóng đèn",
