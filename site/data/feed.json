@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T04:57:20.260920+00:00",
+ "updated": "2026-12-10T08:04:33.788580+00:00",
  "sources": [
   {
    "name": "Website chính thức của hãng (Việt Nam)",
@@ -9,7 +9,7 @@
   {
    "name": "Website chính thức của hãng",
    "ok": true,
-   "new": 56
+   "new": 57
   },
   {
    "name": "Thông cáo báo chí của hãng",
@@ -34,22 +34,22 @@
   {
    "name": "Google News – Máy chiếu (tiếng Việt)",
    "ok": true,
-   "new": 0
+   "new": 1
   },
   {
    "name": "Google News – Hãng máy chiếu (tiếng Việt)",
    "ok": true,
-   "new": 67
+   "new": 68
   },
   {
    "name": "Google News – Đánh giá máy chiếu",
    "ok": true,
-   "new": 1
+   "new": 0
   },
   {
    "name": "Google News – Khuyến mãi máy chiếu",
    "ok": true,
-   "new": 2
+   "new": 0
   },
   {
    "name": "Google News – Đánh giá & giá máy chiếu (tiếng Việt)",
@@ -88,8 +88,8 @@
   },
   {
    "name": "Google News – Trang AV chuyên sâu",
-   "ok": true,
-   "new": 0
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "name": "Google News – Báo công nghệ Việt Nam",
@@ -113,6 +113,20 @@
    ],
    "category": "danh-gia",
    "id": "f561bf68e867b3cb"
+  },
+  {
+   "title": "Portronics ra mắt máy chiếu thông minh Beem 590 với độ phân giải 1080p, độ sáng 6000 lumen và chạy Android 12",
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPUnlpeVZKeW1welFqQVJXbjNKVGdMR1MwZy1qalM0VTJTYkpTR0Z5SjA0NkRJTndZSmU1d25BSm4xdmRDQjRJc3pQU0xsVDJadVhteGw0aFlwX1dLMXN2cXY2bEZNZ0p5V29rMWtaNkdjZFV6OFFxdWlWUVlyZzkybTZJMG9PZ0VRR2ZKYmpVYlV6U0lFMVNJRFhuYk1lM1FHRzgyWUVPN2xhSm1QNFRQeDV6VVlIbzd0MFp1Y3AyQlN0bGhIZlRMS2Y3dmV2UVdl?oc=5",
+   "summary": "",
+   "image": "",
+   "site": "NgheNhinVietNam",
+   "published": "2026-12-09T23:00:00+00:00",
+   "lang": "vi",
+   "official": false,
+   "brands": [],
+   "types": [],
+   "category": "ra-mat",
+   "id": "87b2335030b9eadb"
   },
   {
    "title": "The Cheapest Way to Take Roku TV Anywhere, Aurzen's E1R Smart Mini Projector Hits a Record Low",
