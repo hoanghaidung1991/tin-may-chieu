@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T13:57:10.795375+00:00",
+ "updated": "2026-12-10T16:46:55.886065+00:00",
  "sources": [
   {
    "name": "Website chính thức của hãng (Việt Nam)",
@@ -9,22 +9,22 @@
   {
    "name": "Website chính thức của hãng",
    "ok": true,
-   "new": 57
+   "new": 58
   },
   {
    "name": "Thông cáo báo chí của hãng",
-   "ok": true,
-   "new": 0
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "name": "Google News – Máy chiếu ra mắt",
    "ok": true,
-   "new": 0
+   "new": 2
   },
   {
    "name": "Google News – Các hãng máy chiếu",
    "ok": true,
-   "new": 1
+   "new": 0
   },
   {
    "name": "Google News – ProjectorCentral",
@@ -33,18 +33,18 @@
   },
   {
    "name": "Google News – Máy chiếu (tiếng Việt)",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "new": 0
   },
   {
    "name": "Google News – Hãng máy chiếu (tiếng Việt)",
    "ok": true,
-   "new": 67
+   "new": 66
   },
   {
    "name": "Google News – Đánh giá máy chiếu",
    "ok": true,
-   "new": 0
+   "new": 1
   },
   {
    "name": "Google News – Khuyến mãi máy chiếu",
@@ -98,6 +98,40 @@
   }
  ],
  "items": [
+  {
+   "title": "Yaber Launches the L3 Smart Projector: Featuring OmniClarity™ ±30° Side-Projection Technology for Edge-to-Edge Clarity, and 1,200 ISO Lumens of SGS-Certified Brightness",
+   "link": "https://news.google.com/rss/articles/CBMixwJBVV95cUxOU211NHh5QVI5NktxLVBwTV9KWkY2bTB3UkxZdXpvZUIzd3h6RmJLb2RWU21Yb3dQQ3FCQXdfVk83SnJiaW9abW1YeGRmczJxaGV2Ujd5N2JvOHY4WVRYa2hBX2UyMDNMOXdyN0VON2VxdjJRd2dYeDVETk55UGtSaHBVS0dMNEZCTHNOdmNyRkFiMm9iQ3lfZG1KVFF3NWVpQTN5ekJIMlhUS0NITUFDb2hWTXV2RzV6ZmVLVWcyZFR5M0hTOFloemZQaV8zVUxTYWh5cFRVSXN1bk1RNnctdDM1cW00V083QlVSQjA5cHdLZ2NMRk1IelRCX2llSzA5ZWtOSmhhTHlpZERCLVBYNHd0bVRyZ0RTX1dsUFBnd3hpSy0yMXB6UlNTdmhHdUJPeXlnbnNQLUZVdGhjVDRHaXpVRURMNU0?oc=5",
+   "summary": "",
+   "image": "",
+   "site": "PR Newswire",
+   "published": "2026-12-10T15:33:32+00:00",
+   "lang": "en",
+   "official": false,
+   "brands": [
+    "Yaber"
+   ],
+   "types": [],
+   "category": "ra-mat",
+   "id": "a58f996652f0e0b1"
+  },
+  {
+   "title": "Epson Home Cinema LS6000 Review",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9TQ3V2V3VKTVVscVhHMktNOW9BNGN2VWJLLTFPd2dvTHh5MmtOMkNlbG9Id3pTRVFGX1o3VC1GOUo4TWxWeG1pMUVIU3lFQ1JxdW82aG1ZaFFnRzR4NjVKN0UwV0JKaDhnMm9kMjB4RFd6WGs?oc=5",
+   "summary": "",
+   "image": "",
+   "site": "RTINGS.com",
+   "published": "2026-12-10T14:44:55+00:00",
+   "lang": "en",
+   "official": false,
+   "brands": [
+    "Epson"
+   ],
+   "types": [
+    "Rạp gia đình"
+   ],
+   "category": "danh-gia",
+   "id": "10a958555d625fe4"
+  },
   {
    "title": "Top 3D Projector Companies Leading Technological Advancements",
    "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPS0p4SDBZQ1NEbFVTNmh6NE4yYldKbGpFZmZXQ1BlRzA5TzFhZDh2LUFFcG9sZ1M2YVZCdUpweEF3VUkxT2gzUnRHWUFjaWhfNEphMEk5VEZMN21rdldHR1VPYmloZ0pZVThXT3g2XzlVNlBZdDFyUHlzVmpoWHdrcnplb2oyUDVTcGc?oc=5",
@@ -2229,6 +2263,26 @@
    ],
    "category": "tin-khac",
    "id": "0e152501f1def0d1"
+  },
+  {
+   "title": "Epson Launches Two 500-Inch 4K Laser Home Cinema Projectors, Starting at approximately $2,800",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE15WFV5WE9wZFNVVHo1dWRRLXhzZTAtTWxDMjg2eWVubjBVeVVISEx4elRSOXR1cy1kWmQ0aEdCaUhsMHlXMHJYWlZ5cDJERnFSdC1xaEgzbDFMLTlFSTVXQ0hZaEF3ZDJtUnN4MjB4ZUhhTV8tTGc?oc=5",
+   "summary": "",
+   "image": "",
+   "site": "BigGo Finance",
+   "published": "2026-11-26T08:00:00+00:00",
+   "lang": "en",
+   "official": false,
+   "brands": [
+    "Epson"
+   ],
+   "types": [
+    "4K",
+    "Laser",
+    "Rạp gia đình"
+   ],
+   "category": "ra-mat",
+   "id": "0b9e71c472dd552a"
   },
   {
    "title": "JMGO Announces Black Friday Deals with Up to 59% Off",
