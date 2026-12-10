@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T16:46:55.886065+00:00",
+ "updated": "2026-12-10T19:36:50.972133+00:00",
  "sources": [
   {
    "name": "Website chính thức của hãng (Việt Nam)",
@@ -9,17 +9,17 @@
   {
    "name": "Website chính thức của hãng",
    "ok": true,
-   "new": 58
+   "new": 59
   },
   {
    "name": "Thông cáo báo chí của hãng",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "new": 0
   },
   {
    "name": "Google News – Máy chiếu ra mắt",
    "ok": true,
-   "new": 2
+   "new": 0
   },
   {
    "name": "Google News – Các hãng máy chiếu",
@@ -39,17 +39,17 @@
   {
    "name": "Google News – Hãng máy chiếu (tiếng Việt)",
    "ok": true,
-   "new": 66
+   "new": 67
   },
   {
    "name": "Google News – Đánh giá máy chiếu",
    "ok": true,
-   "new": 1
+   "new": 0
   },
   {
    "name": "Google News – Khuyến mãi máy chiếu",
-   "ok": true,
-   "new": 0
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "name": "Google News – Đánh giá & giá máy chiếu (tiếng Việt)",
@@ -106,7 +106,7 @@
    "site": "PR Newswire",
    "published": "2026-12-10T15:33:32+00:00",
    "lang": "en",
-   "official": false,
+   "official": true,
    "brands": [
     "Yaber"
    ],
@@ -4071,19 +4071,6 @@
    ],
    "category": "danh-gia",
    "id": "06e51cb20ec5cdb4"
-  },
-  {
-   "title": "Meet the TechRadar Readers' Choice Awards 2026 winners — all 100% chosen by you",
-   "link": "https://www.techradar.com/tech/techradar-readers-choice-awards-2026-winners",
-   "summary": "Discover what TechRadar's readers think is the best tech of 2026",
-   "image": "https://cdn.mos.cms.futurecdn.net/aNU3VBuVNWJSx3EscndBmD-1920-80.jpg",
-   "site": "TechRadar",
-   "published": "2026-10-26T16:55:19+00:00",
-   "lang": "en",
-   "brands": [],
-   "category": "tu-van",
-   "id": "742c4f57b2ba8278",
-   "types": []
   },
   {
    "title": "Máy chiếu Yaber có tốt không? Có đáng mua để xem phim tại nhà?",
