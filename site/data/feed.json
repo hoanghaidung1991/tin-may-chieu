@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T07:57:33.294992+00:00",
+ "updated": "2026-12-11T10:50:38.513677+00:00",
  "sources": [
   {
    "name": "Website chính thức của hãng (Việt Nam)",
@@ -9,7 +9,7 @@
   {
    "name": "Website chính thức của hãng",
    "ok": true,
-   "new": 58
+   "new": 57
   },
   {
    "name": "Thông cáo báo chí của hãng",
@@ -19,7 +19,7 @@
   {
    "name": "Google News – Máy chiếu ra mắt",
    "ok": true,
-   "new": 0
+   "new": 1
   },
   {
    "name": "Google News – Các hãng máy chiếu",
@@ -29,7 +29,7 @@
   {
    "name": "Google News – ProjectorCentral",
    "ok": true,
-   "new": 8
+   "new": 7
   },
   {
    "name": "Google News – Máy chiếu (tiếng Việt)",
@@ -54,7 +54,7 @@
   {
    "name": "Google News – Đánh giá & giá máy chiếu (tiếng Việt)",
    "ok": true,
-   "new": 20
+   "new": 21
   },
   {
    "name": "TechRadar – Projectors",
@@ -83,8 +83,8 @@
   },
   {
    "name": "Google News – Projector Reviews",
-   "ok": true,
-   "new": 0
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "name": "Google News – Trang AV chuyên sâu",
@@ -98,6 +98,22 @@
   }
  ],
  "items": [
+  {
+   "title": "Yaber L3 projector promises 1,200 lumens, Dolby Atmos sound, and a must-have color feature",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNSkNJbDR0NlAtVUJOYWZnWTdhRTJSR1I2OFRzT2RTaVl2N3hoTExQQS1TejE0RUNWLXBKRzlLU0I2aHFwUnJTNF9JRFVrNlBfckVFMUFMem5LUDhyVjh0Uk50YnZoUEhOTlE1amNJNU1URnpZMjJULVFBSUU1aW9fOFRTdElaWXdONlZHQ05vQV9DaF9iZjZfOGtwaFJQWmJ3SjAzZU5WVWJjZ2VndC13ZnlTNjd0aWtqR1VrOHAzak5tNjlubFdFalk2Si1VZw?oc=5",
+   "summary": "",
+   "image": "",
+   "site": "Notebookcheck",
+   "published": "2026-12-11T07:00:48+00:00",
+   "lang": "en",
+   "official": false,
+   "brands": [
+    "Yaber"
+   ],
+   "types": [],
+   "category": "tin-khac",
+   "id": "19a4dcc8b7311541"
+  },
   {
    "title": "Yaber Unveils L3 Full HD LCD Projector With 1,200 ISO Lumens and Dolby Atmos Speakers",
    "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1KVEEzVE9FU3JQczFvQ19PS0xzZWFUWnEzdkxQMFJOVm9fazZJdVJheUFhUkVhOXFNcnE3YUphelBNZk9qcE5COXZUb3k3MWZYeFZMbUN0anRfdWlka0dsLTFhejYxaU1pV1RUSjlXZjhGUldGN2Y3Rw?oc=5",
