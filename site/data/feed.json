@@ -1,15 +1,15 @@
 {
- "updated": "2026-12-11T16:40:26.008938+00:00",
+ "updated": "2026-12-11T19:32:39.967299+00:00",
  "sources": [
   {
    "name": "Website chính thức của hãng (Việt Nam)",
-   "ok": true,
-   "new": 0
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "name": "Website chính thức của hãng",
    "ok": true,
-   "new": 59
+   "new": 60
   },
   {
    "name": "Thông cáo báo chí của hãng",
@@ -29,7 +29,7 @@
   {
    "name": "Google News – ProjectorCentral",
    "ok": true,
-   "new": 8
+   "new": 6
   },
   {
    "name": "Google News – Máy chiếu (tiếng Việt)",
@@ -44,7 +44,7 @@
   {
    "name": "Google News – Đánh giá máy chiếu",
    "ok": true,
-   "new": 1
+   "new": 0
   },
   {
    "name": "Google News – Khuyến mãi máy chiếu",
@@ -74,7 +74,7 @@
   {
    "name": "What Hi-Fi – Projectors",
    "ok": true,
-   "new": 29
+   "new": 28
   },
   {
    "name": "T3 – Projectors",
@@ -2578,6 +2578,22 @@
    ],
    "category": "khuyen-mai",
    "id": "e1bd85a8d56eee37"
+  },
+  {
+   "title": "JMGO IRIS Ultra Max Projector Wins Japan VGP2027 Award; German Lab Measures 4,350 of 6,500 Lumens",
+   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQRC01VG0zdHMxaTd4el9jRm16aGRKd3YxSkpqWUhCWEFySW1sWkYxaHFqRGJOQTZUUDNlcU5UZERfd0t2S21rcUZrRXpIcDNPVzNoeGRWNXV5dWhHdkU1enVvanZSVGVYUFBpSldlalBYU3ozWm53TnVpMDBkSDItLUE1R0k1QU9IaFJCcTVvVkw5eFRhVUxOWnFwd0g4TU9vY0RpbF9xZXFJZUZLZDk4VW1vb05rTVlJM2EzWHo3ZWFsV2JtbldzWnYzaG5RazNYUmlKVGZEQkhBb2s2bGhr?oc=5",
+   "summary": "",
+   "image": "",
+   "site": "Tech Times",
+   "published": "2026-11-25T08:00:00+00:00",
+   "lang": "en",
+   "official": false,
+   "brands": [
+    "JMGO"
+   ],
+   "types": [],
+   "category": "tu-van",
+   "id": "031e21411e6b25f3"
   },
   {
    "title": "Blackview Xplore 2 Projector review: the smartphone that replaces a projector, a power bank and a camping lantern",
