@@ -1,7 +1,8 @@
 {
-  "_ghi_chu": "Nguồn tin AI / AI agent (mảng AI trong app). Cách ghi giống sources.json. Ngoài RSS còn 2 loại nguồn GitHub: type 'github_search' (repo mới tạo đang lên sao, theo từng câu tìm kiếm trong 'queries') và type 'github_releases' (bản phát hành mới nhất của các repo trong 'repos'). Từ khoá, hãng, chủ đề AI nằm trong scripts/fetch_news.py (AI_*).",
+  "_ghi_chu": "Nguồn tin AI / AI agent (mảng AI trong app). Cách ghi giống sources.json. Ngoài RSS còn 3 loại nguồn GitHub: type 'github_search' (repo mới tạo đang lên sao, theo từng câu tìm kiếm trong 'queries'), 'github_trending' (trang github.com/trending, các 'pages' theo ngày/tuần/ngôn ngữ; chỉ giữ repo về AI) và 'github_releases' (bản phát hành mới nhất của các repo trong 'repos'). 'reserve' giữ chỗ riêng cho tin GitHub ngoài giới hạn max_items. Từ khoá, hãng, chủ đề AI nằm trong scripts/fetch_news.py (AI_*).",
   "max_age_days": 21,
   "max_items": 500,
+  "reserve": { "github": 120 },
   "sources": [
     {
       "name": "OpenAI News",
@@ -123,9 +124,18 @@
       "name": "GitHub – Repo AI/agent mới nổi",
       "type": "github_search",
       "days": 14,
-      "min_stars": 300,
-      "per_query": 12,
-      "queries": ["topic:ai-agents", "topic:agents", "topic:llm", "topic:mcp", "topic:claude-code", "agent in:name,description"]
+      "min_stars": 150,
+      "per_query": 15,
+      "queries": ["topic:ai-agents", "topic:agents", "topic:ai-agent", "topic:llm", "topic:mcp", "topic:mcp-server",
+                  "topic:claude-code", "topic:coding-agent", "topic:rag", "topic:local-llm", "topic:generative-ai",
+                  "topic:ai", "agent in:name,description", "llm in:name,description"]
+    },
+    {
+      "name": "GitHub Trending – Repo AI đang lên sao",
+      "type": "github_trending",
+      "pages": ["?since=daily", "?since=weekly", "/python?since=daily", "/python?since=weekly",
+                "/typescript?since=daily", "/typescript?since=weekly", "/rust?since=weekly", "/go?since=weekly",
+                "/jupyter-notebook?since=weekly"]
     },
     {
       "name": "GitHub – Bản phát hành của các dự án AI lớn",

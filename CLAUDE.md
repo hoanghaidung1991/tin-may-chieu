@@ -16,7 +16,7 @@ App PWA tên **"Bản tin"** (cài lên màn hình chính Android qua Chrome). M
 |---|---|
 | `sources.json` | Nguồn tin (chủ yếu Google News RSS theo từ khoá + vài RSS báo), bộ lọc tiêu đề, số ngày giữ tin. |
 | `sources-kinh.json` | Nguồn tin kính thông minh. |
-| `sources-ai.json` | Nguồn tin AI. Ngoài RSS có `type: github_search` (câu tìm repo mới, ≥ `min_stars` sao) và `type: github_releases` (danh sách repo lấy bản phát hành mới nhất). |
+| `sources-ai.json` | Nguồn tin AI. Ngoài RSS có `type: github_search` (câu tìm repo mới, ≥ `min_stars` sao), `type: github_trending` (đọc HTML trang github.com/trending theo `pages`, chỉ giữ repo khớp từ khoá AI) và `type: github_releases` (bản phát hành mới nhất). `reserve: {"github": 120}` giữ chỗ riêng cho tin GitHub ngoài `max_items`. Mỗi repo có id `gh-repo-<tên>` nên không trùng giữa các nguồn. |
 | `scripts/fetch_news.py` | Gom tin → `site/data/feed.json`. Nguồn `"official": true` hiện nhãn "Từ hãng". Đối số `kinh` → `sources-kinh.json` → `site/data/glasses.json` (biến `GLASS_*`); đối số `ai` → `sources-ai.json` → `site/data/ai.json` (biến `AI_*`; cần `GITHUB_TOKEN` để gọi GitHub API thoải mái). |
 | `scripts/fetch_catalog.py` | Lấy máy đang bán + giá từ **HDradio** và **Zamaco** → `site/data/catalog.json`. Chỉ chạy lại sau ~20 giờ, trừ khi có `--force`. |
 | `scripts/make_icons.py` | Tạo icon app. |

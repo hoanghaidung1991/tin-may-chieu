@@ -208,6 +208,15 @@ def github_api(path: str, params: dict | None = None):
         return json.loads(r.read())
 
 
+def repo_text(desc: str, facts: list[str]) -> tuple[str, str]:
+    """Tiêu đề chỉ lấy mô tả ngắn; mô tả đầy đủ + số sao đưa xuống phần tóm tắt."""
+    short = clean_text(desc, 90)
+    summary = " · ".join(f for f in facts if f)
+    if desc and short != desc:
+        summary += " — " + desc
+    return (f" – {short}" if short else ""), summary
+
+
 def github_items(src: dict, now: datetime) -> list[dict]:
     """github_search: repo mới tạo đang được nhiều sao; github_releases: bản phát hành mới nhất của các repo lớn."""
     base = {"summary": "", "site": "GitHub", "lang": "en", "_require": False,
@@ -224,18 +233,56 @@ def github_items(src: dict, now: datetime) -> list[dict]:
                 if r["full_name"] in seen or r.get("fork") or r.get("archived"):
                     continue
                 seen.add(r["full_name"])
-                desc = clean_text(r.get("description") or "", 160)
+                desc = clean_text(r.get("description") or "", 240)
                 facts = [f"★ {r['stargazers_count']:,} sao".replace(",", "."), r.get("language") or "",
                          ", ".join((r.get("topics") or [])[:5])]
+                tail, summary = repo_text(desc, facts)
                 out.append({**base,
                             "_id": "gh-repo-" + r["full_name"].lower(),
                             "_update": True,   # số sao thay đổi -> ghi đè bản cũ
-                            "title": f"Repo mới nổi: {r['full_name']}" + (f" – {desc}" if desc else ""),
+                            "title": f"Repo mới nổi: {r['full_name']}" + tail,
                             "link": r["html_url"],
-                            "summary": " · ".join(f for f in facts if f),
+                            "summary": summary,
                             "image": f"https://opengraph.githubassets.com/1/{r['full_name']}",
                             "published": r["created_at"]})
             time.sleep(2)
+    elif src["type"] == "github_trending":
+        # Trang github.com/trending (không có API): repo đang lên sao, kể cả repo cũ. Chỉ giữ repo về AI.
+        seen = set()
+        for page in src["pages"]:
+            try:
+                doc = fetch("https://github.com/trending" + page).decode("utf-8", "replace")
+            except Exception as e:
+                print(f"     trending{page}: {e}", file=sys.stderr)
+                continue
+            for art in re.findall(r'<article class="Box-row">(.*?)</article>', doc, re.S):
+                m = re.search(r'<h2[^>]*>\s*<a[^>]*href="/([^/"]+/[^/"]+)"', art)
+                if not m or m.group(1) in seen:
+                    continue
+                repo = m.group(1)
+                d = re.search(r'<p class="col-9[^"]*">(.*?)</p>', art, re.S)
+                desc = clean_text(d.group(1) if d else "", 240)
+                if not KEYWORD_RE.search(repo.replace("-", " ") + " " + desc):
+                    continue
+                seen.add(repo)
+                lang = re.search(r'itemprop="programmingLanguage">([^<]+)<', art)
+                total = re.search(r'/stargazers"[^>]*>.*?</svg>\s*([\d,]+)\s*</a>', art, re.S)
+                gain = re.search(r'([\d,]+) stars? (today|this week|this month)', art)
+                when = {"today": "hôm nay", "this week": "tuần này", "this month": "tháng này"}
+                facts = [f"+{gain.group(1).replace(',', '.')} sao {when[gain.group(2)]}" if gain else "",
+                         f"★ {total.group(1).replace(',', '.')} sao" if total else "",
+                         lang.group(1).strip() if lang else ""]
+                tail, summary = repo_text(desc, facts)
+                out.append({**base,
+                            "_id": "gh-repo-" + repo.lower(),
+                            "_update": True,
+                            "_keep_date": True,   # giữ ngày lần đầu lên trending
+                            "title": f"Đang lên trên GitHub: {repo}" + tail,
+                            "link": "https://github.com/" + repo,
+                            "summary": summary,
+                            "image": f"https://opengraph.githubassets.com/1/{repo}",
+                            "published": now.isoformat()})
+            time.sleep(1)
     elif src["type"] == "github_releases":
         for repo in src["repos"]:
             try:
@@ -404,10 +451,14 @@ def main() -> int:
                 classify(it)
                 it["id"] = it.pop("_id", None) or norm_key(it["title"])
                 update = it.pop("_update", False)
+                if not update:
+                    it.pop("_keep_date", None)
                 it.setdefault("published", None)
                 it["published"] = it["published"] or now.isoformat()
                 old = merged.get(it["id"])
                 if old and update:  # tin GitHub: thay bằng số liệu mới (số sao, bản phát hành mới)
+                    if it.pop("_keep_date", False):
+                        it["published"] = old["published"]
                     merged[it["id"]] = it
                     continue
                 if old:
@@ -416,6 +467,7 @@ def main() -> int:
                     if it["official"]:
                         old["official"] = True
                     continue
+                it.pop("_keep_date", None)
                 merged[it["id"]] = it
                 kept += 1
             status.append({"name": src["name"], "ok": True, "new": kept})
@@ -430,7 +482,12 @@ def main() -> int:
     for i in items:
         classify(i)
     items.sort(key=lambda i: i["published"], reverse=True)
-    items = items[: cfg.get("max_items", 400)]
+    # "reserve": chỗ riêng cho một loại tin (vd. GitHub) để không bị tin báo chí đẩy ra khỏi giới hạn max_items
+    reserve = cfg.get("reserve", {})
+    kept_items = [i for i in items if i.get("category") not in reserve][: cfg.get("max_items", 400)]
+    for cat, n in reserve.items():
+        kept_items += [i for i in items if i.get("category") == cat][:n]
+    items = sorted(kept_items, key=lambda i: i["published"], reverse=True)
 
     OUT.parent.mkdir(parents=True, exist_ok=True)
     OUT.write_text(json.dumps({"updated": now.isoformat(), "sources": status, "items": items}, ensure_ascii=False, indent=1), encoding="utf-8")
