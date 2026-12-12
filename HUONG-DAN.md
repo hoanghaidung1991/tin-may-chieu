@@ -7,7 +7,8 @@ App là một trang web (PWA) cài được lên màn hình chính Android. Tin 
 | Tệp | Vai trò |
 |---|---|
 | `sources.json` | Danh sách nguồn tin, bộ lọc, số ngày giữ tin. **Sửa ở đây để thêm/bớt nguồn.** |
-| `scripts/fetch_news.py` | Gom tin từ các nguồn → `site/data/feed.json`. Nguồn có `"official": true` hiện nhãn "Từ hãng". |
+| `sources-kinh.json` | Nguồn tin cho mảng **Kính thông minh** (cách ghi giống `sources.json`). |
+| `scripts/fetch_news.py` | Gom tin từ các nguồn → `site/data/feed.json`. Nguồn có `"official": true` hiện nhãn "Từ hãng". Chạy `python scripts/fetch_news.py kinh` để gom tin kính thông minh → `site/data/glasses.json`. |
 | `scripts/fetch_catalog.py` | Lấy máy đang bán + giá từ HDradio và Zamaco → `site/data/catalog.json` (mỗi ngày 1 lần; `--force` để chạy ngay). |
 | `site/` | Giao diện app (HTML, CSS, JS, icon, service worker). |
 | `.github/workflows/update-news.yml` | Chạy gom tin mỗi 3 giờ và đăng lên GitHub Pages. |

@@ -29,6 +29,10 @@ jobs:
       - name: Gom tin
         run: python scripts/fetch_news.py
 
+      - name: Gom tin kính thông minh
+        run: python scripts/fetch_news.py kinh
+        continue-on-error: true   # lỗi thì vẫn đăng bản tin máy chiếu
+
       - name: Lấy danh sách máy đang bán (mỗi ngày một lần)
         # bấm "Run workflow" bằng tay, hoặc commit có chữ [catalog] -> lấy giá ngay, không chờ 20 giờ
         run: python scripts/fetch_catalog.py ${{ (github.event_name == 'workflow_dispatch' || contains(github.event.head_commit.message, '[catalog]')) && '--force' || '' }}
@@ -38,7 +42,7 @@ jobs:
         run: |
           git config user.name "news-bot"
           git config user.email "news-bot@users.noreply.github.com"
-          git add site/data/feed.json site/data/catalog.json
+          git add site/data/feed.json site/data/catalog.json site/data/glasses.json
           git diff --cached --quiet || (git commit -m "Cập nhật bản tin" && git push)
 
       - uses: actions/configure-pages@v5

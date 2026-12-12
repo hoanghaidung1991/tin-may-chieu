@@ -1,0 +1,66 @@
+{
+  "_ghi_chu": "Nguồn tin kính thông minh (mảng Kính thông minh trong app). Cách ghi giống sources.json. require_keyword: true = chỉ giữ bài có chữ smart glasses/kính thông minh...; \"brand\" = có chữ đó HOẶC tên hãng chuyên làm kính (Xreal, Viture, Rokid...). Từ khoá, hãng, loại kính nằm trong scripts/fetch_news.py (GLASS_*).",
+  "max_age_days": 45,
+  "max_items": 300,
+  "sources": [
+    {
+      "name": "Google News – Kính thông minh ra mắt",
+      "lang": "en",
+      "url": "https://news.google.com/rss/search?q=(%22smart+glasses%22+OR+%22AI+glasses%22+OR+%22AR+glasses%22)+(announces+OR+launches+OR+unveils+OR+debuts+OR+%22pre-order%22+OR+%22coming+soon%22)+when:30d&hl=en-US&gl=US&ceid=US:en",
+      "require_keyword": true
+    },
+    {
+      "name": "Google News – Các hãng kính thông minh",
+      "lang": "en",
+      "url": "https://news.google.com/rss/search?q=(%22Ray-Ban+Meta%22+OR+%22Meta+Ray-Ban%22+OR+Xreal+OR+Viture+OR+Rokid+OR+RayNeo+OR+%22Even+Realities%22+OR+%22Android+XR%22+OR+Halliday+OR+%22Brilliant+Labs%22+OR+Vuzix+OR+%22Snap+Specs%22)+glasses+when:30d&hl=en-US&gl=US&ceid=US:en",
+      "require_keyword": "brand"
+    },
+    {
+      "name": "Google News – Đánh giá kính thông minh",
+      "lang": "en",
+      "url": "https://news.google.com/rss/search?q=(%22smart+glasses%22+OR+%22AI+glasses%22+OR+%22AR+glasses%22)+(review+OR+%22hands-on%22+OR+tested+OR+vs)+when:30d&hl=en-US&gl=US&ceid=US:en",
+      "require_keyword": true
+    },
+    {
+      "name": "Google News – Khuyến mãi kính thông minh",
+      "lang": "en",
+      "url": "https://news.google.com/rss/search?q=(%22smart+glasses%22+OR+%22AI+glasses%22+OR+%22AR+glasses%22)+(deal+OR+discount+OR+%22price+drop%22+OR+%22%25+off%22)+when:14d&hl=en-US&gl=US&ceid=US:en",
+      "require_keyword": true
+    },
+    {
+      "name": "Google News – Trang VR/AR chuyên sâu",
+      "lang": "en",
+      "url": "https://news.google.com/rss/search?q=glasses+(site:uploadvr.com+OR+site:roadtovr.com+OR+site:mixed-news.com+OR+site:auganix.org)+when:30d&hl=en-US&gl=US&ceid=US:en",
+      "require_keyword": true
+    },
+    {
+      "name": "TechRadar – Smart glasses",
+      "lang": "en",
+      "url": "https://www.techradar.com/feeds/tag/smart-glasses",
+      "require_keyword": false
+    },
+    {
+      "name": "Tom's Guide – Smart glasses",
+      "lang": "en",
+      "url": "https://www.tomsguide.com/feeds/tag/smart-glasses",
+      "require_keyword": false
+    },
+    {
+      "name": "Google News – Kính thông minh (tiếng Việt)",
+      "lang": "vi",
+      "url": "https://news.google.com/rss/search?q=%22k%C3%ADnh+th%C3%B4ng+minh%22+when:120d&hl=vi&gl=VN&ceid=VN:vi",
+      "require_keyword": true
+    },
+    {
+      "name": "Google News – Kính AI, kính AR (tiếng Việt)",
+      "lang": "vi",
+      "url": "https://news.google.com/rss/search?q=(%22k%C3%ADnh+AI%22+OR+%22k%C3%ADnh+AR%22+OR+%22k%C3%ADnh+XR%22+OR+%22Ray-Ban+Meta%22+OR+Xreal+OR+Rokid)+when:120d&hl=vi&gl=VN&ceid=VN:vi",
+      "require_keyword": "brand"
+    }
+  ],
+  "exclude_title_regex": "where to buy|calculator|support|hỗ trợ|hướng dẫn sử dụng|manual|driver|warranty|bảo hành|replacement|sunglasses? (?:sale|deal)|reading glasses|blue light|chống ánh sáng xanh|kính râm",
+  "min_title_words": 5,
+  "max_age_days_by_lang": {
+    "vi": 120
+  }
+}

@@ -14,6 +14,15 @@ const CAT_BY_ID = Object.fromEntries(CATS.map(c => [c.id, c]));
 // Cùng thứ tự với TYPES trong scripts/fetch_news.py
 const TYPES = ['Siêu gần (UST)', 'Chiếu gần', 'Chiếu xa', '4K', '8K', 'Laser', 'Mini / di động',
   'Rạp gia đình', 'Gaming', 'Văn phòng / giáo dục', 'Trình chiếu lớn'];
+// Cùng thứ tự với GLASS_TYPES trong scripts/fetch_news.py
+const GLASS_TYPES = ['Kính AI', 'Có camera', 'Màn hình AR', 'Xem phim / chơi game', 'Âm thanh', 'Kính cận / thời trang', 'VR / headset'];
+// Hai mảng tin dùng chung giao diện bản tin: máy chiếu (news) và kính thông minh (glasses)
+const TOPICS = {
+  news: { file: 'data/feed.json', types: TYPES, filterKey: 'filter', typeAll: 'Mọi loại máy', fallback: 'Máy chiếu',
+    search: 'Tìm model, hãng, tính năng…', reload: 'Tải lại bản tin' },
+  glasses: { file: 'data/glasses.json', types: GLASS_TYPES, filterKey: 'glassFilter', typeAll: 'Mọi loại kính', fallback: 'Kính thông minh',
+    search: 'Tìm kính: hãng, model, tính năng…', reload: 'Tải lại tin kính thông minh' },
+};
 const SEGMENTS = ['Gia đình / giải trí', 'Văn phòng / giáo dục', 'Chuyên nghiệp / sự kiện'];
 const PAGE = 30;
 const STALE_MS = 30 * 60 * 1000;
@@ -28,15 +37,14 @@ const store = {
 const state = {
   view: store.get('view', 'news'),
   q: '',
-  // Bản tin
-  items: [],
-  updated: null,
-  filter: { cat: '', brand: '', lang: '', type: '', ...store.get('filter', {}) },
-  shown: PAGE,
+  // Bản tin: mỗi mảng (máy chiếu, kính thông minh) có dữ liệu và bộ lọc riêng
+  topics: Object.fromEntries(Object.entries(TOPICS).map(([k, t]) => [k, {
+    items: [], updated: null, shown: PAGE, loadedAt: 0,
+    filter: { cat: '', brand: '', lang: '', type: '', ...store.get(t.filterKey, {}) },
+  }])),
   saved: store.get('saved', {}),           // id -> item
   read: new Set(store.get('read', [])),
   prevVisit: store.get('lastVisit', 0),
-  loadedAt: 0,
   // Máy đang bán
   products: [],
   shopUpdated: null,
@@ -46,7 +54,11 @@ const state = {
   pShown: PAGE,
 };
 store.set('lastVisit', Date.now());
-if (CAT_BY_ID[state.filter.cat] === undefined) state.filter.cat = '';
+for (const t of Object.values(state.topics)) if (CAT_BY_ID[t.filter.cat] === undefined) t.filter.cat = '';
+// Mảng tin đang xem: khi ở tab "Máy đang bán" thì giữ mảng máy chiếu
+const topicKey = () => (state.view === 'glasses' ? 'glasses' : 'news');
+const T = () => state.topics[topicKey()];
+const TC = () => TOPICS[topicKey()];
 
 /* ---------- Tiện ích ---------- */
 const fold = s => (s || '').normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/đ/g, 'd').replace(/Đ/g, 'D').toLowerCase();
@@ -69,20 +81,22 @@ async function getJSON(url) {
 }
 
 async function loadNews(manual = false) {
+  const key = topicKey();
+  const t = state.topics[key];
   spin(true);
   try {
-    const { data, offline } = await getJSON('data/feed.json');
-    state.items = data.items || [];
-    state.updated = data.updated;
-    state.loadedAt = Date.now();
-    showNotice(offline ? 'Đang ngoại tuyến – hiển thị bản tin đã lưu trên máy.' : '');
-    if (manual) state.shown = PAGE;
+    const { data, offline } = await getJSON(TOPICS[key].file);
+    t.items = (data.items || []).map(it => ({ ...it, topic: key }));
+    t.updated = data.updated;
+    t.loadedAt = Date.now();
+    if (topicKey() === key) showNotice(offline ? 'Đang ngoại tuyến – hiển thị bản tin đã lưu trên máy.' : '');
+    if (manual) t.shown = PAGE;
   } catch {
-    if (!state.items.length) showNotice('Không tải được bản tin. Kiểm tra kết nối mạng rồi bấm nút tải lại.');
+    if (!t.items.length && topicKey() === key) showNotice('Không tải được bản tin. Kiểm tra kết nối mạng rồi bấm nút tải lại.');
   } finally {
     spin(false);
   }
-  render();
+  if (topicKey() === key && state.view !== 'shop') render();
 }
 
 async function loadShop(manual = false) {
@@ -149,29 +163,31 @@ function setView(view) {
   state.view = view;
   store.set('view', view);
   document.querySelectorAll('.tab').forEach(t => t.setAttribute('aria-pressed', String(t.dataset.view === view)));
-  $('#news-filters').hidden = view !== 'news';
-  $('#shop-filters').hidden = view !== 'shop';
-  $('#list').hidden = view !== 'news';
-  $('#products').hidden = view !== 'shop';
-  $('#q').placeholder = view === 'news' ? 'Tìm model, hãng, tính năng…' : 'Tìm máy: tên, model, hãng…';
-  $('#refresh').setAttribute('aria-label', view === 'news' ? 'Tải lại bản tin' : 'Tải lại danh sách máy');
+  const shop = view === 'shop';
+  $('#news-filters').hidden = shop;
+  $('#shop-filters').hidden = !shop;
+  $('#list').hidden = shop;
+  $('#products').hidden = !shop;
+  $('#q').placeholder = shop ? 'Tìm máy: tên, model, hãng…' : TC().search;
+  $('#refresh').setAttribute('aria-label', shop ? 'Tải lại danh sách máy' : TC().reload);
   showNotice('');
-  if (view === 'shop' && !state.shopLoadedAt) loadShop();
-  else if (view === 'news' && !state.loadedAt) loadNews();
+  if (shop && !state.shopLoadedAt) loadShop();
+  else if (!shop && !T().loadedAt) loadNews();
   else render();
   window.scrollTo({ top: 0 });
 }
 
 function render() {
-  if (state.view === 'news') renderNews();
-  else renderShop();
+  if (state.view === 'shop') renderShop();
+  else renderNews();
 }
 
 /* =================== BẢN TIN =================== */
 function pool() {
-  return state.filter.cat === 'saved'
-    ? Object.values(state.saved).sort((a, b) => b.published.localeCompare(a.published))
-    : state.items;
+  return T().filter.cat === 'saved'
+    ? Object.values(state.saved).filter(it => (it.topic || 'news') === topicKey())
+      .sort((a, b) => b.published.localeCompare(a.published))
+    : T().items;
 }
 
 function inCat(it, cat) {
@@ -181,7 +197,7 @@ function inCat(it, cat) {
 }
 
 function matches(it, { ignoreBrand = false, ignoreCat = false, ignoreType = false } = {}) {
-  const f = state.filter;
+  const f = T().filter;
   if (!ignoreCat && !inCat(it, f.cat)) return false;
   if (!ignoreType && f.type && !(it.types || []).includes(f.type)) return false;
   if (!ignoreBrand && f.brand && !(it.brands || []).includes(f.brand)) return false;
@@ -190,9 +206,9 @@ function matches(it, { ignoreBrand = false, ignoreCat = false, ignoreType = fals
 }
 
 function setFilter(patch) {
-  Object.assign(state.filter, patch);
-  store.set('filter', state.filter);
-  state.shown = PAGE;
+  Object.assign(T().filter, patch);
+  store.set(TC().filterKey, T().filter);
+  T().shown = PAGE;
   renderNews();
   window.scrollTo({ top: 0 });
 }
@@ -200,27 +216,31 @@ function setFilter(patch) {
 function renderNewsChips() {
   $('#cats').replaceChildren(...CATS.map(c => {
     const count = c.id === 'saved'
-      ? Object.keys(state.saved).length
-      : state.items.filter(it => matches(it, { ignoreCat: true }) && inCat(it, c.id)).length;
-    return chip(c.label, state.filter.cat === c.id, () => setFilter({ cat: c.id }), count);
-  }));
+      ? savedCount()
+      : T().items.filter(it => matches(it, { ignoreCat: true }) && inCat(it, c.id)).length;
+    // Mảng không có tin "Từ hãng" (như kính thông minh) thì ẩn nút đó
+    if (c.id === 'official' && T().filter.cat !== 'official' && !T().items.some(it => it.official)) return null;
+    return chip(c.label, T().filter.cat === c.id, () => setFilter({ cat: c.id }), count);
+  }).filter(Boolean));
 
   const tCounts = {};
   for (const it of pool()) if (matches(it, { ignoreType: true })) for (const t of it.types || []) tCounts[t] = (tCounts[t] || 0) + 1;
-  chipRow($('#types'), 'Mọi loại máy', TYPES.filter(t => tCounts[t] || state.filter.type === t),
-    state.filter.type, tCounts, v => setFilter({ type: v }));
+  chipRow($('#types'), TC().typeAll, TC().types.filter(t => tCounts[t] || T().filter.type === t),
+    T().filter.type, tCounts, v => setFilter({ type: v }));
 
   const counts = {};
   for (const it of pool()) if (matches(it, { ignoreBrand: true })) for (const b of it.brands || []) counts[b] = (counts[b] || 0) + 1;
-  if (state.filter.brand && !counts[state.filter.brand]) counts[state.filter.brand] = 0;
+  if (T().filter.brand && !counts[T().filter.brand]) counts[T().filter.brand] = 0;
   const brands = Object.keys(counts).sort((a, b) => counts[b] - counts[a] || a.localeCompare(b));
-  chipRow($('#brands'), 'Mọi hãng', brands, state.filter.brand, counts, v => setFilter({ brand: v }));
-  $('#lang').value = state.filter.lang;
+  chipRow($('#brands'), 'Mọi hãng', brands, T().filter.brand, counts, v => setFilter({ brand: v }));
+  $('#lang').value = T().filter.lang;
 }
 
 function placeholderText(it) {
-  return (it.brands && it.brands.join(' · ')) || it.site || 'Máy chiếu';
+  return (it.brands && it.brands.join(' · ')) || it.site || TC().fallback;
 }
+
+const savedCount = () => Object.values(state.saved).filter(it => (it.topic || 'news') === topicKey()).length;
 
 function card(it) {
   const node = $('#card-tpl').content.firstElementChild.cloneNode(true);
@@ -299,7 +319,7 @@ function card(it) {
     store.set('saved', state.saved);
     paintSave();
     renderNewsChips();
-    if (state.filter.cat === 'saved') renderNewsList();
+    if (T().filter.cat === 'saved') renderNewsList();
   });
   return node;
 }
@@ -321,20 +341,22 @@ function markRead(it, node) {
 function renderNewsList() {
   const list = pool().filter(it => matches(it));
   const frag = document.createDocumentFragment();
-  for (const it of list.slice(0, state.shown)) frag.append(card(it));
+  const t = T();
+  for (const it of list.slice(0, t.shown)) frag.append(card(it));
   const grid = $('#list');
   grid.replaceChildren(frag);
-  moreButton(grid, list.length - state.shown, () => { state.shown += PAGE; renderNewsList(); });
+  moreButton(grid, list.length - t.shown, () => { t.shown += PAGE; renderNewsList(); });
   const empty = $('#empty');
-  empty.hidden = list.length > 0;
-  empty.textContent = state.filter.cat === 'saved' && !Object.keys(state.saved).length
+  empty.hidden = list.length > 0 || !t.loadedAt;
+  empty.textContent = t.filter.cat === 'saved' && !savedCount()
     ? 'Chưa lưu tin nào. Bấm biểu tượng dấu trang trên một tin để lưu lại.'
     : 'Không có tin nào khớp bộ lọc.';
 }
 
 function renderNews() {
-  $('#updated').textContent = state.updated
-    ? `Cập nhật ${timeAgo(state.updated)} · ${state.items.length} tin`
+  const t = T();
+  $('#updated').textContent = t.updated
+    ? `Cập nhật ${timeAgo(t.updated)} · ${t.items.length} tin`
     : 'Đang tải…';
   renderNewsChips();
   renderNewsList();
@@ -497,16 +519,16 @@ function toast(msg) {
 let qTimer;
 $('#q').addEventListener('input', e => {
   clearTimeout(qTimer);
-  qTimer = setTimeout(() => { state.q = e.target.value.trim(); state.shown = PAGE; state.pShown = PAGE; render(); }, 150);
+  qTimer = setTimeout(() => { state.q = e.target.value.trim(); T().shown = PAGE; state.pShown = PAGE; render(); }, 150);
 });
 $('#lang').addEventListener('change', e => setFilter({ lang: e.target.value }));
 $('#price').addEventListener('change', e => setShopFilter({ price: e.target.value }));
 $('#sort').addEventListener('change', e => setShopFilter({ sort: e.target.value }));
-$('#refresh').addEventListener('click', () => (state.view === 'news' ? loadNews(true) : loadShop(true)));
+$('#refresh').addEventListener('click', () => (state.view === 'shop' ? loadShop(true) : loadNews(true)));
 document.querySelectorAll('.tab').forEach(t => t.addEventListener('click', () => setView(t.dataset.view)));
 document.addEventListener('visibilitychange', () => {
   if (document.visibilityState !== 'visible') return;
-  if (state.view === 'news' && Date.now() - state.loadedAt > STALE_MS) loadNews();
+  if (state.view !== 'shop' && Date.now() - T().loadedAt > STALE_MS) loadNews();
   if (state.view === 'shop' && Date.now() - state.shopLoadedAt > STALE_MS) loadShop();
 });
 
@@ -514,4 +536,4 @@ if ('serviceWorker' in navigator) {
   navigator.serviceWorker.register('sw.js').catch(() => {});
 }
 
-setView(state.view === 'shop' ? 'shop' : 'news');
+setView(['shop', 'glasses'].includes(state.view) ? state.view : 'news');

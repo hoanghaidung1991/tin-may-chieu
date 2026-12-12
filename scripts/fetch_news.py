@@ -84,6 +84,66 @@ TYPES = {
 }
 TYPE_RE = {k: re.compile(v, re.I) for k, v in TYPES.items()}
 
+# ---------- Chủ đề "kính thông minh" (chạy: python scripts/fetch_news.py kinh) ----------
+GLASS_BRANDS = {
+    "Meta": r"\bmeta\b|ray-?ban|oakley",
+    "Google / Android XR": r"google|android xr|gemini",
+    "Samsung": r"samsung|galaxy (?:glasses|xr)",
+    "Apple": r"\bapple\b|vision pro|visionos",
+    "Xreal": r"xreal|nreal",
+    "Viture": r"viture",
+    "Rokid": r"rokid",
+    "RayNeo / TCL": r"rayneo|\btcl\b",
+    "Even Realities": r"even realities|even g\d",
+    "Snap": r"\bsnap\b|spectacles|snap specs",
+    "Xiaomi": r"xiaomi",
+    "Huawei": r"huawei",
+    "Alibaba": r"alibaba|quark",
+    "Amazon": r"amazon|alexa",
+    "Brilliant Labs": r"brilliant labs|\bhalo\b",
+    "Halliday": r"halliday",
+    "Vuzix": r"vuzix",
+    "Magic Leap": r"magic leap",
+    "INMO": r"\binmo\b",
+    "Lenovo": r"lenovo|legion glass",
+    "ASUS": r"\basus\b|\brog\b",
+    "HTC": r"\bhtc\b|vive eagle",
+    "Solos": r"\bsolos\b",
+}
+# Hãng chủ yếu làm kính: nhắc tên là đủ biết tin liên quan
+GLASS_FOCUSED = ["Xreal", "Viture", "Rokid", "RayNeo / TCL", "Even Realities", "Brilliant Labs", "Halliday", "Vuzix", "INMO", "Solos"]
+GLASS_KEYWORD = (r"smart ?glass|\bai ?glass|\bar ?glass|\bxr ?glass|display glass|video glass|camera glass|smart eyewear|"
+                 r"ray-?ban meta|meta ray-?ban|oakley meta|android xr|spectacles|"
+                 r"kính thông minh|kính (?:ai|ar|xr|vr)\b|kính thực tế (?:ảo|tăng cường)|"
+                 r"(?:meta|google|samsung|apple|xiaomi|alibaba|snap|amazon|huawei)\W+(?:\w+\W+){0,3}glasses")
+GLASS_TYPES = {
+    "Kính AI": r"\bai\b|gemini|assistant|trợ lý",
+    "Có camera": r"camera",
+    "Màn hình AR": r"\bar\b|augmented|\bhud\b|waveguide|in-lens display|display|tăng cường|màn hình",
+    "Xem phim / chơi game": r"\bxr\b|display glasses|video glasses|virtual (?:screen|display)|movie|gaming|\bgame|xem phim|chơi game|màn hình ảo",
+    "Âm thanh": r"audio|open-ear|speaker|âm thanh|\bloa\b",
+    "Kính cận / thời trang": r"prescription|ray-?ban|oakley|gentle monster|warby parker|fashion|thời trang|gọng|kính cận",
+    "VR / headset": r"\bvr\b|headset|vision pro|quest|thực tế ảo",
+}
+
+TOPIC_FILES = {  # chủ đề -> (tệp nguồn, tệp kết quả)
+    "may-chieu": ("sources.json", "feed.json"),
+    "kinh": ("sources-kinh.json", "glasses.json"),
+}
+
+
+def use_topic(topic: str) -> None:
+    """Đổi bộ từ khoá, hãng, loại theo chủ đề."""
+    global SOURCES, OUT, BRAND_RE, PROJECTOR_FOCUSED, KEYWORD_RE, TYPE_RE
+    src, out = TOPIC_FILES[topic]
+    SOURCES = ROOT / src
+    OUT = ROOT / "site" / "data" / out
+    if topic == "kinh":
+        BRAND_RE = {k: re.compile(v, re.I) for k, v in GLASS_BRANDS.items()}
+        PROJECTOR_FOCUSED = GLASS_FOCUSED
+        KEYWORD_RE = re.compile(GLASS_KEYWORD, re.I)
+        TYPE_RE = {k: re.compile(v, re.I) for k, v in GLASS_TYPES.items()}
+
 NS = {
     "atom": "http://www.w3.org/2005/Atom",
     "media": "http://search.yahoo.com/mrss/",
@@ -183,6 +243,11 @@ def norm_key(title: str) -> str:
 
 
 def main() -> int:
+    topic = sys.argv[1] if len(sys.argv) > 1 else "may-chieu"
+    if topic not in TOPIC_FILES:
+        print(f"Chủ đề không có: {topic}. Dùng: {', '.join(TOPIC_FILES)}", file=sys.stderr)
+        return 2
+    use_topic(topic)
     cfg = json.loads(SOURCES.read_text(encoding="utf-8"))
     now = datetime.now(timezone.utc)
     cutoff = now - timedelta(days=cfg.get("max_age_days", 45))
