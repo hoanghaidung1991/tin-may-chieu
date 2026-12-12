@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T20:25:08.499856+00:00",
+ "updated": "2026-12-12T20:30:51.611989+00:00",
  "sources": [
   {
    "name": "OpenAI News",
@@ -29,7 +29,7 @@
   {
    "name": "Hugging Face Blog",
    "ok": true,
-   "new": 895
+   "new": 896
   },
   {
    "name": "GitHub Blog – AI & ML",
@@ -44,22 +44,22 @@
   {
    "name": "Google News – Các hãng AI lớn",
    "ok": true,
-   "new": 13
+   "new": 12
   },
   {
    "name": "Google News – Hãng AI Trung Quốc",
    "ok": true,
-   "new": 22
+   "new": 21
   },
   {
    "name": "Google News – AI agent",
    "ok": true,
-   "new": 4
+   "new": 7
   },
   {
    "name": "Google News – Mã nguồn mở AI",
    "ok": true,
-   "new": 23
+   "new": 25
   },
   {
    "name": "TechCrunch – AI",
@@ -69,12 +69,12 @@
   {
    "name": "The Verge – AI",
    "ok": true,
-   "new": 1
+   "new": 0
   },
   {
    "name": "MIT Technology Review – AI",
    "ok": true,
-   "new": 4
+   "new": 5
   },
   {
    "name": "The Decoder",
@@ -84,17 +84,17 @@
   {
    "name": "Simon Willison",
    "ok": true,
-   "new": 2
+   "new": 3
   },
   {
    "name": "Google News – AI (tiếng Việt)",
    "ok": true,
-   "new": 14
+   "new": 8
   },
   {
    "name": "GitHub – Repo AI/agent mới nổi",
    "ok": true,
-   "new": 24
+   "new": 30
   },
   {
    "name": "GitHub – Bản phát hành của các dự án AI lớn",
@@ -103,6 +103,24 @@
   }
  ],
  "items": [
+  {
+   "title": "OpenAI releases GPT-6.3 Astra",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE83N0JCRmMyRGNOZkozUTdXaDctYmNBdHlPV3hzOW9Za0FWM2htRHpZMnVCVHdHZk1PMXVTWFJ1eW9EeVRmVDdWVWVLRHhPMUFSZ0xhWW94d0M2R01OM1lYamhoYjJ2djNpMXZHWDZoR1AxQQ?oc=5",
+   "summary": "",
+   "image": "",
+   "site": "Mashable SEA",
+   "published": "2026-12-12T20:00:00+00:00",
+   "lang": "en",
+   "official": false,
+   "brands": [
+    "OpenAI"
+   ],
+   "types": [
+    "Mô hình mới"
+   ],
+   "category": "ra-mat",
+   "id": "aeb7f3a83da86941"
+  },
   {
    "summary": "1.54.0 (2026-12-12) What's Changed Features feat(projects): keep Projects' own profiles out of normal conversations' pickers by @enyst in https://github.com/OpenHands/OpenHands/pull/20552 feat(git-panel): use the self-hosted GitLab host…",
    "site": "GitHub",
@@ -947,7 +965,7 @@
    "id": "9c74f52f35b210b5"
   },
   {
-   "summary": "★ 384 sao · Python · ai-coding, antigravity, claude-code, codex, cursor",
+   "summary": "★ 387 sao · Python · ai-coding, antigravity, claude-code, codex, cursor",
    "site": "GitHub",
    "lang": "en",
    "official": false,
@@ -968,6 +986,24 @@
    ],
    "category": "github",
    "id": "gh-repo-hejingzhouai/geminidock"
+  },
+  {
+   "title": "‘Please Forgive Us’: Sam Altman Seeks to Make Up for Last Model as OpenAI Unveils GPT-6.3 Astra, While Re",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNYnlsYlBGTkg5RUJPNkJDaWxQaTd1UEVkS293VUNySmhMQ1lrSV93M291ejdFUzdfTzJPalI3ZjdzYS1sUExfeGRudkd4Uk10RF9iME5OSHhtUHhybnFFYkttUHppTGpNTU1BUlJDMDlzekphNEs5MThPQkZEZktVczhlOGhzUmpi?oc=5",
+   "summary": "",
+   "image": "",
+   "site": "Benzinga",
+   "published": "2026-12-12T03:38:09+00:00",
+   "lang": "en",
+   "official": false,
+   "brands": [
+    "OpenAI"
+   ],
+   "types": [
+    "Mô hình mới"
+   ],
+   "category": "ra-mat",
+   "id": "35e214aab055fbe3"
   },
   {
    "title": "Anthropic chính thức phát hành trợ lý AI chủ động Claude Duet tại hơn 150 quốc gia, tự vận hành trên máy tính đám mây",
@@ -2173,6 +2209,22 @@
    ],
    "category": "ra-mat",
    "id": "ba76e79314dbad84"
+  },
+  {
+   "title": "Unusual launches AgentDesk, fielding 33,000+ questions from AI agents",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNb2JmN1pub3lyNkp2dHVLX0ctMG9CYnB3NE52WXppc3BZRHpkWHMwaTJOQXlYRmRQR1U2UzJkYlpZQnJ5UkgwSFRMdVhjVklRWmRUM1JqcW5BNVowV19KcS00R3QtVnFLUkJ5b3JkdktYTzlfUG5qR1JPTVk5c0RHd3kyU1prd29STEp1d2ZqOWNYMFdicEU5Zl90MFlmNkRJM0N3?oc=5",
+   "summary": "",
+   "image": "",
+   "site": "Dealroom",
+   "published": "2026-12-11T17:27:17+00:00",
+   "lang": "en",
+   "official": false,
+   "brands": [],
+   "types": [
+    "AI agent"
+   ],
+   "category": "ra-mat",
+   "id": "408b6bc528d95b33"
   },
   {
    "title": "TrackingTime Launches Free AI Agents for Timesheets, Payroll and Billing in Claude and ChatGPT",
@@ -4299,7 +4351,7 @@
    "id": "3df67104eb198417"
   },
   {
-   "summary": "★ 5.688 sao · Python · abliterated, cli, gguf, llm, local-ai",
+   "summary": "★ 5.691 sao · Python · abliterated, cli, gguf, llm, local-ai",
    "site": "GitHub",
    "lang": "en",
    "official": false,
@@ -4344,6 +4396,24 @@
    "types": [],
    "category": "ra-mat",
    "id": "b8ab13af66feb180"
+  },
+  {
+   "title": "DeepSeek Targets $250 Billion IPO Valuation as AI Listing Race Intensifies",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPZkFDMmxVckVYRUk0cl9nQ1FLYnVQZ01SbHFfT1NjVk1DcEJNeVBfWGRRbG8tWFJDTmdheUg1aFRlZjNlSjVBZ0tibTVjQ3RyaXotazZhdkZYdDhTbGFRdWRhVWxQZnFTelBNWlRJeGdsZUNBbjlQa0FnWmV6bGR0TFJCTkFQUG5jZjN5YzhTc0JtNDJHSkJGOTNSazNCMkQ4?oc=5",
+   "summary": "",
+   "image": "",
+   "site": "FinanceFeeds",
+   "published": "2026-12-10T15:27:59+00:00",
+   "lang": "en",
+   "official": false,
+   "brands": [
+    "DeepSeek"
+   ],
+   "types": [
+    "Doanh nghiệp"
+   ],
+   "category": "tin-khac",
+   "id": "3b7ff952ded08227"
   },
   {
    "title": "Sunflower’s AI email app is designed to make your inbox a calmer place",
@@ -5820,7 +5890,7 @@
    "id": "5a2cc798b8827ce8"
   },
   {
-   "summary": "★ 1.028 sao · agentic-ai, ai-agents, coding-agents, developer-tools, factories-as-code",
+   "summary": "★ 1.030 sao · agentic-ai, ai-agents, coding-agents, developer-tools, factories-as-code",
    "site": "GitHub",
    "lang": "en",
    "official": false,
@@ -6442,6 +6512,23 @@
    ],
    "category": "tin-khac",
    "id": "04559cfb4b44d49b"
+  },
+  {
+   "title": "LiteLLM Raises $24.7M to Expand Its Open-Source AI Gateway",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOR3FoZ2wxemI5UnJ6RVlhNTAtTTk1TjJLS0JaV3pmWHl0bHJ1RDN0eGhoSTRLQzBfRHNtTm82WEJtRkxlRHVMZTh1Yk5uUFJKOHNXb3YzdDQ0SGRsRGZJZ3ZRNnA4dFVpTkozdFR2S1VOZUVSZWVoWU1WLVB4N1hxWTBuQ1JxeEh4cnBqS1ZtUF9xcExCYWNtdV9uSkV6dGc0Ync?oc=5",
+   "summary": "",
+   "image": "",
+   "site": "HPCwire",
+   "published": "2026-12-09T16:11:26+00:00",
+   "lang": "en",
+   "official": false,
+   "brands": [],
+   "types": [
+    "Mã nguồn mở",
+    "Doanh nghiệp"
+   ],
+   "category": "ra-mat",
+   "id": "c35ad1a7b9af89e0"
   },
   {
    "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
@@ -8166,7 +8253,7 @@
    "id": "cf738e2d0eceb74b"
   },
   {
-   "summary": "★ 329 sao · Swift · apple-silicon, ios, iphone, llm, local-llm",
+   "summary": "★ 330 sao · Swift · apple-silicon, ios, iphone, llm, local-llm",
    "site": "GitHub",
    "lang": "en",
    "official": false,
@@ -8242,7 +8329,7 @@
    "id": "gh-rel-vllm-project/vllm"
   },
   {
-   "summary": "★ 1.053 sao · Rust · ai, ai-agents, automation, claude-code, cli",
+   "summary": "★ 1.054 sao · Rust · ai, ai-agents, automation, claude-code, cli",
    "site": "GitHub",
    "lang": "en",
    "official": false,
@@ -8710,97 +8797,6 @@
    ],
    "category": "tin-khac",
    "id": "382d317691cdd3ea"
-  },
-  {
-   "title": "How Commonwealth Bank of Australia built agentic data lineage",
-   "link": "https://aws.amazon.com/blogs/machine-learning/how-commonwealth-bank-of-australia-built-agentic-data-lineage/",
-   "summary": "Commonwealth Bank of Australia and the AWS Generative AI Innovation Center built CommDataIQ, an agentic data lineage application on Amazon Bedrock AgentCore and Amazon Neptune Analytics. It answers natural-language questions about the bank's data estate and simulates downstream impact in seconds,…",
-   "image": "",
-   "site": "AWS Machine Learning",
-   "published": "2026-12-07T16:45:13+00:00",
-   "lang": "en",
-   "official": true,
-   "brands": [
-    "Amazon"
-   ],
-   "types": [
-    "AI agent"
-   ],
-   "category": "tin-khac",
-   "id": "e3d2b40f8cf08d66"
-  },
-  {
-   "summary": "★ 679 sao · JavaScript · architecture, claude-code, claude-code-plugin, codebase-map, git-history",
-   "site": "GitHub",
-   "lang": "en",
-   "official": false,
-   "fixed_category": "github",
-   "title": "Repo mới nổi: papapitufo/atlas – Claude Code plugin: see a codebase as nested boxes, and what changed",
-   "link": "https://github.com/papapitufo/atlas",
-   "image": "https://opengraph.githubassets.com/1/papapitufo/atlas",
-   "published": "2026-12-07T16:42:54Z",
-   "brands": [
-    "Anthropic"
-   ],
-   "types": [
-    "Lập trình",
-    "MCP / công cụ"
-   ],
-   "category": "github",
-   "id": "gh-repo-papapitufo/atlas"
-  },
-  {
-   "title": "Phoenix AWS Quick User Group gets hands-on with agentic AI",
-   "link": "https://aws.amazon.com/blogs/machine-learning/phoenix-aws-quick-user-group-gets-hands-on-with-agentic-ai/",
-   "summary": "The Phoenix Area AWS Quick User Group met at the Amazon PHX12 office in Tempe, Arizona for a live, hands-on workshop. Attendees built agents, schedules, and workflows in AWS Quick, worked through the latest releases, and shared their own use cases. This post recaps the day and shows how to find or…",
-   "image": "",
-   "site": "AWS Machine Learning",
-   "published": "2026-12-07T16:25:10+00:00",
-   "lang": "en",
-   "official": true,
-   "brands": [
-    "Amazon"
-   ],
-   "types": [
-    "AI agent"
-   ],
-   "category": "danh-gia",
-   "id": "487ff16d06bb75bd"
-  },
-  {
-   "title": "Chinese AI Firm MiniMax Releases Open-Source MFlashKV Engine To Store KV Caches Directly On NVMe SSDs While Delivering HBM-Level Inference Speeds",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPLVR5Qk1BczFaQXFIZHVnaEpCMFFHWV80ZHJHUjJXSVdFcDRfYmltZ0Voelo4UDlsa040NTJlSy1hOVhiYjRQN3k0SlVKZFkzU2dVeE9JOElxLURfVTlmZXNoRm9ITzdsM05ZSlFPRGdCT1ZZSDV3eEF2N1duZnRoZklWRkVxckpkM2VFTS10ZzRaalXSAZgBQVVfeXFMTzEwenVuYWRtNTNyeFRmem1XazhyNHFVYTdjaXpLakZ2b2ZGX2x0eWtnMTJGZFplS2ZmbjMtV0xMandwLXJ1enpPOVlhVi1xU3ZmS3lIVjN3bnZRUEVFSFk4WlF1QjNUQ2l1bEs4TGxxT2o2c0JDekJoaUhPTnp4ZXRTX2hRU0ViMGRBcUNLNVZnZVZleUFTNzg?oc=5",
-   "summary": "",
-   "image": "",
-   "site": "Wccftech",
-   "published": "2026-12-07T14:44:22+00:00",
-   "lang": "en",
-   "official": false,
-   "brands": [
-    "MiniMax"
-   ],
-   "types": [
-    "Mã nguồn mở"
-   ],
-   "category": "ra-mat",
-   "id": "ffc990d3b9aaad08"
-  },
-  {
-   "title": "Apereo hacks show how hard an experienced hacker can go with open-source AI tools",
-   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5ESXB0SHF4Z3lUcWhLVXRwN1ZiU2hzdEtGaDVRR3ZUbHc2Z2h0Ny1uMlpBNGZBcVlacVdzbDM1d1pQZUY3QlVQeExDdXhhRVJrNDN3S3o1NkhsRUFlRXNEZUVVZ05iQVRtcEY3N1YySEZXREM0bkY0WA?oc=5",
-   "summary": "",
-   "image": "",
-   "site": "CyberScoop",
-   "published": "2026-12-07T14:10:52+00:00",
-   "lang": "en",
-   "official": false,
-   "brands": [],
-   "types": [
-    "Mã nguồn mở",
-    "MCP / công cụ"
-   ],
-   "category": "tin-khac",
-   "id": "a0692d0cce2ec83a"
   }
  ]
 }
