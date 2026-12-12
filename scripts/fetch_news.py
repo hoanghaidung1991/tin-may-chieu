@@ -12,6 +12,7 @@ import json
 import re
 import sys
 import time
+import urllib.error
 import urllib.parse
 import urllib.request
 import xml.etree.ElementTree as ET
@@ -312,10 +313,42 @@ NS = {
 }
 
 
+RETRY_CODES = {429, 500, 502, 503, 504}   # lỗi tạm thời: chờ rồi thử lại
+RETRY_WAITS = (10, 30)                     # giây chờ trước lần thử lại thứ 1, thứ 2
+BLOCKED_HOSTS: set[str] = set()            # trang đã từ chối liên tục trong lần chạy này -> bỏ qua luôn
+
+
+class HostBlocked(Exception):
+    pass
+
+
 def fetch(url: str) -> bytes:
+    """Tải một địa chỉ. Gặp lỗi tạm thời (429/5xx, quá giờ) thì chờ rồi thử lại tối đa 2 lần.
+    Nếu vẫn lỗi, đánh dấu cả trang (vd. news.google.com) là đang chặn để các nguồn sau cùng trang
+    bỏ qua ngay, không phải chờ thêm."""
+    host = urllib.parse.urlsplit(url).netloc
+    if host in BLOCKED_HOSTS:
+        raise HostBlocked(f"{host} đang từ chối, bỏ qua lần này")
     req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept": "application/rss+xml, application/xml, text/xml, */*"})
-    with urllib.request.urlopen(req, timeout=30) as r:
-        return r.read()
+    for attempt in range(len(RETRY_WAITS) + 1):
+        try:
+            with urllib.request.urlopen(req, timeout=30) as r:
+                return r.read()
+        except urllib.error.HTTPError as e:
+            if e.code not in RETRY_CODES:
+                raise
+            err, retry_after = e, e.headers.get("Retry-After", "")
+        except (urllib.error.URLError, TimeoutError) as e:
+            err, retry_after = e, ""
+        if attempt == len(RETRY_WAITS):
+            break
+        wait = RETRY_WAITS[attempt]
+        if retry_after.isdigit():
+            wait = min(max(wait, int(retry_after)), 60)
+        print(f"     {host}: {err} – thử lại sau {wait} giây", file=sys.stderr)
+        time.sleep(wait)
+    BLOCKED_HOSTS.add(host)
+    raise err
 
 
 def clean_text(s: str | None, limit: int = 300) -> str:
