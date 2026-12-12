@@ -1,0 +1,160 @@
+{
+  "_ghi_chu": "Nguồn tin AI / AI agent (mảng AI trong app). Cách ghi giống sources.json. Ngoài RSS còn 2 loại nguồn GitHub: type 'github_search' (repo mới tạo đang lên sao, theo từng câu tìm kiếm trong 'queries') và type 'github_releases' (bản phát hành mới nhất của các repo trong 'repos'). Từ khoá, hãng, chủ đề AI nằm trong scripts/fetch_news.py (AI_*).",
+  "max_age_days": 21,
+  "max_items": 500,
+  "sources": [
+    {
+      "name": "OpenAI News",
+      "lang": "en",
+      "official": true,
+      "require_keyword": false,
+      "url": "https://openai.com/news/rss.xml"
+    },
+    {
+      "name": "Google AI Blog",
+      "lang": "en",
+      "official": true,
+      "require_keyword": false,
+      "url": "https://blog.google/technology/ai/rss/"
+    },
+    {
+      "name": "NVIDIA Blog",
+      "lang": "en",
+      "official": true,
+      "require_keyword": true,
+      "url": "https://blogs.nvidia.com/feed/"
+    },
+    {
+      "name": "AWS Machine Learning",
+      "lang": "en",
+      "official": true,
+      "require_keyword": false,
+      "url": "https://aws.amazon.com/blogs/machine-learning/feed/"
+    },
+    {
+      "name": "Mistral AI",
+      "lang": "en",
+      "official": true,
+      "require_keyword": false,
+      "url": "https://mistral.ai/rss.xml"
+    },
+    {
+      "name": "Hugging Face Blog",
+      "lang": "en",
+      "official": true,
+      "require_keyword": false,
+      "url": "https://huggingface.co/blog/feed.xml"
+    },
+    {
+      "name": "GitHub Blog – AI & ML",
+      "lang": "en",
+      "official": true,
+      "require_keyword": false,
+      "url": "https://github.blog/ai-and-ml/feed/"
+    },
+    {
+      "name": "Website chính thức các hãng AI",
+      "lang": "en",
+      "official": true,
+      "require_keyword": false,
+      "url": "https://news.google.com/rss/search?q=(site:anthropic.com+OR+site:deepmind.google+OR+site:ai.meta.com+OR+site:x.ai+OR+site:microsoft.com/en-us/ai+OR+site:qwenlm.github.io+OR+site:deepseek.com+OR+site:moonshot.ai+OR+site:minimax.io+OR+site:z.ai+OR+site:cohere.com+OR+site:perplexity.ai)+when:21d&hl=en-US&gl=US&ceid=US:en"
+    },
+    {
+      "name": "Google News – Các hãng AI lớn",
+      "lang": "en",
+      "require_keyword": true,
+      "url": "https://news.google.com/rss/search?q=(OpenAI+OR+Anthropic+OR+%22Google+DeepMind%22+OR+Gemini+OR+xAI+OR+Mistral+OR+%22Meta+AI%22+OR+%22Microsoft+AI%22)+(launches+OR+announces+OR+releases+OR+unveils)+when:14d&hl=en-US&gl=US&ceid=US:en"
+    },
+    {
+      "name": "Google News – Hãng AI Trung Quốc",
+      "lang": "en",
+      "require_keyword": true,
+      "url": "https://news.google.com/rss/search?q=(DeepSeek+OR+Qwen+OR+Kimi+OR+Zhipu+OR+MiniMax+OR+Doubao+OR+%22Baidu+Ernie%22+OR+Hunyuan)+(AI+OR+model)+when:14d&hl=en-US&gl=US&ceid=US:en"
+    },
+    {
+      "name": "Google News – AI agent",
+      "lang": "en",
+      "require_keyword": true,
+      "url": "https://news.google.com/rss/search?q=(%22AI+agent%22+OR+%22AI+agents%22+OR+%22agentic+AI%22)+(launches+OR+announces+OR+unveils+OR+releases)+when:14d&hl=en-US&gl=US&ceid=US:en"
+    },
+    {
+      "name": "Google News – Mã nguồn mở AI",
+      "lang": "en",
+      "require_keyword": true,
+      "url": "https://news.google.com/rss/search?q=(%22open-source%22+OR+%22open-weight%22+OR+GitHub)+(%22AI+agent%22+OR+LLM+OR+MCP+OR+model)+when:14d&hl=en-US&gl=US&ceid=US:en"
+    },
+    {
+      "name": "TechCrunch – AI",
+      "lang": "en",
+      "require_keyword": true,
+      "url": "https://techcrunch.com/category/artificial-intelligence/feed/"
+    },
+    {
+      "name": "The Verge – AI",
+      "lang": "en",
+      "require_keyword": false,
+      "url": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml"
+    },
+    {
+      "name": "MIT Technology Review – AI",
+      "lang": "en",
+      "require_keyword": false,
+      "url": "https://www.technologyreview.com/topic/artificial-intelligence/feed"
+    },
+    {
+      "name": "The Decoder",
+      "lang": "en",
+      "require_keyword": false,
+      "url": "https://the-decoder.com/feed/"
+    },
+    {
+      "name": "Simon Willison",
+      "lang": "en",
+      "require_keyword": true,
+      "url": "https://simonwillison.net/atom/everything/"
+    },
+    {
+      "name": "Google News – AI (tiếng Việt)",
+      "lang": "vi",
+      "require_keyword": true,
+      "url": "https://news.google.com/rss/search?q=(%22AI+agent%22+OR+%22tr%C3%AD+tu%E1%BB%87+nh%C3%A2n+t%E1%BA%A1o%22+OR+ChatGPT+OR+Gemini+OR+Claude+OR+OpenAI+OR+DeepSeek)+when:14d&hl=vi&gl=VN&ceid=VN:vi"
+    },
+    {
+      "name": "GitHub – Repo AI/agent mới nổi",
+      "type": "github_search",
+      "days": 14,
+      "min_stars": 300,
+      "per_query": 12,
+      "queries": ["topic:ai-agents", "topic:agents", "topic:llm", "topic:mcp", "topic:claude-code", "agent in:name,description"]
+    },
+    {
+      "name": "GitHub – Bản phát hành của các dự án AI lớn",
+      "type": "github_releases",
+      "repos": [
+        "openai/openai-agents-python",
+        "openai/codex",
+        "anthropics/claude-code",
+        "anthropics/claude-agent-sdk-python",
+        "modelcontextprotocol/python-sdk",
+        "google/adk-python",
+        "google-gemini/gemini-cli",
+        "langchain-ai/langgraph",
+        "langchain-ai/langchain",
+        "microsoft/autogen",
+        "crewAIInc/crewAI",
+        "huggingface/transformers",
+        "huggingface/smolagents",
+        "ollama/ollama",
+        "vllm-project/vllm",
+        "ggml-org/llama.cpp",
+        "browser-use/browser-use",
+        "All-Hands-AI/OpenHands"
+      ]
+    }
+  ],
+  "exclude_title_regex": "^\\s*$",
+  "min_title_words": 4,
+  "max_age_days_by_lang": {
+    "vi": 30
+  }
+}

@@ -1,6 +1,10 @@
-# Tin Máy Chiếu
+# Bản tin (repo tin-may-chieu)
 
-App PWA (cài lên màn hình chính Android qua Chrome) gom **tin máy chiếu sắp ra mắt**, **giá máy chiếu đang bán** ở Việt Nam, và **tin kính thông minh** (tab thứ ba, chỉ có tin, chưa có giá). Người dùng nói tiếng Việt: trả lời, commit message và chữ trong app đều bằng tiếng Việt.
+App PWA tên **"Bản tin"** (cài lên màn hình chính Android qua Chrome). Menu trái chọn mảng tin:
+- **Máy chiếu**: tin tức + giá máy đang bán ở Việt Nam (thanh dưới cùng chỉ hiện ở mảng này).
+- **Kính thông minh**: chỉ có tin, chưa có giá.
+- **AI & AI agent**: tin từ các hãng AI trên thế giới, báo công nghệ, và GitHub (repo AI/agent mới nổi + bản phát hành của các dự án lớn).
+ Người dùng nói tiếng Việt: trả lời, commit message và chữ trong app đều bằng tiếng Việt.
 
 - Repo: `hoanghaidung1991/tin-may-chieu` (public), nhánh `main`.
 - App chạy trên GitHub Pages: https://hoanghaidung1991.github.io/tin-may-chieu/
@@ -12,10 +16,11 @@ App PWA (cài lên màn hình chính Android qua Chrome) gom **tin máy chiếu 
 |---|---|
 | `sources.json` | Nguồn tin (chủ yếu Google News RSS theo từ khoá + vài RSS báo), bộ lọc tiêu đề, số ngày giữ tin. |
 | `sources-kinh.json` | Nguồn tin kính thông minh. |
-| `scripts/fetch_news.py` | Gom tin → `site/data/feed.json`. Nguồn `"official": true` hiện nhãn "Từ hãng". Đối số `kinh` → đọc `sources-kinh.json`, ghi `site/data/glasses.json`; từ khoá/hãng/loại kính ở các biến `GLASS_*`. |
+| `sources-ai.json` | Nguồn tin AI. Ngoài RSS có `type: github_search` (câu tìm repo mới, ≥ `min_stars` sao) và `type: github_releases` (danh sách repo lấy bản phát hành mới nhất). |
+| `scripts/fetch_news.py` | Gom tin → `site/data/feed.json`. Nguồn `"official": true` hiện nhãn "Từ hãng". Đối số `kinh` → `sources-kinh.json` → `site/data/glasses.json` (biến `GLASS_*`); đối số `ai` → `sources-ai.json` → `site/data/ai.json` (biến `AI_*`; cần `GITHUB_TOKEN` để gọi GitHub API thoải mái). |
 | `scripts/fetch_catalog.py` | Lấy máy đang bán + giá từ **HDradio** và **Zamaco** → `site/data/catalog.json`. Chỉ chạy lại sau ~20 giờ, trừ khi có `--force`. |
 | `scripts/make_icons.py` | Tạo icon app. |
-| `site/` | 3 tab: Tin máy chiếu, Máy đang bán, Kính thông minh. Trong `app.js`, hai mảng tin dùng chung giao diện qua `TOPICS` (mỗi mảng có dữ liệu, bộ lọc riêng). Giao diện: `index.html`, `app.js`, `style.css`, `sw.js` (service worker, xem offline), `manifest.webmanifest`, `icons/`. |
+| `site/` | Menu trái (`#drawer`) chọn view: `news`, `shop` (máy chiếu), `glasses`, `ai`. Trong `app.js`, các mảng tin dùng chung giao diện qua `TOPICS` (mỗi mảng có dữ liệu, bộ lọc riêng); chủ đề không có tin bị ẩn. Giao diện: `index.html`, `app.js`, `style.css`, `sw.js` (service worker, xem offline), `manifest.webmanifest`, `icons/`. |
 | `.github/workflows/update-news.yml` | Chạy mỗi 3 giờ (cron `17 */3 * * *`), khi push lên `main`, hoặc bấm tay. Gom tin, lấy giá, commit `site/data/*.json` ("Cập nhật bản tin" bởi `news-bot`), rồi đăng Pages. |
 
 ## Cập nhật nguồn tin

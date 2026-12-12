@@ -7,6 +7,7 @@ const CATS = [
   { id: 'danh-gia', label: 'Đánh giá', short: 'Đánh giá' },
   { id: 'tu-van', label: 'Tư vấn mua', short: 'Tư vấn' },
   { id: 'khuyen-mai', label: 'Khuyến mãi', short: 'Khuyến mãi' },
+  { id: 'github', label: 'GitHub', short: 'GitHub' },
   { id: 'tin-khac', label: 'Khác', short: 'Tin khác' },
   { id: 'saved', label: 'Đã lưu' },
 ];
@@ -16,13 +17,20 @@ const TYPES = ['Siêu gần (UST)', 'Chiếu gần', 'Chiếu xa', '4K', '8K', '
   'Rạp gia đình', 'Gaming', 'Văn phòng / giáo dục', 'Trình chiếu lớn'];
 // Cùng thứ tự với GLASS_TYPES trong scripts/fetch_news.py
 const GLASS_TYPES = ['Kính AI', 'Có camera', 'Màn hình AR', 'Xem phim / chơi game', 'Âm thanh', 'Kính cận / thời trang', 'VR / headset'];
-// Hai mảng tin dùng chung giao diện bản tin: máy chiếu (news) và kính thông minh (glasses)
+// Cùng thứ tự với AI_TYPES trong scripts/fetch_news.py
+const AI_TYPES = ['AI agent', 'Mô hình mới', 'Mã nguồn mở', 'Lập trình', 'MCP / công cụ', 'Hình ảnh / video', 'Giọng nói',
+  'Robot', 'An toàn / chính sách', 'Nghiên cứu', 'Doanh nghiệp'];
+// Các mảng tin dùng chung giao diện bản tin: máy chiếu (news), kính thông minh (glasses), AI (ai)
 const TOPICS = {
   news: { file: 'data/feed.json', types: TYPES, filterKey: 'filter', typeAll: 'Mọi loại máy', fallback: 'Máy chiếu',
     search: 'Tìm model, hãng, tính năng…', reload: 'Tải lại bản tin' },
   glasses: { file: 'data/glasses.json', types: GLASS_TYPES, filterKey: 'glassFilter', typeAll: 'Mọi loại kính', fallback: 'Kính thông minh',
     search: 'Tìm kính: hãng, model, tính năng…', reload: 'Tải lại tin kính thông minh' },
+  ai: { file: 'data/ai.json', types: AI_TYPES, filterKey: 'aiFilter', typeAll: 'Mọi chủ đề', fallback: 'AI',
+    search: 'Tìm: hãng, mô hình, agent, repo…', reload: 'Tải lại tin AI' },
 };
+// Tên mảng hiện cạnh tên app; "Máy đang bán" thuộc mảng máy chiếu
+const SECTION_NAME = { news: 'Máy chiếu', shop: 'Máy chiếu', glasses: 'Kính thông minh', ai: 'AI' };
 const SEGMENTS = ['Gia đình / giải trí', 'Văn phòng / giáo dục', 'Chuyên nghiệp / sự kiện'];
 const PAGE = 30;
 const STALE_MS = 30 * 60 * 1000;
@@ -56,7 +64,7 @@ const state = {
 store.set('lastVisit', Date.now());
 for (const t of Object.values(state.topics)) if (CAT_BY_ID[t.filter.cat] === undefined) t.filter.cat = '';
 // Mảng tin đang xem: khi ở tab "Máy đang bán" thì giữ mảng máy chiếu
-const topicKey = () => (state.view === 'glasses' ? 'glasses' : 'news');
+const topicKey = () => (TOPICS[state.view] ? state.view : 'news');
 const T = () => state.topics[topicKey()];
 const TC = () => TOPICS[topicKey()];
 
@@ -164,6 +172,15 @@ function setView(view) {
   store.set('view', view);
   document.querySelectorAll('.tab').forEach(t => t.setAttribute('aria-pressed', String(t.dataset.view === view)));
   const shop = view === 'shop';
+  const projector = view === 'news' || shop;
+  document.querySelector('.tabbar').hidden = !projector;
+  document.body.classList.toggle('has-tabbar', projector);
+  $('#section-name').textContent = SECTION_NAME[view] || '';
+  document.querySelectorAll('.menu-item, .menu-sub').forEach(b => {
+    const on = b.classList.contains('menu-sub') ? b.dataset.view === view
+      : b.dataset.view === view || (b.dataset.view === 'news' && projector);
+    b.setAttribute('aria-current', String(on));
+  });
   $('#news-filters').hidden = shop;
   $('#shop-filters').hidden = !shop;
   $('#list').hidden = shop;
@@ -218,8 +235,8 @@ function renderNewsChips() {
     const count = c.id === 'saved'
       ? savedCount()
       : T().items.filter(it => matches(it, { ignoreCat: true }) && inCat(it, c.id)).length;
-    // Mảng không có tin "Từ hãng" (như kính thông minh) thì ẩn nút đó
-    if (c.id === 'official' && T().filter.cat !== 'official' && !T().items.some(it => it.official)) return null;
+    // Ẩn chủ đề mà mảng này không có tin nào (như "Từ hãng" bên kính, "GitHub" bên máy chiếu)
+    if (c.id && c.id !== 'saved' && T().filter.cat !== c.id && T().loadedAt && !count && !T().items.some(it => inCat(it, c.id))) return null;
     return chip(c.label, T().filter.cat === c.id, () => setFilter({ cat: c.id }), count);
   }).filter(Boolean));
 
@@ -526,6 +543,20 @@ $('#price').addEventListener('change', e => setShopFilter({ price: e.target.valu
 $('#sort').addEventListener('change', e => setShopFilter({ sort: e.target.value }));
 $('#refresh').addEventListener('click', () => (state.view === 'shop' ? loadShop(true) : loadNews(true)));
 document.querySelectorAll('.tab').forEach(t => t.addEventListener('click', () => setView(t.dataset.view)));
+
+/* ---------- Menu trái ---------- */
+function openDrawer(open) {
+  $('#drawer').hidden = !open;
+  $('#menu-btn').setAttribute('aria-expanded', String(open));
+  if (open) document.querySelector('.menu-item[aria-current="true"], .menu-sub[aria-current="true"]')?.focus();
+}
+$('#menu-btn').addEventListener('click', () => openDrawer(true));
+$('#drawer').addEventListener('click', e => {
+  const item = e.target.closest('[data-view]');
+  if (item) { openDrawer(false); if (item.dataset.view !== state.view) setView(item.dataset.view); }
+  else if (e.target.closest('[data-close]')) openDrawer(false);
+});
+document.addEventListener('keydown', e => { if (e.key === 'Escape' && !$('#drawer').hidden) openDrawer(false); });
 document.addEventListener('visibilitychange', () => {
   if (document.visibilityState !== 'visible') return;
   if (state.view !== 'shop' && Date.now() - T().loadedAt > STALE_MS) loadNews();
@@ -536,4 +567,4 @@ if ('serviceWorker' in navigator) {
   navigator.serviceWorker.register('sw.js').catch(() => {});
 }
 
-setView(['shop', 'glasses'].includes(state.view) ? state.view : 'news');
+setView(state.view === 'shop' || TOPICS[state.view] ? state.view : 'news');

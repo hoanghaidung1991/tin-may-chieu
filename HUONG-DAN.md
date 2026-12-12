@@ -1,6 +1,6 @@
-# Tin Máy Chiếu – hướng dẫn
+# Bản tin – hướng dẫn
 
-App là một trang web (PWA) cài được lên màn hình chính Android. Tin được gom tự động mỗi 3 giờ bằng GitHub Actions và đăng miễn phí trên GitHub Pages.
+App là một trang web (PWA) cài được lên màn hình chính Android, gồm 3 mảng chọn ở menu bên trái: Máy chiếu (tin tức + giá máy đang bán), Kính thông minh, AI & AI agent. Tin được gom tự động mỗi 3 giờ bằng GitHub Actions và đăng miễn phí trên GitHub Pages.
 
 ## Cấu trúc
 
@@ -8,7 +8,8 @@ App là một trang web (PWA) cài được lên màn hình chính Android. Tin 
 |---|---|
 | `sources.json` | Danh sách nguồn tin, bộ lọc, số ngày giữ tin. **Sửa ở đây để thêm/bớt nguồn.** |
 | `sources-kinh.json` | Nguồn tin cho mảng **Kính thông minh** (cách ghi giống `sources.json`). |
-| `scripts/fetch_news.py` | Gom tin từ các nguồn → `site/data/feed.json`. Nguồn có `"official": true` hiện nhãn "Từ hãng". Chạy `python scripts/fetch_news.py kinh` để gom tin kính thông minh → `site/data/glasses.json`. |
+| `sources-ai.json` | Nguồn tin cho mảng **AI**, kể cả nguồn GitHub (repo mới nổi, bản phát hành mới). |
+| `scripts/fetch_news.py` | Gom tin từ các nguồn → `site/data/feed.json`. Nguồn có `"official": true` hiện nhãn "Từ hãng". Chạy `python scripts/fetch_news.py kinh` (kính thông minh → `site/data/glasses.json`) hoặc `python scripts/fetch_news.py ai` (AI → `site/data/ai.json`). |
 | `scripts/fetch_catalog.py` | Lấy máy đang bán + giá từ HDradio và Zamaco → `site/data/catalog.json` (mỗi ngày 1 lần; `--force` để chạy ngay). |
 | `site/` | Giao diện app (HTML, CSS, JS, icon, service worker). |
 | `.github/workflows/update-news.yml` | Chạy gom tin mỗi 3 giờ và đăng lên GitHub Pages. |

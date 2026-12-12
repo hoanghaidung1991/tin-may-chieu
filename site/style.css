@@ -15,6 +15,7 @@
   --c-tu-van: #0d9488;
   --c-khuyen-mai: #dc2626;
   --c-tin-khac: #64748b;
+  --c-github: #16a34a;
   --radius: 14px;
   color-scheme: light dark;
 }
@@ -33,6 +34,7 @@
     --c-tu-van: #2dd4bf;
     --c-khuyen-mai: #f87171;
     --c-tin-khac: #94a3b8;
+    --c-github: #4ade80;
   }
 }
 
@@ -158,7 +160,8 @@ main { padding: 14px 12px calc(env(safe-area-inset-bottom) + 24px); max-width: 1
   background: color-mix(in srgb, var(--accent) 15%, var(--surface)); border: 1px solid color-mix(in srgb, var(--accent) 40%, transparent);
 }
 /* ---------- Thanh chuyển chế độ (dưới cùng) ---------- */
-body { padding-bottom: calc(env(safe-area-inset-bottom) + 64px); }
+body { padding-bottom: calc(env(safe-area-inset-bottom) + 16px); }
+body.has-tabbar { padding-bottom: calc(env(safe-area-inset-bottom) + 64px); }
 .tabbar {
   position: fixed; left: 0; right: 0; bottom: 0; z-index: 20;
   display: flex; justify-content: center; gap: 4px;
@@ -209,3 +212,34 @@ body { padding-bottom: calc(env(safe-area-inset-bottom) + 64px); }
 
 .empty { text-align: center; color: var(--muted); padding: 48px 0; }
 .more { display: block; margin: 18px auto 0; padding: 10px 22px; border-radius: 999px; border: 1px solid var(--line); background: var(--surface); cursor: pointer; }
+
+/* ---------- Menu trái (chọn mảng tin) ---------- */
+.brand { flex: 1; }
+#menu-btn { margin-left: -6px; }
+.brand > div { min-width: 0; }
+.brand h1 { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+h1 #section-name { font-weight: 500; font-size: .88em; color: var(--top-muted); }
+h1 #section-name:not(:empty)::before { content: "· "; }
+.drawer { position: fixed; inset: 0; z-index: 40; }
+.drawer-backdrop { position: absolute; inset: 0; background: rgb(0 0 0 / .45); animation: fade .2s ease; }
+.drawer-panel {
+  position: absolute; top: 0; bottom: 0; left: 0; width: min(300px, 82vw);
+  display: flex; flex-direction: column; gap: 2px; overflow-y: auto;
+  background: var(--surface); color: var(--text);
+  padding: calc(env(safe-area-inset-top) + 14px) 10px calc(env(safe-area-inset-bottom) + 14px);
+  box-shadow: 4px 0 24px rgb(0 0 0 / .3); animation: slide-in .22s ease;
+}
+.drawer-head { display: flex; align-items: center; gap: 10px; padding: 4px 10px 14px; margin-bottom: 6px; border-bottom: 1px solid var(--line); font-size: 1.15rem; }
+.drawer-head img { border-radius: 9px; }
+.menu-item, .menu-sub {
+  display: flex; align-items: center; gap: 12px; width: 100%; text-align: left;
+  border: 0; background: transparent; border-radius: 12px; cursor: pointer;
+}
+.menu-item { padding: 12px 12px; font-size: 1rem; font-weight: 650; margin-top: 4px; }
+.menu-item svg { color: var(--muted); flex: none; }
+.menu-sub { padding: 9px 12px 9px 46px; font-size: .92rem; color: var(--muted); }
+.menu-item[aria-current="true"], .menu-sub[aria-current="true"] { background: color-mix(in srgb, var(--accent) 15%, transparent); color: var(--accent); }
+.menu-item[aria-current="true"] svg { color: var(--accent); }
+@keyframes slide-in { from { transform: translateX(-100%); } }
+@keyframes fade { from { opacity: 0; } }
+@media (prefers-reduced-motion: reduce) { .drawer-panel, .drawer-backdrop { animation: none; } }

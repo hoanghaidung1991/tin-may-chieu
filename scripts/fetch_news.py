@@ -5,12 +5,14 @@ Chỉ dùng thư viện chuẩn của Python 3.9+. Chạy: python scripts/fetch_
 from __future__ import annotations
 
 import email.utils
+import os
 import hashlib
 import html
 import json
 import re
 import sys
 import time
+import urllib.parse
 import urllib.request
 import xml.etree.ElementTree as ET
 from datetime import datetime, timedelta, timezone
@@ -126,9 +128,54 @@ GLASS_TYPES = {
     "VR / headset": r"\bvr\b|headset|vision pro|quest|thực tế ảo",
 }
 
+# ---------- Chủ đề "AI / AI agent" (chạy: python scripts/fetch_news.py ai) ----------
+AI_BRANDS = {
+    "OpenAI": r"openai|chatgpt|\bgpt[- ]?\d|\bsora\b|\bcodex\b",
+    "Anthropic": r"anthropic|\bclaude\b",
+    "Google": r"google|gemini|deepmind|\bgemma\b|nano banana|\bveo\b",
+    "Meta": r"\bmeta\b|\bllama\b",
+    "Microsoft": r"microsoft|copilot|azure",
+    "NVIDIA": r"nvidia|nemotron",
+    "Apple": r"\bapple\b|\bsiri\b",
+    "Amazon": r"amazon|\baws\b|bedrock|alexa",
+    "xAI": r"\bxai\b|\bgrok\b",
+    "Mistral": r"mistral",
+    "DeepSeek": r"deepseek",
+    "Alibaba / Qwen": r"alibaba|\bqwen",
+    "ByteDance": r"bytedance|doubao",
+    "Baidu": r"baidu|\bernie\b",
+    "Tencent": r"tencent|hunyuan",
+    "Moonshot / Kimi": r"moonshot|\bkimi\b",
+    "Zhipu / GLM": r"zhipu|\bglm-?\d|\bz\.ai\b",
+    "MiniMax": r"minimax",
+    "Hugging Face": r"hugging ?face",
+    "Cohere": r"cohere",
+    "Perplexity": r"perplexity",
+    "Cursor": r"\bcursor\b",
+    "Samsung": r"samsung",
+    "GitHub": r"github",
+}
+AI_FOCUSED = ["OpenAI", "Anthropic", "Mistral", "DeepSeek", "Moonshot / Kimi", "Zhipu / GLM", "MiniMax", "Hugging Face", "Cohere", "Perplexity"]
+AI_KEYWORD = (r"\bai\b|a\.i\.|artificial intelligence|agent|agentic|\bllms?\b|\bgpt|chatbot|chatgpt|claude|gemini|copilot|"
+              r"machine learning|deep learning|neural|\bmodel|\bmcp\b|trí tuệ nhân tạo|tác tử|mô hình")
+AI_TYPES = {
+    "AI agent": r"agent|agentic|tác tử|trợ lý tự động",
+    "Mô hình mới": r"\bmodels?\b|\bllms?\b|gpt-?\d|gemini \d|claude \w+ \d|llama \d|qwen ?\d|mô hình",
+    "Mã nguồn mở": r"open[- ]source|open[- ]weights?|github|hugging ?face|mã nguồn mở",
+    "Lập trình": r"\bcod(?:e|ing|er)\b|developer|\bsdk\b|\bapi\b|copilot|cursor|codex|claude code|lập trình",
+    "MCP / công cụ": r"\bmcp\b|model context protocol|tool use|tools?\b|plugin|framework",
+    "Hình ảnh / video": r"\bimage|video|sora|\bveo\b|nano banana|midjourney|hình ảnh",
+    "Giọng nói": r"voice|speech|audio|giọng nói",
+    "Robot": r"robot",
+    "An toàn / chính sách": r"safety|regulat|policy|\blaws?\b|lawsuit|copyright|\bban\b|security|an toàn|luật|quy định|kiện",
+    "Nghiên cứu": r"research|paper|benchmark|study|nghiên cứu",
+    "Doanh nghiệp": r"enterprise|business|funding|raises|\bipo\b|valuation|revenue|acquir|doanh nghiệp|gọi vốn|doanh thu",
+}
+
 TOPIC_FILES = {  # chủ đề -> (tệp nguồn, tệp kết quả)
     "may-chieu": ("sources.json", "feed.json"),
     "kinh": ("sources-kinh.json", "glasses.json"),
+    "ai": ("sources-ai.json", "ai.json"),
 }
 
 
@@ -143,6 +190,73 @@ def use_topic(topic: str) -> None:
         PROJECTOR_FOCUSED = GLASS_FOCUSED
         KEYWORD_RE = re.compile(GLASS_KEYWORD, re.I)
         TYPE_RE = {k: re.compile(v, re.I) for k, v in GLASS_TYPES.items()}
+    elif topic == "ai":
+        BRAND_RE = {k: re.compile(v, re.I) for k, v in AI_BRANDS.items()}
+        PROJECTOR_FOCUSED = AI_FOCUSED
+        KEYWORD_RE = re.compile(AI_KEYWORD, re.I)
+        TYPE_RE = {k: re.compile(v, re.I) for k, v in AI_TYPES.items()}
+
+
+# ---------- Nguồn GitHub (dùng API, không phải RSS) ----------
+def github_api(path: str, params: dict | None = None):
+    url = "https://api.github.com/" + path + ("?" + urllib.parse.urlencode(params) if params else "")
+    headers = {"User-Agent": UA, "Accept": "application/vnd.github+json"}
+    token = os.environ.get("GITHUB_TOKEN")
+    if token:  # trên GitHub Actions có sẵn, giới hạn gọi API cao hơn
+        headers["Authorization"] = "Bearer " + token
+    with urllib.request.urlopen(urllib.request.Request(url, headers=headers), timeout=30) as r:
+        return json.loads(r.read())
+
+
+def github_items(src: dict, now: datetime) -> list[dict]:
+    """github_search: repo mới tạo đang được nhiều sao; github_releases: bản phát hành mới nhất của các repo lớn."""
+    base = {"summary": "", "site": "GitHub", "lang": "en", "_require": False,
+            "official": False, "fixed_category": "github"}
+    out = []
+    if src["type"] == "github_search":
+        since = (now - timedelta(days=src.get("days", 14))).date().isoformat()
+        seen = set()
+        for q in src["queries"]:
+            data = github_api("search/repositories", {
+                "q": f"{q} created:>{since} stars:>{src.get('min_stars', 200)}",
+                "sort": "stars", "order": "desc", "per_page": src.get("per_query", 15)})
+            for r in data.get("items", []):
+                if r["full_name"] in seen or r.get("fork") or r.get("archived"):
+                    continue
+                seen.add(r["full_name"])
+                desc = clean_text(r.get("description") or "", 160)
+                facts = [f"★ {r['stargazers_count']:,} sao".replace(",", "."), r.get("language") or "",
+                         ", ".join((r.get("topics") or [])[:5])]
+                out.append({**base,
+                            "_id": "gh-repo-" + r["full_name"].lower(),
+                            "_update": True,   # số sao thay đổi -> ghi đè bản cũ
+                            "title": f"Repo mới nổi: {r['full_name']}" + (f" – {desc}" if desc else ""),
+                            "link": r["html_url"],
+                            "summary": " · ".join(f for f in facts if f),
+                            "image": f"https://opengraph.githubassets.com/1/{r['full_name']}",
+                            "published": r["created_at"]})
+            time.sleep(2)
+    elif src["type"] == "github_releases":
+        for repo in src["repos"]:
+            try:
+                rel = github_api(f"repos/{repo}/releases/latest")
+            except Exception as e:  # repo không có bản phát hành: bỏ qua
+                print(f"     {repo}: {e}", file=sys.stderr)
+                continue
+            name = (rel.get("name") or rel.get("tag_name") or "").strip()
+            body = re.sub(r"<!--.*?-->", " ", rel.get("body") or "", flags=re.S)
+            body = re.sub(r"[#*`>_\[\]]|\(https?://[^)]*\)", " ", body)
+            out.append({**base,
+                        "_id": "gh-rel-" + repo.lower(),   # mỗi repo chỉ giữ bản mới nhất
+                        "_update": True,
+                        "title": f"Bản phát hành mới: {repo} {rel.get('tag_name', '')}"
+                                 + (f" – {name}" if name and name != rel.get("tag_name") else ""),
+                        "link": rel["html_url"],
+                        "summary": clean_text(body, 240),
+                        "image": f"https://opengraph.githubassets.com/1/{repo}",
+                        "published": rel.get("published_at") or now.isoformat()})
+            time.sleep(0.5)
+    return out
 
 NS = {
     "atom": "http://www.w3.org/2005/Atom",
@@ -234,7 +348,7 @@ def classify(item: dict) -> None:
     text = f"{item['title']} {item['summary']}"
     item["brands"] = [b for b, r in BRAND_RE.items() if r.search(text)]
     item["types"] = [t for t, r in TYPE_RE.items() if r.search(text)]
-    item["category"] = next((c for c, r in CATEGORY_RULES if r.search(item["title"])), "tin-khac")
+    item["category"] = item.get("fixed_category") or next((c for c, r in CATEGORY_RULES if r.search(item["title"])), "tin-khac")
 
 
 def norm_key(title: str) -> str:
@@ -268,7 +382,10 @@ def main() -> int:
         if n:
             time.sleep(2)  # tránh bị Google News chặn (HTTP 429)
         try:
-            items = parse_feed(fetch(src["url"]), src)
+            if src.get("type", "rss").startswith("github"):
+                items = github_items(src, now)
+            else:
+                items = parse_feed(fetch(src["url"]), src)
             kept = 0
             for it in items:
                 need = it.pop("_require")
@@ -277,18 +394,22 @@ def main() -> int:
                 if exclude.search(it["title"]) or len(it["title"].split()) < min_words:
                     continue
                 text = it["title"] + " " + it["summary"]
-                # require_keyword: true = phải có chữ "máy chiếu/projector";
-                # "brand" = có chữ đó HOẶC tên một hãng máy chiếu (dùng cho thông cáo báo chí)
+                # require_keyword: true = phải có từ khoá của chủ đề (máy chiếu / kính / AI);
+                # "brand" = có từ khoá HOẶC tên một hãng chuyên của chủ đề
                 if need == "brand":
                     if not (KEYWORD_RE.search(text) or any(BRAND_RE[b].search(text) for b in PROJECTOR_FOCUSED)):
                         continue
                 elif need and not KEYWORD_RE.search(text):
                     continue
                 classify(it)
-                it["id"] = norm_key(it["title"])
+                it["id"] = it.pop("_id", None) or norm_key(it["title"])
+                update = it.pop("_update", False)
                 it.setdefault("published", None)
                 it["published"] = it["published"] or now.isoformat()
                 old = merged.get(it["id"])
+                if old and update:  # tin GitHub: thay bằng số liệu mới (số sao, bản phát hành mới)
+                    merged[it["id"]] = it
+                    continue
                 if old:
                     if not old.get("image") and it["image"]:
                         old["image"] = it["image"]
