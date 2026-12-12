@@ -1,25 +1,25 @@
 {
- "updated": "2026-12-12T19:52:29.147228+00:00",
+ "updated": "2026-12-12T20:25:08.499856+00:00",
  "sources": [
   {
    "name": "OpenAI News",
    "ok": true,
-   "new": 1269
+   "new": 1258
   },
   {
    "name": "Google AI Blog",
    "ok": true,
-   "new": 20
+   "new": 11
   },
   {
    "name": "NVIDIA Blog",
    "ok": true,
-   "new": 11
+   "new": 8
   },
   {
    "name": "AWS Machine Learning",
    "ok": true,
-   "new": 20
+   "new": 0
   },
   {
    "name": "Mistral AI",
@@ -29,77 +29,77 @@
   {
    "name": "Hugging Face Blog",
    "ok": true,
-   "new": 908
+   "new": 895
   },
   {
    "name": "GitHub Blog – AI & ML",
    "ok": true,
-   "new": 10
+   "new": 4
   },
   {
    "name": "Website chính thức các hãng AI",
    "ok": true,
-   "new": 77
+   "new": 57
   },
   {
    "name": "Google News – Các hãng AI lớn",
    "ok": true,
-   "new": 90
+   "new": 13
   },
   {
    "name": "Google News – Hãng AI Trung Quốc",
    "ok": true,
-   "new": 68
+   "new": 22
   },
   {
    "name": "Google News – AI agent",
    "ok": true,
-   "new": 92
+   "new": 4
   },
   {
    "name": "Google News – Mã nguồn mở AI",
    "ok": true,
-   "new": 74
+   "new": 23
   },
   {
    "name": "TechCrunch – AI",
    "ok": true,
-   "new": 11
+   "new": 0
   },
   {
    "name": "The Verge – AI",
    "ok": true,
-   "new": 10
+   "new": 1
   },
   {
    "name": "MIT Technology Review – AI",
    "ok": true,
-   "new": 10
+   "new": 4
   },
   {
    "name": "The Decoder",
    "ok": true,
-   "new": 8
+   "new": 0
   },
   {
    "name": "Simon Willison",
    "ok": true,
-   "new": 8
+   "new": 2
   },
   {
    "name": "Google News – AI (tiếng Việt)",
    "ok": true,
-   "new": 87
+   "new": 14
   },
   {
    "name": "GitHub – Repo AI/agent mới nổi",
    "ok": true,
-   "new": 39
+   "new": 24
   },
   {
    "name": "GitHub – Bản phát hành của các dự án AI lớn",
    "ok": true,
-   "new": 18
+   "new": 5
   }
  ],
  "items": [
@@ -511,6 +511,20 @@
    ],
    "category": "tin-khac",
    "id": "8dfc4f324ded816f"
+  },
+  {
+   "title": "Ba hướng đi cho Việt Nam trong cuộc đua trí tuệ nhân tạo toàn cầu",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOX2FhZnhjQ2JQS2xPU3lyMTBPRWpVbFUtVnVZRi16eEFmbjJIWTJwZi1wMnVfN0F0amZ2ZHZpMHFhSkRsam1yRDBZeWRTRjhmNnhLekp3dDI3WmFRSlNwbU5wRVNQMHZ2ZWFzRXpNR3pkY2hnMXByczh4YlRhNFF5TWlSbnpWckZYSTNBdlJHOWpmazcxdEQ0aWJXZXp4TGR0bUpCYWFWNlhPMmlFNGFzMUVTX2Z0azdrbW1Mak93WWh5Z3lIbGc?oc=5",
+   "summary": "",
+   "image": "",
+   "site": "Bao Vinh Long",
+   "published": "2026-12-12T11:36:22+00:00",
+   "lang": "vi",
+   "official": false,
+   "brands": [],
+   "types": [],
+   "category": "tin-khac",
+   "id": "68d838a669624de1"
   },
   {
    "title": "OpenAI reportedly misses nearly all November targets while still eyeing a 2027 IPO",
@@ -933,7 +947,7 @@
    "id": "9c74f52f35b210b5"
   },
   {
-   "summary": "★ 381 sao · Python · ai-coding, antigravity, claude-code, codex, cursor",
+   "summary": "★ 384 sao · Python · ai-coding, antigravity, claude-code, codex, cursor",
    "site": "GitHub",
    "lang": "en",
    "official": false,
@@ -1038,6 +1052,24 @@
    "types": [],
    "category": "tin-khac",
    "id": "024b71aa6aa43d4f"
+  },
+  {
+   "title": "OpenAI unveils GPT-6.3 Astra with longer-running task abilities",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOOTFIRXZVTjA5elNhSk53TDJmeFprZXpoalExQ3hHMlFLU3ZuOVI3OGtlejVMS2RxVzFuaXdSOThybUdERGVMeHQyRmJzUHdCb3RJbWhHV1ktSGZtVnA0VmpOMWlUZ2Q3QUx3U0Rzai1IWXFaeDJNa1VIODhfRVZZNUJneXVHMXR3Sm9oM0p0T0Q?oc=5",
+   "summary": "",
+   "image": "",
+   "site": "Tech in Asia",
+   "published": "2026-12-12T01:42:00+00:00",
+   "lang": "en",
+   "official": false,
+   "brands": [
+    "OpenAI"
+   ],
+   "types": [
+    "Mô hình mới"
+   ],
+   "category": "ra-mat",
+   "id": "b05cb8946d32fab8"
   },
   {
    "title": "OpenAI launches flagship GPT-6.3 model with efficiency, video processing improvements",
@@ -1295,7 +1327,24 @@
    "id": "67f5c95449c44c42"
   },
   {
-   "summary": "★ 793 sao · Python · ai-trading, algorithmic-trading, alpaca, backtesting, chatgpt",
+   "title": "Amodei Won't Pause AI, DeepSeek Is 30x Cheaper, and Claude Found a Dwarf Planet in Five Hours",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5Jc2dvc3R4Rk1TVGhra3BlNEozUjZMR0hZQm1ZT05PZ21GSWd0eV9YbHdSeE90WW9IUFhVSmswbG1wMXhBVUlBZFA0MTVVdDdNeUhvNF9XUXloRlU?oc=5",
+   "summary": "",
+   "image": "",
+   "site": "BigGo Finance",
+   "published": "2026-12-11T22:08:00+00:00",
+   "lang": "en",
+   "official": false,
+   "brands": [
+    "Anthropic",
+    "DeepSeek"
+   ],
+   "types": [],
+   "category": "tin-khac",
+   "id": "adbd1a2f76a2d7f1"
+  },
+  {
+   "summary": "★ 800 sao · Python · ai-trading, algorithmic-trading, alpaca, backtesting, chatgpt",
    "site": "GitHub",
    "lang": "en",
    "official": false,
@@ -1616,6 +1665,26 @@
    ],
    "category": "ra-mat",
    "id": "b2998e60ce8cd3ab"
+  },
+  {
+   "title": "OpenAI Launches GPT-6.3 Astra With Native Audio and Video Skills",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxORV9VNFc2Z3J2RjNBSkJ3VzlPRVA0dzZEdXBYemdnbEpPRUpmSm5Yb3l5VzE1SXBqNndkeFEtdi1uRC16STFrVm85YnN6d2JsRTVWUFJmMHFHWWoyU1R6bFJNNHp2cTR6LUx6WnNwUlFOVGdDTE9FMklGb0JVWHV3dlkzdVpmNnZ4TUNOdklGYmlUeVExS3hR?oc=5",
+   "summary": "",
+   "image": "",
+   "site": "Small Business Trends",
+   "published": "2026-12-11T20:20:00+00:00",
+   "lang": "en",
+   "official": false,
+   "brands": [
+    "OpenAI"
+   ],
+   "types": [
+    "Mô hình mới",
+    "Hình ảnh / video",
+    "Giọng nói"
+   ],
+   "category": "ra-mat",
+   "id": "c2f188d8a8b28927"
   },
   {
    "title": "OpenAI launches GPT-6.3 Astra with native audio and video intelligence and persistent mode",
@@ -1996,6 +2065,25 @@
    "types": [],
    "category": "tin-khac",
    "id": "5ce1f5a1bb990f15"
+  },
+  {
+   "title": "Alibaba’s Qwen team unveils Qwen-SVG, a model that builds cartoons entirely as code",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE8ybkN0WXlVUGZkanF4YUpVMnAxQXNkVHdHQ3VYRzVmNDJSTDd1amhwYUpzR3RMSHZ6aTBsNFp4VEhIU3lFbS1JRUZMSGJsRDlNZnVWenpDOWYzUXhESkVHVTZyb1hodVVHb0E?oc=5",
+   "summary": "",
+   "image": "",
+   "site": "Crypto Briefing",
+   "published": "2026-12-11T17:52:55+00:00",
+   "lang": "en",
+   "official": false,
+   "brands": [
+    "Alibaba / Qwen"
+   ],
+   "types": [
+    "Mô hình mới",
+    "Lập trình"
+   ],
+   "category": "ra-mat",
+   "id": "8ba53512025784e5"
   },
   {
    "title": "Cách Mozilla dùng GPT-6 Cyber tìm ra 146 lỗi Firefox",
@@ -2826,6 +2914,24 @@
    "id": "a75917cb9bdc270d"
   },
   {
+   "title": "MiniMax Says M4 Frontier Capabilities Exceeded Expectations; Public Release Restricted, Internal Model Opened for Limited Testing",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1qNXdDSzhCN2FFR2hOVFBoLTByeEpmbTlGVE1pbkE3ZUJqUFdfRkNXX3VzbHU3ZHJoQ2twc2dWZlJiOXhBTGVOeHczcE04RDV1Qnc5WWMxcTRaUVAwREdURTdwRFZOeUF0cy1WTU1YSzM0bDNJb2c?oc=5",
+   "summary": "",
+   "image": "",
+   "site": "BigGo Finance",
+   "published": "2026-12-11T06:55:00+00:00",
+   "lang": "en",
+   "official": false,
+   "brands": [
+    "MiniMax"
+   ],
+   "types": [
+    "Mô hình mới"
+   ],
+   "category": "ra-mat",
+   "id": "54a67a33b134cb89"
+  },
+  {
    "title": "Claude opdagede en ny planet.",
    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBZM3RtVXJ2dDRJdm1RTklvTHFuM3BYd041Ny04T0h1d0lMc2FHSzNkUjFTbl9JUkc4aFA1Mk5KVlY4cFRxcGhLd196OWpQbjVwRU1qUlRUVjBMenhiaHJpU01BRHpSYms?oc=5",
    "summary": "",
@@ -2980,6 +3086,22 @@
    "id": "fc5651c82f00b897"
   },
   {
+   "title": "Claude phát hiện hành tinh mới",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE95d29NTEdOdklJdndReUlZS0pza0tNS0RydmhVcXFtc0lTaWlsU0gwZ0laZ184X1ctSEZ6dUZwUk44U0x2aDBZU0VRSVpZX2dTeDJvcW52ZTQ3TE9lSV9PcmR5RQ?oc=5",
+   "summary": "",
+   "image": "",
+   "site": "Vietnam.vn",
+   "published": "2026-12-11T04:46:36+00:00",
+   "lang": "vi",
+   "official": false,
+   "brands": [
+    "Anthropic"
+   ],
+   "types": [],
+   "category": "ra-mat",
+   "id": "6c5ae7402765ee4f"
+  },
+  {
    "title": "Người Việt sinh năm 1992 từng làm ở OpenAI, tham gia phát triển AI của Elon Musk: Nay về nước làm Giám đốc ngân hàng",
    "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNU3VlTFhiQVF4eldoaERGUERpc1J6UlhIRkowWU5UUnRLeUxkWVRNMEpua3hnSWRETThGTmx4SXUtZjV0TTdfblNZNk5FYmtFWWxqbUZselNzc1lsVmN5WWtfY2dmTlZmdWUxc29oR2pVMWtNZHd4MkhneU51WUpUdDFEQlFkR2lNYm9KSEZOWEd4VHAwM0JEWk9nY3BvUmxzeF9hMkJFcWlpRm9LWUw2TC13em1sd3ZXelNpNEhwSHJQbVAtYXcyam8xMXRpMXBfWGd1emxNX0RqUzVPZEJBSlQzZThrMlJHVEE?oc=5",
    "summary": "",
@@ -3058,6 +3180,20 @@
    "types": [],
    "category": "tin-khac",
    "id": "6a755b81088e1b4b"
+  },
+  {
+   "title": "Ứng dụng trí tuệ nhân tạo trong can thiệp động mạch vành tại Huế",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQWk4wcmd6ZUloeE5MRjRDdXFoMjd5Vnc4WnMzTm1XeFhYc2t3eFlnM0pEYmtvNHR6djJqajVmTmtjUDQxZWVtWDRxbUVkNU1mbHhRSmxWYzRPMFRHcV9uTEhkMnR5R1I4RHpVcEFIdlNRaXFPdWRVMzlySXdFcG9uSjhDVEtCZDBaVU11SF9yYTNOOXNsUFYySG5KcGdlZTVHMVE?oc=5",
+   "summary": "",
+   "image": "",
+   "site": "Báo Công An Đà Nẵng",
+   "published": "2026-12-11T02:45:00+00:00",
+   "lang": "vi",
+   "official": false,
+   "brands": [],
+   "types": [],
+   "category": "tin-khac",
+   "id": "be5b963539f78d11"
   },
   {
    "title": "OpenAI tuyên bố AI giải bài toán trăm năm: Con người sắp mất khả năng kiểm chứng?",
@@ -3461,6 +3597,24 @@
    "types": [],
    "category": "ra-mat",
    "id": "bf78338f40ec59ca"
+  },
+  {
+   "title": "Jensen Huang says Nvidia will ‘retain ownership’ of AI cloud systems to combat chip smuggling",
+   "link": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing",
+   "summary": "Nvidia CEO Jensen Huang says the company will adopt a new compliance policy in response to concerns about chip smuggling. In remarks prepared for a closed-door hearing before the US House Intelligence Committee, Huang says Nvidia will \"retain ownership\" of the computer systems it supplies to…",
+   "image": "",
+   "site": "The Verge",
+   "published": "2026-12-10T21:28:16+00:00",
+   "lang": "en",
+   "official": false,
+   "brands": [
+    "NVIDIA"
+   ],
+   "types": [
+    "An toàn / chính sách"
+   ],
+   "category": "tin-khac",
+   "id": "c7628fe8735414f4"
   },
   {
    "title": "Anthropic Launches Claude Duet in Over 150 Countries",
@@ -4145,7 +4299,7 @@
    "id": "3df67104eb198417"
   },
   {
-   "summary": "★ 5.675 sao · Python · abliterated, cli, gguf, llm, local-ai",
+   "summary": "★ 5.688 sao · Python · abliterated, cli, gguf, llm, local-ai",
    "site": "GitHub",
    "lang": "en",
    "official": false,
@@ -4616,6 +4770,24 @@
    ],
    "category": "ra-mat",
    "id": "1f8ebebfa8c96ce8"
+  },
+  {
+   "title": "OpenAI khôi phục ChatGPT Web và Codex Web sau khi lỗi tăng cao",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNZEd3Tlo2cDNUYzQtbjg1a0JZLU5pdlBkMEdDSnZoT043NlZ6WVdOY1ZZR2FrR3ZBbldNRlFuLWF0MllVTkVMOHBmTEFaNDA1M0ZrbF8tMVcwMXQ2UkQ4WmVqWExBSElGMTFUNGYxaUk1Q05QcExUTGhOMVhTSVZDendkaTNnOFJNd2RSelhhOE5IUQ?oc=5",
+   "summary": "",
+   "image": "",
+   "site": "Unite.AI",
+   "published": "2026-12-10T11:03:02+00:00",
+   "lang": "vi",
+   "official": false,
+   "brands": [
+    "OpenAI"
+   ],
+   "types": [
+    "Lập trình"
+   ],
+   "category": "tin-khac",
+   "id": "03de6d50461aad4f"
   },
   {
    "title": "WARNING: Chinese AI Model Kimi K3.1 Pro Matches Power of Restricted US Models",
@@ -5446,6 +5618,22 @@
    "id": "0fe4c51184421a7a"
   },
   {
+   "title": "تم الكشف عن تفاصيل من محادثة بين ChatGPT ومرتكب حادث إطلاق النار في المدرسة الكندية.",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQRGRLMVNud3Itdk9GN1BHYjRXd2I4R01vQkdLUHpxZHg1cDdCV2pxSlJXVGFDZ1dyYjNiR19mcmx1Y0RWeHNGaW1Cb1RNalJOc1U4OGpBYUZCUkc0NndYRnZ6QTdIX2RRTEtJZ3VKNkNySDQzeHAyTWZJLUpxY245eEp4azNHZ1dDNjZjc19iLXpGTERtQ2NQaGxJY1hqYng4S3FPRw?oc=5",
+   "summary": "",
+   "image": "",
+   "site": "Vietnam.vn",
+   "published": "2026-12-10T01:09:42+00:00",
+   "lang": "vi",
+   "official": false,
+   "brands": [
+    "OpenAI"
+   ],
+   "types": [],
+   "category": "tin-khac",
+   "id": "fc9050a02bf44f3a"
+  },
+  {
    "title": "Kimi K3.1 Pro matches Claude Mythos 5 in UK AI Security Institute network attack test",
    "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5JcS1sN3loblVlcV91VzByZ2w0OURuVlNHaU5LN0l6OXNFd1U3UjRkU18zS2tJT21nM2ktWWtxeno1STFwY2pNUDBGWnNMTkN0X1N1bVR0bjVwbDIzSHNUTDV1QXBheHNwdkNsejlNVVVRZkh1MTVhU09R?oc=5",
    "summary": "",
@@ -5632,7 +5820,7 @@
    "id": "5a2cc798b8827ce8"
   },
   {
-   "summary": "★ 1.020 sao · agentic-ai, ai-agents, coding-agents, developer-tools, factories-as-code",
+   "summary": "★ 1.028 sao · agentic-ai, ai-agents, coding-agents, developer-tools, factories-as-code",
    "site": "GitHub",
    "lang": "en",
    "official": false,
@@ -6169,7 +6357,23 @@
    "id": "bbd7e40c6ae8940e"
   },
   {
-   "summary": "★ 1.002 sao · Python",
+   "title": "UK launches investigation into Meta’s AI dominance on WhatsApp",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQbHFaUU83SkVOeFctMURaOXVEU1NFazlqaVNReVh0dnYxUE1LWW5XM2tmWnNHUG52SlctV05tdDZLcVpNYzJLOHI3VG9WQ2F3bkJzb2FUaXc0bGRuVkFBOXM3bDBPRC1qQnF5ekstSGtWYjJqLTAxdWVJclRodWV4b2NpeDRvQlNoTmtWbjNUMlg3UUtYdDRLVVJOM3I3Zw?oc=5",
+   "summary": "",
+   "image": "",
+   "site": "Euronews.com",
+   "published": "2026-12-09T16:59:57+00:00",
+   "lang": "en",
+   "official": false,
+   "brands": [
+    "Meta"
+   ],
+   "types": [],
+   "category": "ra-mat",
+   "id": "1979db37ce997541"
+  },
+  {
+   "summary": "★ 1.004 sao · Python",
    "site": "GitHub",
    "lang": "en",
    "official": false,
@@ -6186,6 +6390,25 @@
    ],
    "category": "github",
    "id": "gh-repo-maobao-ai/banana3-25d-parallax"
+  },
+  {
+   "title": "Google Launches Global Rollout of Gemini AI Agent for Enterprises",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNYV9MZEdHeld6cGhhZTdoVF90cnpxRkNRWDlHVmFGUzRUbjVRR1pDa1FJRlNRWTQxUGlsQVp6eU9wcEV0Y1loZUFNRHJsUWM4d3phV2VJOE5NaWhkSTJDZFdtalhRNXRyWjIzbU5oVVgyaXVCTURBSml3RlhaSlRqb2Q5TGVnd21sT0pCM0JKcEJfVWM?oc=5",
+   "summary": "",
+   "image": "",
+   "site": "ForkLog",
+   "published": "2026-12-09T16:28:16+00:00",
+   "lang": "en",
+   "official": false,
+   "brands": [
+    "Google"
+   ],
+   "types": [
+    "AI agent",
+    "Doanh nghiệp"
+   ],
+   "category": "ra-mat",
+   "id": "9d44dd1998bb6c17"
   },
   {
    "title": "SmallBusinessLoans Launches Alto: A Salesforce-Powered AI Agent for 24/7 SMB Financing Guidance",
@@ -6621,7 +6844,7 @@
    "id": "492498d7efc3f3ce"
   },
   {
-   "summary": "★ 2.879 sao · TypeScript · 2d-animation, agent-skills, ai-agent, anime, arkit",
+   "summary": "★ 2.883 sao · TypeScript · 2d-animation, agent-skills, ai-agent, anime, arkit",
    "site": "GitHub",
    "lang": "en",
    "official": false,
@@ -6829,6 +7052,20 @@
    "id": "86e59bcfa9b130ff"
   },
   {
+   "title": "Trí tuệ nhân tạo mở hướng phát triển nông nghiệp bền vững tại ĐBSCL",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPRlJGcGVKcDI0UU90QlhTd0NrWG5BS0R1aHRuZ2Y5aWdNVEJCM2RHbklxMWxteVc1YktQd2k2NGV3ZlpJZE9GcG15eWliZV9wWnFtUXphNGdrNmxYdFplWFRYRjFXbFg2d1lmNDBaRGFUYWJLd25FeVpFZW1rM3VmV1lzbkwyZjVWMV9jbHlCRGdaVnV3bkdpYTY5aV9RTmhRYWtPS3FCaw?oc=5",
+   "summary": "",
+   "image": "",
+   "site": "Laodong.vn",
+   "published": "2026-12-09T10:44:30+00:00",
+   "lang": "vi",
+   "official": false,
+   "brands": [],
+   "types": [],
+   "category": "tin-khac",
+   "id": "908e3c7f66a5a6b1"
+  },
+  {
    "title": "Zscaler launches AI agent security tools built on OpenAI and Nvidia models",
    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1uMVYtdzZ1OW9kNWRPS3dLU3Y0eWdrUTRHYUtMMmN1cjBXdjFuM09JMjU4YkM1X1JkeVJwZUNab2tIdHNlVTZaNmd5a09WLWR4ZE55ZlhkVEpoeXhzcmZiSU1CUF9palJlRXJlZGQ0NmhIU3JkNFE?oc=5",
    "summary": "",
@@ -6849,6 +7086,23 @@
    ],
    "category": "ra-mat",
    "id": "9e5054891484d7ed"
+  },
+  {
+   "title": "World Cup, giá vàng và ChatGPT dẫn đầu xu hướng tìm kiếm Google 2026",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNTTVqTlozVXVQWjNuZ1N6aWpSalRaRi1aRy1Hand2OVlrYVdKVUU1NXpjYzdueTN5WmpFWVdiUkZONzl1U1ZFeE1UcWJIbi1kOVFuZ3ZqZmozbXRfREJYWnlIMTVxOTg0X0ZLMm0xM016QThTb2p3b0F3TGNUUTNudjJHdUVWYmMyTVBBYXRpZlFzdTQ2TmFhOThjaXlMNGkxcHBTVGhHMjZJbEQ3?oc=5",
+   "summary": "",
+   "image": "",
+   "site": "Laodong.vn",
+   "published": "2026-12-09T10:16:16+00:00",
+   "lang": "vi",
+   "official": false,
+   "brands": [
+    "OpenAI",
+    "Google"
+   ],
+   "types": [],
+   "category": "tin-khac",
+   "id": "983bb7b89fb51549"
   },
   {
    "title": "Türkiye to launch BILGE, its domestic open source AI model family | Daily Sabah",
@@ -6918,6 +7172,22 @@
    ],
    "category": "ra-mat",
    "id": "24dd3c20f00cf160"
+  },
+  {
+   "title": "Vượt cả ChatGPT và Messi, giá vàng thế giới lọt top 3 xu hướng tìm kiếm của người Việt năm 2026",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQRy1YS2hsOUZCZl9VVGVjT2V5cFRfRGxfZnpfVHAzMHJ2c2dqTFZ2WTZ4MTQxQU0tUXdkRmxvSlEwSnVUbGw5cnV5RkU2OEcwVko1aHVoYUg1M2w2MjJIQ3ExeklqS3lOZm14UXlwZ2g1TUhqS19MaDN4Y1ZLS3lXUTRCZU1xaDhwXzQxNFRXM25FOGhVTFFKUEE3X1VaYWZBaVdwNDJWWGxuTHpPbjJyX3lBNlR4VUI4amJIamZSdWQ1LVlfMXFxUg?oc=5",
+   "summary": "",
+   "image": "",
+   "site": "Tạp chí Nhịp sống thị trường",
+   "published": "2026-12-09T09:21:01+00:00",
+   "lang": "vi",
+   "official": false,
+   "brands": [
+    "OpenAI"
+   ],
+   "types": [],
+   "category": "tu-van",
+   "id": "41071900fa69c8ff"
   },
   {
    "title": "Alibaba folds DingTalk, Qwen Office into new enterprise AI unit",
@@ -7896,7 +8166,7 @@
    "id": "cf738e2d0eceb74b"
   },
   {
-   "summary": "★ 326 sao · Swift · apple-silicon, ios, iphone, llm, local-llm",
+   "summary": "★ 329 sao · Swift · apple-silicon, ios, iphone, llm, local-llm",
    "site": "GitHub",
    "lang": "en",
    "official": false,
@@ -7972,7 +8242,7 @@
    "id": "gh-rel-vllm-project/vllm"
   },
   {
-   "summary": "★ 1.051 sao · Rust · ai, ai-agents, automation, claude-code, cli",
+   "summary": "★ 1.053 sao · Rust · ai, ai-agents, automation, claude-code, cli",
    "site": "GitHub",
    "lang": "en",
    "official": false,
@@ -8531,287 +8801,6 @@
    ],
    "category": "tin-khac",
    "id": "a0692d0cce2ec83a"
-  },
-  {
-   "title": "Cohere updates its open source transcription model, launches a nano version",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQNU55WDBrUGZIU3ViTG1SSkpqanhKaVR5OFQ4MGxJa3M4MmFVR0pnaW9xZXJ1R3pubkt4WnQ5UUtLcy1UWm1vRjhWMWNnZkxyX05ka3ZfaXdKQTBrUl9jNzV0TWRvX2xzbm9qR3hkb3ZPcWVJQk5UXy1UWUlFVEVhakJ1MWtZYll3X3IyYjZLTXhOcnR0NFdsUXdvdFFKMW5wX1NpbTNNeS1oMnVEOHc?oc=5",
-   "summary": "",
-   "image": "",
-   "site": "TechCrunch",
-   "published": "2026-12-07T14:00:00+00:00",
-   "lang": "en",
-   "official": false,
-   "brands": [
-    "Cohere"
-   ],
-   "types": [
-    "Mô hình mới",
-    "Mã nguồn mở"
-   ],
-   "category": "ra-mat",
-   "id": "48f1e0d89ce298ab"
-  },
-  {
-   "title": "Restricted AI may be needed amid encryption fears: MiniMax safety head",
-   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPY2poMVhzbUZPRVFNaC1qaUhIUGI2Tl8xanJFUFpHcHlhbTRVeU01VldZZnRYZVVMRHV1TTdQQ3FQek81VUEySndnUDdFUm5mbnNLaGdjendUOU44MHZad0ZDZFU1QVpRc3hMTkNJcFpkU0pINHpKaGR1ZkN5U2xQVHRhMFFiQmNTRXV6SjhJOC1kLW9fQk5Kc01oUGtxVFoxRGV5OXl3TV8zVVVNQmF6a1ZRN0UzQ3VrOGpfM3JhR0ducGJWbGNGdW53WjdvV3NKeDRjNWhCUdIB1wFBVV95cUxQNkQ0MVVBOF8zemdvdGMtQ3lweGE1MEV5Rlg5Rk90dzQxNTY1cExVN3p5TFdMOFFKSlU5Q0dYeldWNFJRV3ViQ0oyd1ZLMHF2THprVFJwN0NZOGZPdWNnWWQ2OE9hMVppWTZMcXpQaVRJYk9YZTRfeDNUdTlvTE5zaUtGbzJxaDB2UHR6Z1VWOWhWX3kwQnMxTElJVkRnRkZOS3FXSkpaTnB5RWhhVTVJa1FocVhiUE1qcGdvMDdYZktUeTlUVWJZU290UkhSRnZ0TXNtSm1YOA?oc=5",
-   "summary": "",
-   "image": "",
-   "site": "South China Morning Post",
-   "published": "2026-12-07T12:58:14+00:00",
-   "lang": "en",
-   "official": false,
-   "brands": [
-    "MiniMax"
-   ],
-   "types": [
-    "An toàn / chính sách"
-   ],
-   "category": "tin-khac",
-   "id": "f0aa54f9a801f498"
-  },
-  {
-   "title": "OpenAI’s chief scientist: “We must establish a stopping point”",
-   "link": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/",
-   "summary": "Each time I speak to OpenAI’s chief scientist, Jakub Pachocki, he sounds more worried about the future than he did the time before. “The scenario I am most concerned about is that we will enter an arms race on AI,” he told me last Tuesday. “I’m worried that unchecked development could lead to…",
-   "image": "",
-   "site": "MIT Technology Review",
-   "published": "2026-12-07T11:21:08+00:00",
-   "lang": "en",
-   "official": false,
-   "brands": [
-    "OpenAI"
-   ],
-   "types": [],
-   "category": "tin-khac",
-   "id": "a579b41efa8ab1fd"
-  },
-  {
-   "title": "Redberry launches liability insurance for AI agents, priced according to individual risk",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNTzBvN1k4aS1xa01SeGZKU0hOZm53a0wyX2N0YV80VXFZVGU3azhiRHN0UUhtaGlabEtkZ2ROSVRyaGgwNGozU19wV2RibHduaEdoTlRzUXdGem0ycEhyMnRGdkhpa25CdDFMcGgwZjFzUGUzQVdSZ2ZHNFc0YzRNMHB1SWdXSVdIaTNHeVVtSGR1QzZhQ3lVaXhfM3NzV3B3UUZCV0UyUmFVODFkeV9fTWpaSHlYaUQ2?oc=5",
-   "summary": "",
-   "image": "",
-   "site": "Reinsurance News",
-   "published": "2026-12-07T11:03:25+00:00",
-   "lang": "en",
-   "official": false,
-   "brands": [],
-   "types": [
-    "AI agent"
-   ],
-   "category": "ra-mat",
-   "id": "d3cfaca37cac2150"
-  },
-  {
-   "title": "Keolis launches its AI agent platform at Adopt AI 2026 in Paris",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNSy0tZTZHbkdsc1dmcHdfOU1OYmJwREc0TjViR0dDYlUtcUhrZlo2YnpCd0JiSjBIUnlLaV93VDU0ZnhyQmRSTkNrLU9CQ2Z6UmpxNEo1S21Ec0dCRjBkbGg1aVU4Tnd4NUFzbTNsLUhOLUpXVGh1V3NYUzZ0UG9uQWk4d0VTYllfWDFzMHhpR3lCQ2xxVFZJZWpFUVlmZHJKQUJmRGNVUUhQbkU?oc=5",
-   "summary": "",
-   "image": "",
-   "site": "Keolis",
-   "published": "2026-12-07T08:00:00+00:00",
-   "lang": "en",
-   "official": false,
-   "brands": [],
-   "types": [
-    "AI agent"
-   ],
-   "category": "ra-mat",
-   "id": "45a2e514eefab32d"
-  },
-  {
-   "summary": "★ 2.654 sao · Rust",
-   "site": "GitHub",
-   "lang": "en",
-   "official": false,
-   "fixed_category": "github",
-   "title": "Repo mới nổi: sai2fast/zword – The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes.",
-   "link": "https://github.com/sai2fast/zword",
-   "image": "https://opengraph.githubassets.com/1/sai2fast/zword",
-   "published": "2026-12-07T06:58:03Z",
-   "brands": [],
-   "types": [
-    "AI agent"
-   ],
-   "category": "github",
-   "id": "gh-repo-sai2fast/zword"
-  },
-  {
-   "title": "LLM UI Smells & How to Avoid Them",
-   "link": "https://simonwillison.net/2026/Dec/7/llm-ui-smells/",
-   "summary": "",
-   "image": "",
-   "site": "Simon Willison",
-   "published": "2026-12-07T05:33:18+00:00",
-   "lang": "en",
-   "official": false,
-   "brands": [],
-   "types": [
-    "Mô hình mới"
-   ],
-   "category": "tin-khac",
-   "id": "09b8fdd03cee0478"
-  },
-  {
-   "title": "Trả 2,25 triệu đồng mỗi tháng, người dùng Gemini vẫn bị giảm 40% hạn mức",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQcmRLaVNFODJmc2pONEphRUM5dkxSa0JrcUlGMGdKOTdHbThDU2xGbl9vT2NSUHJNeGtTNzk4MEtWM1ZsaXJkaFpqeWFEa2hXcjVDQnhaYnNiVWNpd1RocFZoOTlVbGVvRmpzdTk2OEgxYUd2RXVkeUVpWndpRVpxMEV4am9IU1pRbDdjTU1jYVJ3d2IteFhadzlkY3FzRF84eTc0RlBIZG83MXdIbUE2MGJLTQ?oc=5",
-   "summary": "",
-   "image": "",
-   "site": "Thanh Niên",
-   "published": "2026-12-07T01:21:00+00:00",
-   "lang": "vi",
-   "official": false,
-   "brands": [
-    "Google"
-   ],
-   "types": [],
-   "category": "tin-khac",
-   "id": "2480154a3532c060"
-  },
-  {
-   "summary": "★ 1.436 sao · 3d-modeling, ai-3d, ai-assistant, automation, blender",
-   "site": "GitHub",
-   "lang": "en",
-   "official": false,
-   "fixed_category": "github",
-   "title": "Repo mới nổi: liebridunin1973/meshmuse – AI assistant and MCP bridge for Blender: chat with a local or cloud model that builds objects, materials and lights in your scene, and let external AI clients…",
-   "link": "https://github.com/liebridunin1973/meshmuse",
-   "image": "https://opengraph.githubassets.com/1/liebridunin1973/meshmuse",
-   "published": "2026-12-07T01:16:07Z",
-   "brands": [],
-   "types": [
-    "Mô hình mới",
-    "MCP / công cụ"
-   ],
-   "category": "github",
-   "id": "gh-repo-liebridunin1973/meshmuse"
-  },
-  {
-   "title": "Harness Adapters for All, Now!",
-   "link": "https://huggingface.co/blog/harness-adapters-for-all",
-   "summary": "",
-   "image": "",
-   "site": "Hugging Face Blog",
-   "published": "2026-12-07T00:00:00+00:00",
-   "lang": "en",
-   "official": true,
-   "brands": [],
-   "types": [],
-   "category": "tin-khac",
-   "id": "a4c54acea3a62011"
-  },
-  {
-   "title": "Google Search Interview On 2027, Search Console Releases, AI Agents & More",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9jZ3otcUlVaGY5a0xwRERQbGRvZHBBRm5GS0pGSFp6d3BzX0lSSHhvcVd1NjNwc0FYVXhnVEpWV1BEZm5tVG1Vcl9pYnRwUUJtNzFON21HX0pGa2hzLXc5QWtDQWZBQ2lLMzYwck00Wk5DbjQwTWMw?oc=5",
-   "summary": "",
-   "image": "",
-   "site": "Search Engine Roundtable",
-   "published": "2026-12-06T15:55:00+00:00",
-   "lang": "en",
-   "official": false,
-   "brands": [
-    "Google"
-   ],
-   "types": [
-    "AI agent"
-   ],
-   "category": "ra-mat",
-   "id": "f78078bd88a9cb69"
-  },
-  {
-   "title": "Doanh thu OpenAI không đạt kỳ vọng, nguyên nhân do model mới?",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOcjZidU40OFZFVnA5YVNZcThKLWtNVWM2WEFrMjBfd1ZyRGpLRmtaS1pnNV9BMXVQN2F0enFISnQ4cG0zRnQ2U1VhUG00TVZIMkhjSV9LYkU4QjloNDlkdnVmWWlCbE1VTlo1UVhsSHVWTzl2TE5LVVlJWVdRdnNGeFNpU2liWDMxSzhRMDRHdUpzdE84ejlnQTFfQ0dDOGc?oc=5",
-   "summary": "",
-   "image": "",
-   "site": "GenK.vn",
-   "published": "2026-12-06T11:30:00+00:00",
-   "lang": "vi",
-   "official": false,
-   "brands": [
-    "OpenAI"
-   ],
-   "types": [
-    "Mô hình mới",
-    "Doanh nghiệp"
-   ],
-   "category": "ra-mat",
-   "id": "df161cc427cbbe3f"
-  },
-  {
-   "summary": "★ 371 sao · Python · ai, chess, chess-engine, llm, transformers",
-   "site": "GitHub",
-   "lang": "en",
-   "official": false,
-   "fixed_category": "github",
-   "title": "Repo mới nổi: d3xvn/pawn – A 0.94M-parameter chess transformer that plays without search: 74.6% on DeepMind's puzzle benchmark",
-   "link": "https://github.com/d3xvn/pawn",
-   "image": "https://opengraph.githubassets.com/1/d3xvn/pawn",
-   "published": "2026-12-06T10:39:07Z",
-   "brands": [
-    "Google"
-   ],
-   "types": [
-    "Mô hình mới",
-    "Nghiên cứu"
-   ],
-   "category": "github",
-   "id": "gh-repo-d3xvn/pawn"
-  },
-  {
-   "summary": "★ 470 sao · Python · ai-agents, antigravity, developer-tools, gemini, mcp",
-   "site": "GitHub",
-   "lang": "en",
-   "official": false,
-   "fixed_category": "github",
-   "title": "Repo mới nổi: mingzi206-gh/GemBridge – Bridge cloud AI clients (Gemini Web, Claude Web) to your local repos over HTTPS. Native Remote MCP (/mcp + OAuth 2.1), Local MCP Hub, loopback console, and…",
-   "link": "https://github.com/mingzi206-gh/GemBridge",
-   "image": "https://opengraph.githubassets.com/1/mingzi206-gh/GemBridge",
-   "published": "2026-12-06T10:15:39Z",
-   "brands": [
-    "Anthropic",
-    "Google"
-   ],
-   "types": [
-    "AI agent",
-    "Lập trình",
-    "MCP / công cụ"
-   ],
-   "category": "github",
-   "id": "gh-repo-mingzi206-gh/gembridge"
-  },
-  {
-   "summary": "★ 6.455 sao · JavaScript · agentic-ai, ai-agents, browser-games, edtech, game-based-learning",
-   "site": "GitHub",
-   "lang": "en",
-   "official": false,
-   "fixed_category": "github",
-   "title": "Repo mới nổi: HKUDS/Game-Anything – Game-Anything: Play Games. Learn Anything",
-   "link": "https://github.com/HKUDS/Game-Anything",
-   "image": "https://opengraph.githubassets.com/1/HKUDS/Game-Anything",
-   "published": "2026-12-06T05:12:35Z",
-   "brands": [],
-   "types": [
-    "AI agent"
-   ],
-   "category": "github",
-   "id": "gh-repo-hkuds/game-anything"
-  },
-  {
-   "summary": "★ 328 sao · Rust · ai-agents, entity-extraction, grpc, information-extraction, json-ld",
-   "site": "GitHub",
-   "lang": "en",
-   "official": false,
-   "fixed_category": "github",
-   "title": "Repo mới nổi: gogoymh/ontology-anything – Turn any data (text, PDF, Office, HWP, images, audio, video) into a verified, schema-grounded ontology with provenance — stateless Rust CLI, HTTP & gRPC engine.",
-   "link": "https://github.com/gogoymh/ontology-anything",
-   "image": "https://opengraph.githubassets.com/1/gogoymh/ontology-anything",
-   "published": "2026-12-06T03:33:08Z",
-   "brands": [],
-   "types": [
-    "AI agent",
-    "Hình ảnh / video",
-    "Giọng nói"
-   ],
-   "category": "github",
-   "id": "gh-repo-gogoymh/ontology-anything"
   }
  ]
 }
