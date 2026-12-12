@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T18:13:56.243117+00:00",
+ "updated": "2026-12-12T19:21:02.571269+00:00",
  "sources": [
   {
    "name": "Website chính thức của hãng (Việt Nam)",
@@ -29,7 +29,7 @@
   {
    "name": "Google News – ProjectorCentral",
    "ok": true,
-   "new": 8
+   "new": 7
   },
   {
    "name": "Google News – Máy chiếu (tiếng Việt)",
@@ -39,7 +39,7 @@
   {
    "name": "Google News – Hãng máy chiếu (tiếng Việt)",
    "ok": true,
-   "new": 67
+   "new": 66
   },
   {
    "name": "Google News – Đánh giá máy chiếu",
@@ -49,12 +49,12 @@
   {
    "name": "Google News – Khuyến mãi máy chiếu",
    "ok": true,
-   "new": 1
+   "new": 0
   },
   {
    "name": "Google News – Đánh giá & giá máy chiếu (tiếng Việt)",
    "ok": true,
-   "new": 20
+   "new": 19
   },
   {
    "name": "TechRadar – Projectors",
@@ -93,8 +93,8 @@
   },
   {
    "name": "Google News – Báo công nghệ Việt Nam",
-   "ok": true,
-   "new": 0
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   }
  ],
  "items": [
