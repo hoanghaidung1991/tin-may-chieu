@@ -1,30 +1,30 @@
 {
- "updated": "2026-12-13T10:38:26.535321+00:00",
+ "updated": "2026-12-13T13:33:24.645498+00:00",
  "sources": [
   {
    "name": "Google News – Kính thông minh ra mắt",
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "new": 10
   },
   {
    "name": "Google News – Các hãng kính thông minh",
-   "ok": false,
-   "error": "news.google.com đang từ chối, bỏ qua lần này"
+   "ok": true,
+   "new": 4
   },
   {
    "name": "Google News – Đánh giá kính thông minh",
-   "ok": false,
-   "error": "news.google.com đang từ chối, bỏ qua lần này"
+   "ok": true,
+   "new": 14
   },
   {
    "name": "Google News – Khuyến mãi kính thông minh",
-   "ok": false,
-   "error": "news.google.com đang từ chối, bỏ qua lần này"
+   "ok": true,
+   "new": 0
   },
   {
    "name": "Google News – Trang VR/AR chuyên sâu",
-   "ok": false,
-   "error": "news.google.com đang từ chối, bỏ qua lần này"
+   "ok": true,
+   "new": 1
   },
   {
    "name": "TechRadar – Smart glasses",
@@ -34,20 +34,36 @@
   {
    "name": "Tom's Guide – Smart glasses",
    "ok": true,
-   "new": 44
+   "new": 43
   },
   {
    "name": "Google News – Kính thông minh (tiếng Việt)",
-   "ok": false,
-   "error": "news.google.com đang từ chối, bỏ qua lần này"
+   "ok": true,
+   "new": 55
   },
   {
    "name": "Google News – Kính AI, kính AR (tiếng Việt)",
-   "ok": false,
-   "error": "news.google.com đang từ chối, bỏ qua lần này"
+   "ok": true,
+   "new": 10
   }
  ],
  "items": [
+  {
+   "title": "Rokid Color Packs 4K Capture, 55 g, From CNY 4,999",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPNXN1RktlQXpWcjFOYjFDUzF4SC1mbWdPZEpNUFhXTThPaVZYM19UOFZ4cXlHcDZCZmdPd0ktTjNKRmNrLVNzYnZwREg5NW9OdFFRNHVCMjNhblI1Q3Mwa2hUcHJkdjQ1YnpRcWhPTmRyX2N6ekFCcUpNcFVqVUN0VG5lSHcta0o5Z0l1LWVSeUp1c1JKQS1EczB3?oc=5",
+   "summary": "",
+   "image": "",
+   "site": "shattered.io",
+   "published": "2026-12-13T09:36:08+00:00",
+   "lang": "en",
+   "official": false,
+   "brands": [
+    "Rokid"
+   ],
+   "types": [],
+   "category": "tin-khac",
+   "id": "21ecbde292b4e7ad"
+  },
   {
    "title": "Viture Unveils Luma Cyber Ultra Cyberpunk: Edgerunners 2 Glasses",
    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNWUpzSFR3MWZRbXBmaTNvcUZpSjEweEE2N1hfQlJSNnFNempsdlg2S043aUtYWEprTFpRZmlZV3dJeUF3YlBEbUlIM29rc1RER1dwRlZUTFRnYmNvUVZMQmhIZ2R6VEI2UzNtRnlGRGlIVXN1bW5BcHRBbWhYNHFvSmU1b1hIcXdrV2pDWE1BNW5heDFKZEluM05oRzVueHN6YVFF?oc=5",
@@ -116,6 +132,24 @@
    ],
    "category": "tin-khac",
    "id": "6e4e05e5080f2309"
+  },
+  {
+   "title": "The VITURE Pro 2 XR Glasses + Mobile Dock Mini Are The Perfect Nintendo Switch 2 Companion",
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPck1JZngtLXhUX1Mwd2FjWlRrakk5SXo4ZHdpdEJsNTAyVkRKUmRyRmVZY3p3YUtQV2xLRHdIdl9GZVN5ZExkOFlQZV9INnh5TzA1WkFTbDgxblFZaHFuVFZPVVRoUHVIX3d5WE1QM0JfZFVyVVhIdEQ3d1EwZVJmLXJscUVEVnFvbHBGOFBUN1BLQXBFQ0stblg1NjlsODVyZWVRSjBOdFU1MVVndmdLV2sxTHZlN1hrS01yTml6bXVlZ2YxcXNodFl0V3MzZWhYTXc?oc=5",
+   "summary": "",
+   "image": "",
+   "site": "Press Start Australia",
+   "published": "2026-12-13T00:23:42+00:00",
+   "lang": "en",
+   "official": false,
+   "brands": [
+    "Viture"
+   ],
+   "types": [
+    "Xem phim / chơi game"
+   ],
+   "category": "tin-khac",
+   "id": "627f0d20fac95f17"
   },
   {
    "title": "TSU’s SMART Center Launches Campuswide Pilot to Explore AI Smart Glasses in Education, Operations",
@@ -522,6 +556,24 @@
    "types": [],
    "category": "khuyen-mai",
    "id": "1eb377ca0348a3de"
+  },
+  {
+   "title": "Google puts AI on your face with new smart glasses",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPam4xekgxTVJ1TjhjYzExZ2FYb09fUXFQekxUMTNOcTZFV3I2ZVJFUUtNYnVPSHRSc1VJZ3RsSV9LYWZmakZCeGhnQ3dVVjlxVWM0SXZ5WFFrRDlzbEJBRGhTbndoazJOWEZjWUtEZ0MwRldmVnNoUGtKbFdQdlo5NW9NRVlXYXZFOGtTTUpTY2tqdGNtNG5LSkM2TWQ5QnowUnpkRG9YMllpRmR1OEV3?oc=5",
+   "summary": "",
+   "image": "",
+   "site": "Yahoo Finance",
+   "published": "2026-12-11T16:13:45+00:00",
+   "lang": "en",
+   "official": false,
+   "brands": [
+    "Google / Android XR"
+   ],
+   "types": [
+    "Kính AI"
+   ],
+   "category": "ra-mat",
+   "id": "968bb738cab08b65"
   },
   {
    "title": "Xiaomi AI Glasses Pro debuts with 50MP camera and eye tracking",
@@ -5178,60 +5230,6 @@
    "types": [],
    "category": "khuyen-mai",
    "id": "83692f860b56e5ec"
-  },
-  {
-   "title": "Meta launches surprise Black Friday sale on Meta AI glasses",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOby1Eb0NpcU50X0pWejVadHRibGdTLWpudlFlOGhsZXFISV84RWJ4Zkk3RzI4YXgyVHNzeGZsXzdBeXpKUmRCSk9qTkZFZkh6QnFSaUFDX0VvbHc1ZHZWR3BpR0dWRE9pbTd5aU4yanZ2cV9aZV8wYlZKQ1pVbjNrZDZSSWEwS05qZ245OGhMRmJIZGNwTGV6UTJlcWZJM3ZpdDFrMG81eWhoQQ?oc=5",
-   "summary": "",
-   "image": "",
-   "site": "NewsBytes",
-   "published": "2026-11-18T08:00:00+00:00",
-   "lang": "en",
-   "official": false,
-   "brands": [
-    "Meta"
-   ],
-   "types": [
-    "Kính AI"
-   ],
-   "category": "khuyen-mai",
-   "id": "0dad8ae5308124be"
-  },
-  {
-   "title": "Xreal Aura Review: Solid AR Glasses Hampered By Google's Half-Baked Android XR",
-   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE0wYjktenJrZlpNSXExYklhWE9Eem15TnNGOWk5UGxQaTJxYTVlSUF1alE4N1dJenJRb1BGRUNodW0xNURtVXl6VVhpMVhzeFhhRlpEbVRJVWJhRm5EemsyUw?oc=5",
-   "summary": "",
-   "image": "",
-   "site": "Engadget",
-   "published": "2026-11-18T08:00:00+00:00",
-   "lang": "en",
-   "official": false,
-   "brands": [
-    "Google / Android XR",
-    "Xreal"
-   ],
-   "types": [
-    "Màn hình AR",
-    "Xem phim / chơi game"
-   ],
-   "category": "danh-gia",
-   "id": "c42315958aff4700"
-  },
-  {
-   "title": "Best smart glasses and XR specs: Our recommendations",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPZWNWYzUwNnZ3RDJOLTBJdzE1a0JMaUVzUkdzQTNNQjlmQ05TMFMzYUU0bmFwNTFqUXk3UUpnNDhfSFZJN1BhMWswZktJbGhDUHRiMm9HQ3ZWZ2drUE5PU3l4Qnh6WllSLWNLWkt6cXJjRE5pUFVjc1pHdFc1ZW9iTw?oc=5",
-   "summary": "",
-   "image": "",
-   "site": "Wareable",
-   "published": "2026-11-18T08:00:00+00:00",
-   "lang": "en",
-   "official": false,
-   "brands": [],
-   "types": [
-    "Xem phim / chơi game"
-   ],
-   "category": "tu-van",
-   "id": "19bca48d9b511b30"
   }
  ]
 }
