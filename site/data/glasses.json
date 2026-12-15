@@ -1,30 +1,30 @@
 {
- "updated": "2026-12-15T01:50:43.546569+00:00",
+ "updated": "2026-12-15T04:45:58.972891+00:00",
  "sources": [
   {
    "name": "Google News – Kính thông minh ra mắt",
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "new": 16
   },
   {
    "name": "Google News – Các hãng kính thông minh",
-   "ok": false,
-   "error": "news.google.com đang từ chối, bỏ qua lần này"
+   "ok": true,
+   "new": 11
   },
   {
    "name": "Google News – Đánh giá kính thông minh",
-   "ok": false,
-   "error": "news.google.com đang từ chối, bỏ qua lần này"
+   "ok": true,
+   "new": 30
   },
   {
    "name": "Google News – Khuyến mãi kính thông minh",
-   "ok": false,
-   "error": "news.google.com đang từ chối, bỏ qua lần này"
+   "ok": true,
+   "new": 1
   },
   {
    "name": "Google News – Trang VR/AR chuyên sâu",
-   "ok": false,
-   "error": "news.google.com đang từ chối, bỏ qua lần này"
+   "ok": true,
+   "new": 4
   },
   {
    "name": "TechRadar – Smart glasses",
@@ -38,16 +38,100 @@
   },
   {
    "name": "Google News – Kính thông minh (tiếng Việt)",
-   "ok": false,
-   "error": "news.google.com đang từ chối, bỏ qua lần này"
+   "ok": true,
+   "new": 56
   },
   {
    "name": "Google News – Kính AI, kính AR (tiếng Việt)",
-   "ok": false,
-   "error": "news.google.com đang từ chối, bỏ qua lần này"
+   "ok": true,
+   "new": 12
   }
  ],
  "items": [
+  {
+   "title": "Smart glasses are getting cheaper, and Meta Ray-Ban (Gen 2) just dropped to $284",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxONG9uYXAtdm5kU2duTmQyZDJxTW5ZOWdBVkJqMzF6NVZta1NxRzlmSUEzb0dVQzJybHJZb3NxaTR0dkE5QUx0NUhUWjNqMWNtX0RoNno5TFdzVGxOMDBYWlFZQ0hVMlp3QnlGa2VqX01KN3R0dU5CQThWeW5obnoxYmxnVlV5WWNraUI0b3ZWdw?oc=5",
+   "summary": "",
+   "image": "",
+   "site": "Android Police",
+   "published": "2026-12-15T02:10:00+00:00",
+   "lang": "en",
+   "official": false,
+   "brands": [
+    "Meta"
+   ],
+   "types": [
+    "Kính cận / thời trang"
+   ],
+   "category": "tin-khac",
+   "id": "eaea38bf4beda788"
+  },
+  {
+   "title": "Gentle Monster launches AI smart glasses in South Korea, US",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOUlByRkNuNnNZTk50aVRSSUZvUTJ2NDVlc2JyMEdSODk2aklnMk52eTA3RGo4cGRvXzJITE90WFd6WnpaOFNWMnNEWUFUQmp1X2g1Yk9CTGYyR2E0ZjVvVTNOempyTm96NVFLOEVpc0tBR2F0WU9pbGd3WFYwSmJHS0pXdGpmVlZISUVMRzNMSmZYenQ4QTAycQ?oc=5",
+   "summary": "",
+   "image": "",
+   "site": "Retail Asia",
+   "published": "2026-12-15T02:08:24+00:00",
+   "lang": "en",
+   "official": false,
+   "brands": [],
+   "types": [
+    "Kính AI",
+    "Kính cận / thời trang"
+   ],
+   "category": "ra-mat",
+   "id": "3d0c6127fc9d9f8e"
+  },
+  {
+   "title": "NSW bans smart glasses in schools",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOdHZlOXlUb2xwWU03aFc1SXBNU2NNdk15OTZ6M0o5X2hnbEp3QVMtMVVwellxTXkzNEladGRKbk56NGJmQVB1eXR3cExmd2UxdUxQeXVlbVhWbjJ3Ry1iMXNQZWhkZ09JbkI4LWRqYVUxdXBKV3k3Z0xGa1lJOE5LMWpGUQ?oc=5",
+   "summary": "",
+   "image": "",
+   "site": "Education Review",
+   "published": "2026-12-15T01:18:55+00:00",
+   "lang": "en",
+   "official": false,
+   "brands": [],
+   "types": [],
+   "category": "tin-khac",
+   "id": "ef1fc2675df59194"
+  },
+  {
+   "title": "Ray-Ban Meta AI Glasses Distribution and Training in El Paso, Texas",
+   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNbDNEOTBFWHpLSVpVcmVOeTVCbTA3UWJwR1RWRmw4dHRYUFRWaUlHTHZta3lpRGN2akVDVVctV2JwZnlDMXk5WHJyOTlSdkZCd1ZXRkZ3cC0zVFpuY3JRd0pOTElEeWY2UTdtVWdGUjhTX2xaWlpDYU0xSllqN21UVk84Vlo3SHlhV1ZvUnhKWW5zMUE2MXpIUXlZSGJEaGlza2hUV2RqTmRXZjJBYlRXcDZBbE9CRVhDQjl6RENnNGc1VTBhWm55ODhaWTJYQzFxc2FoU1dmTXNGbzZheVlCOTRKbmt5UQ?oc=5",
+   "summary": "",
+   "image": "",
+   "site": "The Herald Journal",
+   "published": "2026-12-14T23:32:26+00:00",
+   "lang": "en",
+   "official": false,
+   "brands": [
+    "Meta"
+   ],
+   "types": [
+    "Kính AI",
+    "Kính cận / thời trang"
+   ],
+   "category": "tin-khac",
+   "id": "97f8c43706ecd109"
+  },
+  {
+   "title": "Apple Preps A Barrage Of iPhones, Smart Glasses And Even A Robot For 2027",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE92NkFfM1VFc21ndEgydzQwSzRsWVpEV05mMUhCTGVYdGVncFp3X0haaFk2OHZFQXpVXzRWanMzMTZwT2hGdVZFQWdkOWZ4eUF4NHpRM0xENlJpWU9XQWFvdXN4WGhEcXEyaDk2VG5PalRCOW1INWc?oc=5",
+   "summary": "",
+   "image": "",
+   "site": "HotHardware",
+   "published": "2026-12-14T19:35:00+00:00",
+   "lang": "en",
+   "official": false,
+   "brands": [
+    "Apple"
+   ],
+   "types": [],
+   "category": "tin-khac",
+   "id": "1679609f97c480ab"
+  },
   {
    "title": "Smart Glasses Privacy Risks: What Ray-Ban Meta's LED Hides",
    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOVWJJRnlFWjdESUp0TWo0Q3F2V1VqV3Zqak5IeExycWZyWURablJNVXk2SlFKUHk5Z1Q1Z3BGci1ZSWxuNU1QOS1BZWoyelRuNE13aVlXeEpKa21vZTJIVTkxNHdsM2VyYTRyTWluUkpzZE9qaHVnOVU0Q2NhRHk1MWZzdHQ2VVNtT0RlRmZ1QWNHQk5sX1E?oc=5",
@@ -488,6 +572,22 @@
    "id": "c8c6a93d5cf0c023"
   },
   {
+   "title": "Apple rộ tin đại tu danh mục sản phẩm năm 2027, có thể ra mắt kính thông minh đầu tiên",
+   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNSGl2dk9GQlVGNFlMWGxwUldJVFBpeGMtLTVYLWc2UWtZNEhBTmM2RmtuVlExZUY2SG1ablBnMXc5WWdzN21MN0UwTzNhdkMwcDVydUYwbUNzRUtBY2lWcmpYUDYzd0U0UjUySHdCVHpxZHhrWjVWRVN4bDN5RUxjOGdzNGEzdldXUnZLNk5lcmRqX3ZpMVRhUDR5cHVNd1RuWDJnY2sxTlVRQW01LUQydmdhUjVEQlc3blZXQk9OMldGWVk4Tk5oalJLMjF1SG5mRnIzTGdfLUlOdw?oc=5",
+   "summary": "",
+   "image": "",
+   "site": "디지털투데이",
+   "published": "2026-12-14T02:10:01+00:00",
+   "lang": "vi",
+   "official": false,
+   "brands": [
+    "Apple"
+   ],
+   "types": [],
+   "category": "ra-mat",
+   "id": "65580766e5647301"
+  },
+  {
    "title": "KakaoTalk, Tmap available on Google-powered AI glasses",
    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA2Ty1GVWVHNTZSWF9kOTFBY1l4S01wOVYySENmMm5ra0x1OEh4NUlwd3UtSFVQY3pyUVVEc3Vjd0VYbXByYVlnemtTOTlaMjlXNlZLYkUxUVZBUQ?oc=5",
    "summary": "",
@@ -821,6 +921,24 @@
    "id": "e9bdd9affbe4fa28"
   },
   {
+   "title": "Kính Xiaomi AI Glasses Pro dùng ánh mắt để hiểu câu hỏi, giá 420 USD",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNRUNsOG5vZ01zakhyUkxOTDE2eUxYcUdMTHlBQURZdElNdlcyaWNnQVhxcEZiTEtMTl9rZWtIMkJIczBWaTFSNUo1MjhEd0FRb1FBR2VBYWU2SEhxTVRhMzZlOW96NS1oWHVXOGEweUNxX1FiZUdEejhvQ0xaRmtxTU1CN1NZMkxYN2hpaXB1ZW95azhUUFI1dGJ2LUwyRjdwRnU0Xw?oc=5",
+   "summary": "",
+   "image": "",
+   "site": "VnReview",
+   "published": "2026-12-12T13:12:44+00:00",
+   "lang": "vi",
+   "official": false,
+   "brands": [
+    "Xiaomi"
+   ],
+   "types": [
+    "Kính AI"
+   ],
+   "category": "tin-khac",
+   "id": "4f0a2cb83152912b"
+  },
+  {
    "title": "I fell in love with these AR glasses that deliver a \"massive 215-inch equivalent\" super-large screen.",
    "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBzaTlPVm5qVFVxSS00eEcxX2lwQkc4YjVPZGRMMFozdzhVUzVwWkVIcWhpcFlSaVg5dFRlankwLVdmQmx5dnJNVno4U1kya0xuQThJZkgzMnY?oc=5",
    "summary": "",
@@ -1133,6 +1251,25 @@
    "types": [],
    "category": "tin-khac",
    "id": "fe4f6a37718ff094"
+  },
+  {
+   "title": "Quest 3S Is $314.99 at Meta Until Christmas Eve, and Ray-Ban Meta Gen 2 Is Back to $284.25",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOVV9RdDNyOHFwMEJmazBoZXdDUjd5WmpjUW5PWWg2emh5UEd0cjF1NENvbjdVVWJKSXl3Qk9wVFNMcW1saHllYTE5QzR3dW1NaEJmQ1M5ak5TaVRUN0RKdkZ2eHpIelFGd1p1YS1BZ1pNMndfVHFxWi13N2Z3QWYyd1lZZkpUY3ZIQjIxUmlWTGRRRklVV0lPZXB3?oc=5",
+   "summary": "",
+   "image": "",
+   "site": "https://vr.org/",
+   "published": "2026-12-11T17:07:43+00:00",
+   "lang": "en",
+   "official": false,
+   "brands": [
+    "Meta"
+   ],
+   "types": [
+    "Kính cận / thời trang",
+    "VR / headset"
+   ],
+   "category": "tin-khac",
+   "id": "f643712b01137a8e"
   },
   {
    "title": "Google puts AI on your face with new smart glasses",
@@ -4561,6 +4698,22 @@
    "id": "2d59567b237b5d38"
   },
   {
+   "title": "Meta glasses thief gave himself away by recording his face, Canadian police say",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOa1p2MXNoTVVSbW1xdm5oRTBnWTUtZmVwQ2dabXlGNGVwVXU1THpTYUo2RkdHcEhHcXJ4cUE5dzB0U1FnajJBcUZ0SjQ1SGtBNzVqWnZiQUN0ekJlZXRITm9pZmZqUFhidXJUWjBBeV84aUI2Vm5VQk1wdE4xdjZnYUdObw?oc=5",
+   "summary": "",
+   "image": "",
+   "site": "The Guardian",
+   "published": "2026-12-01T08:00:00+00:00",
+   "lang": "en",
+   "official": false,
+   "brands": [
+    "Meta"
+   ],
+   "types": [],
+   "category": "tin-khac",
+   "id": "600dcf821e383a72"
+  },
+  {
    "title": "This Cyber Monday Deal Takes $95 Off Meta’s Ray-Ban Gen 2 Smart Glasses, but Not for Long",
    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOT2cxaERENDV4QVhlNmRybWo4V0JXYzl0em5LX193d0x3OXMtX2dzUE5sZHctS1dGc3hJUHRXRzN3VUMxRkUwSy13LWlGb2ZMaU1tYTRmSW50WmZ5RTVSVDBMMWhyb2kxUTVhbDlWNjM2ZjdJQThoaUFUdGlhUTc0S3dtOXBqa3VNN2ZlbHk2cFY?oc=5",
    "summary": "",
@@ -4945,6 +5098,22 @@
    "id": "7ae0c59347efb75d"
   },
   {
+   "title": "A Complete Guide to the Global Crackdown on Meta Smart Glasses",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPMzdlUGRoYWVaa05aaVJxdzhGVnJfOHhQNk9BWk9KRnZuYVV0cWQ0UWdKMkZMRlRKRUdsZzg4WHpxalBVQWluV1hxRG9UamlXcVdEVTd3aUVFTGlEQ0swMGU3VXZmRlBvcm5LZEU1bXBxTWZ1aFI5bElyTklLQ2RQN3ZONmVnOTFMaTVQSGdWQ2U5UF9Cb1E?oc=5",
+   "summary": "",
+   "image": "",
+   "site": "WIRED",
+   "published": "2026-11-29T08:00:00+00:00",
+   "lang": "en",
+   "official": false,
+   "brands": [
+    "Meta"
+   ],
+   "types": [],
+   "category": "tin-khac",
+   "id": "7fbdeca5787548b2"
+  },
+  {
    "title": "Ray-Ban Meta AI glasses drop 25% — Black Friday cuts Quest 3S by 15%",
    "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOcWxMbTVZWWt4SDQ2dWFVY0lLMGZUR1dZSDNDY3Q4dlpmZmxPRDl4Z0FuaVlaQjJfVE5pbVRaUnNHNnFJWlQzSkRBSDJaVm5pR0RiT0Y5VXVDSWl2aTh5QW9GT2dRX3JIU3VaYkVxM2tXa0JSanRCTU9Pc2djcEpya21XNllkWExOSW1GTENLUTJZMzhyblVxN2FOVG00OWs1RVFQNWdsNmRxaFlWQkRnR2dPQlpDeDNsZlZCaUlId0NRd1k?oc=5",
    "summary": "",
@@ -5054,177 +5223,6 @@
    ],
    "category": "khuyen-mai",
    "id": "8659ae0b17813a14"
-  },
-  {
-   "title": "Meta's \"pervert glasses\" show it is not done trying to extract profit from the public harm it causes",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQNkJNNVA5dXA3cUZTcWxvNEZGQWFIWktwMkNqVGt1RERfZkZzMENwRm40S0M0bmphUHRIVi0zS3JzY0VoT1ZRVkhaMVVydkp6UGtzUlFjTlNnalV5OUxKVFpNVGczZ183UEg2M1ZnZXIwd1Q5dGt3M3NaWmJNbi1QNjZtNGY3QmVWZmRGRFdFSERRaTE1WndGNmVXM2RGWlNad0xtaVVWS1ZKZ1NyZXF5MjVzTHNFZEZWdG9NN1JkaGhwRkE?oc=5",
-   "summary": "",
-   "image": "",
-   "site": "Milwaukee Independent",
-   "published": "2026-11-27T11:00:06+00:00",
-   "lang": "en",
-   "official": false,
-   "brands": [
-    "Meta"
-   ],
-   "types": [],
-   "category": "tin-khac",
-   "id": "7265e821e7356b47"
-  },
-  {
-   "title": "RayNeo GT Review: Six Weeks With TCL’s Display Glasses for Flights, Gaming, and Office Work",
-   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5YZUl2al9JV3Y3YTlsLTN0QnJRV2l3RFlYUDdlX29LVEJrSkRmWTl1SWFCMVplbEU2WDA4aUZieFJHNHVLU05HckFNME8teGhHdDU4Vm8ydjNjVDNETzREblFn?oc=5",
-   "summary": "",
-   "image": "",
-   "site": "Auganix.org",
-   "published": "2026-11-27T08:34:59+00:00",
-   "lang": "en",
-   "official": false,
-   "brands": [
-    "RayNeo / TCL"
-   ],
-   "types": [
-    "Màn hình AR",
-    "Xem phim / chơi game"
-   ],
-   "category": "danh-gia",
-   "id": "f4d11a69503d1e5b"
-  },
-  {
-   "title": "Xreal Launches $1,127 Aura AI Glasses in South Korea",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBmTW56ZXBJbHRBVVF4eHJST1pmaGVWZW5SVnoyWmZ2dURjTUpyUm1DYnRvbWRvVWE2ejlEV0JsTTdxbmY3UWxBRnNGWWg0bEJqZ252TQ?oc=5",
-   "summary": "",
-   "image": "",
-   "site": "뉴스1",
-   "published": "2026-11-27T08:00:00+00:00",
-   "lang": "en",
-   "official": false,
-   "brands": [
-    "Xreal"
-   ],
-   "types": [
-    "Kính AI"
-   ],
-   "category": "ra-mat",
-   "id": "7481c87593b60642"
-  },
-  {
-   "title": "RayNeo GT Max Review: Are These AR Glasses Worth It?",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9OcWR4Yy1OUkZFN1RLS2swZGc3RDgwb2ZVS2FZOFU1WTJUSjUyaU9uYnhKeUgxMnZLQm9XaEEzSUs1VGlOTjNoT2xaazdhUzJBQm52WHBOQ1ZjUHBTVDAxWnBKcGxoRURYUmc?oc=5",
-   "summary": "",
-   "image": "",
-   "site": "Dapper and groomed",
-   "published": "2026-11-27T08:00:00+00:00",
-   "lang": "en",
-   "official": false,
-   "brands": [
-    "RayNeo / TCL"
-   ],
-   "types": [
-    "Màn hình AR"
-   ],
-   "category": "danh-gia",
-   "id": "3be33110a55fe133"
-  },
-  {
-   "title": "Every single pair of Xreal smart glasses is now on sale for Black Friday",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPZElVS0VUUHgwcm1LdVFYc0E3VVhaYTIxRFRYdklzNkNOdFlIcnh1Wmk3MkFQUnV5b1JqR3g2aFJzYVVJRTY1VXBPVndORjI3OHF3MnlQUHNOQmxIbUZ4RldpZ0pYYVA4blFjN1RPRHRZNHJwa096alUzRHZXRDd5aw?oc=5",
-   "summary": "",
-   "image": "",
-   "site": "9to5Google",
-   "published": "2026-11-27T08:00:00+00:00",
-   "lang": "en",
-   "official": false,
-   "brands": [
-    "Xreal"
-   ],
-   "types": [],
-   "category": "khuyen-mai",
-   "id": "b2579a80ab8b809c"
-  },
-  {
-   "title": "XREAL’s Google bet meets the holiday season",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNMmZYeEx1M2phQmdoWXVkSnZoRElGWnVPV0drSFJTSUpfSGNLQ2hPRTBJODBrVFQ3REFfZjV5YmF2YnJCX0R0TDhZVWtLUTg4cUV3RDFDQmUxQUJ6d2Q3SzZ5cmhSUVNEakh6ZnB0Y0RESGhJdExFUmd4S1Zhc3dvQQ?oc=5",
-   "summary": "",
-   "image": "",
-   "site": "TechNode",
-   "published": "2026-11-27T08:00:00+00:00",
-   "lang": "en",
-   "official": false,
-   "brands": [
-    "Google / Android XR",
-    "Xreal"
-   ],
-   "types": [],
-   "category": "tin-khac",
-   "id": "7acd07aad53d437e"
-  },
-  {
-   "title": "Kính thông minh Meta có thể bị cấm ở Hà Lan",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNbm83dUdycnNKUmdpXzh5c1NubHZTS2RJZ3F0M1RZb0dtb2k4M2IwZ0lOSkRTT0wyQkRNQTFQb2ppRUdfTjM5Y2FCaW1CTlNELTcxeWJGNXlkNmpPczZ1Vm96cFFvSGNyQWxlRFdQeVFEQnpTTGZfSmw2SjFSZS1DbndPejhpenVy?oc=5",
-   "summary": "",
-   "image": "",
-   "site": "HTV",
-   "published": "2026-11-27T08:00:00+00:00",
-   "lang": "vi",
-   "official": false,
-   "brands": [
-    "Meta"
-   ],
-   "types": [],
-   "category": "tin-khac",
-   "id": "e2b10f405e783034"
-  },
-  {
-   "title": "Meta Smart Glasses Could Face Ban in the Netherlands Over Privacy Concerns",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNR2RLVlRwTGpvQVF1d2xWMDdZUjd0aFhLMkpTSXptSTFNVjNmUUZYVncyR1RfWThhSXA0VFoySDhFRkl3ZmZXZno1NnYtR01lT09jcDRvbEZrVGpQWmo1UldsUU9IVENaZFRsUWd2bkw0cjA5Y3d1cE53RTQzS0FOdkdNb1dZak1pV3dIS1ZMUG9uQm9KMTh0QVRvTlFmazRDQzZ3UE56VExCbnNCVzlMNVBiSEttbEJ3eS1SeFQ0SQ?oc=5",
-   "summary": "",
-   "image": "",
-   "site": "Tech Times",
-   "published": "2026-11-27T08:00:00+00:00",
-   "lang": "en",
-   "official": false,
-   "brands": [
-    "Meta"
-   ],
-   "types": [],
-   "category": "tin-khac",
-   "id": "3421aa929e29099f"
-  },
-  {
-   "title": "Acer Launches 172-Inch AR Glasses GR100F in South Korea",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOSWR2eER2NkpERkF6SzU1NUpZcGU3V0todnFqdHA5c0tSSzU3NjdoeDB3d0p0Z2QwRlotZDQ1U21QdXZ4Rk83TXZGRmhWTUFTVWp5THZ4MUg5LTlvLUZvME1BN0JOanNBbGRHdW9vTEI5T1EzRE0xUld2QWExZVQ5VFI5QnBoMm1Id2ZqNDVOOGVBc1BKX1F4NUZubzNPLTA?oc=5",
-   "summary": "",
-   "image": "",
-   "site": "Inven Global",
-   "published": "2026-11-27T01:10:31+00:00",
-   "lang": "en",
-   "official": false,
-   "brands": [],
-   "types": [
-    "Màn hình AR"
-   ],
-   "category": "ra-mat",
-   "id": "fd0378dc23b70a9b"
-  },
-  {
-   "title": "Meta Ray-Ban Display Review: A Compelling Glimpse Into the Future of Smart Glasses",
-   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1Ddm1oSkpwLURPeVFuX0FXbDZxSHljaS1tX1ozNU50cGN6NkdyU2JOM3Rsek12QXdxczE4bXA4R25FeXdENHV1X0ZkMG5oQ1dwczNxY1JyNG9hTFVfbXhFeXc0RjRBNG91ZjJJMXJWRWxGc0ZUYTY5VQ?oc=5",
-   "summary": "",
-   "image": "",
-   "site": "iPhone in Canada",
-   "published": "2026-11-26T14:59:24+00:00",
-   "lang": "en",
-   "official": false,
-   "brands": [
-    "Meta"
-   ],
-   "types": [
-    "Màn hình AR",
-    "Kính cận / thời trang"
-   ],
-   "category": "danh-gia",
-   "id": "606dc266e8f696c9"
   }
  ]
 }
