@@ -119,6 +119,26 @@
       "lang": "vi",
       "url": "https://news.google.com/rss/search?q=%22m%C3%A1y+chi%E1%BA%BFu%22+(site:genk.vn+OR+site:tinhte.vn+OR+site:vnexpress.net+OR+site:vnreview.vn+OR+site:dantri.com.vn+OR+site:thanhnien.vn+OR+site:znews.vn)+when:120d&hl=vi&gl=VN&ceid=VN:vi",
       "require_keyword": true
+    },
+    {
+      "name": "Sforum (CellphoneS) – Máy chiếu",
+      "lang": "vi",
+      "url": "https://cellphones.com.vn/sforum/tag/may-chieu/feed",
+      "require_keyword": true
+    },
+    {
+      "name": "Thế Giới Di Động – Tin tức",
+      "lang": "vi",
+      "type": "tgdd",
+      "url": "https://www.thegioididong.com/tin-tuc",
+      "require_keyword": true,
+      "keyword_in": "title"
+    },
+    {
+      "name": "Google News – Thế Giới Di Động (máy chiếu)",
+      "lang": "vi",
+      "url": "https://news.google.com/rss/search?q=%22m%C3%A1y+chi%E1%BA%BFu%22+site:thegioididong.com/tin-tuc&hl=vi&gl=VN&ceid=VN:vi",
+      "require_keyword": true
     }
   ],
   "exclude_title_regex": "comparison|compared to the competition|where to repair|authorized retailers|buy .* online|e-z quotes|calculator|popcorn|^top \\d+ |best selling .* under|support|hỗ trợ|hướng dẫn sử dụng|manual|driver|warranty|bảo hành|cart\b|accessor|phụ kiện|replacement lamp|bóng đèn",

@@ -160,6 +160,34 @@
         "browser-use/browser-use",
         "All-Hands-AI/OpenHands"
       ]
+    },
+    {
+      "name": "Sforum (CellphoneS) – AI",
+      "lang": "vi",
+      "url": "https://cellphones.com.vn/sforum/tag/ai/feed",
+      "require_keyword": false
+    },
+    {
+      "name": "Sforum (CellphoneS) – ChatGPT",
+      "lang": "vi",
+      "url": "https://cellphones.com.vn/sforum/tag/chatgpt/feed",
+      "require_keyword": false
+    },
+    {
+      "name": "Thế Giới Di Động – Tất tần tật về AI",
+      "lang": "vi",
+      "type": "tgdd",
+      "url": "https://www.thegioididong.com/tin-tuc/chu-de/tat-tan-tat-ve-ai-381",
+      "require_keyword": true,
+      "keyword_in": "title"
+    },
+    {
+      "name": "Thế Giới Di Động – Tin tức",
+      "lang": "vi",
+      "type": "tgdd",
+      "url": "https://www.thegioididong.com/tin-tuc",
+      "require_keyword": true,
+      "keyword_in": "title"
     }
   ],
   "exclude_title_regex": "^\\s*$",

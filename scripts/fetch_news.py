@@ -389,6 +389,48 @@ def find_image(el: ET.Element, raw_desc: str) -> str:
     return html.unescape(m.group(1)) if m else ""
 
 
+def parse_tgdd(data: bytes, src: dict, now: datetime) -> list[dict]:
+    """Trang tin Thế Giới Di Động (không có RSS): mỗi bài là <a href="/tin-tuc/...-<số>"> có <h3> tiêu đề,
+    <figure> mô tả, ảnh ở data-original, ngày dạng "dd/mm" hoặc "N giờ/ngày trước"."""
+    doc = data.decode("utf-8", "replace")
+    out, seen = [], set()
+    for m in re.finditer(r'<a[^>]+href="((?:https://www\.thegioididong\.com)?/tin-tuc/[a-z0-9-]+-\d{6,})"[^>]*>(.*?)</a>', doc, re.S):
+        path, block = m.group(1), m.group(2)
+        link = path if path.startswith("http") else "https://www.thegioididong.com" + path
+        h = re.search(r"<h3[^>]*>(.*?)</h3>", block, re.S)
+        if not h or link in seen:   # liên kết không có tiêu đề (menu, quảng cáo) -> bỏ
+            continue
+        seen.add(link)
+        fig = re.search(r"<figure[^>]*>(.*?)</figure>", block, re.S)
+        img = re.search(r'data-original="([^"]+)"', block) or re.search(r'<img[^>]+src="(https?://[^"]+)"', block)
+        date = now
+        dm = re.search(r">\s*(\d{1,2})/(\d{1,2})\s*<", block)
+        rel = re.search(r"(\d+)\s*(phút|giờ|ngày|tuần)\s*trước", clean_text(block, 2000))
+        if dm:
+            day, mon = int(dm.group(1)), int(dm.group(2))
+            try:
+                date = now.replace(month=mon, day=day, hour=0, minute=0, second=0, microsecond=0)
+                if date > now:   # "dd/mm" của năm trước
+                    date = date.replace(year=now.year - 1)
+            except ValueError:
+                date = now
+        elif rel:
+            n, unit = int(rel.group(1)), rel.group(2)
+            date = now - timedelta(**{{"phút": "minutes", "giờ": "hours", "ngày": "days", "tuần": "weeks"}[unit]: n})
+        out.append({
+            "title": clean_text(h.group(1), 220),
+            "link": link,
+            "summary": clean_text(fig.group(1)) if fig else "",
+            "image": html.unescape(img.group(1)) if img else "",
+            "site": "Thế Giới Di Động",
+            "published": date.isoformat(),
+            "lang": "vi",
+            "_require": src.get("require_keyword", True),
+            "official": False,
+        })
+    return out
+
+
 def parse_feed(data: bytes, src: dict) -> list[dict]:
     root = ET.fromstring(data)
     items = root.findall(".//item") or root.findall(".//atom:entry", NS)
@@ -464,6 +506,8 @@ def main() -> int:
         try:
             if src.get("type", "rss").startswith("github"):
                 items = github_items(src, now)
+            elif src.get("type") == "tgdd":
+                items = parse_tgdd(fetch(src["url"]), src, now)
             else:
                 items = parse_feed(fetch(src["url"]), src)
             kept = 0
@@ -473,7 +517,8 @@ def main() -> int:
                     continue
                 if exclude.search(it["title"]) or len(it["title"].split()) < min_words:
                     continue
-                text = it["title"] + " " + it["summary"]
+                # "keyword_in": "title" = chỉ xét tiêu đề (trang tin tổng hợp hay nhắc "AI" trong mô tả quảng cáo)
+                text = it["title"] if src.get("keyword_in") == "title" else it["title"] + " " + it["summary"]
                 # require_keyword: true = phải có từ khoá của chủ đề (máy chiếu / kính / AI);
                 # "brand" = có từ khoá HOẶC tên một hãng chuyên của chủ đề
                 if need == "brand":
