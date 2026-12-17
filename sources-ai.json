@@ -126,16 +126,37 @@
       "days": 14,
       "min_stars": 150,
       "per_query": 15,
-      "queries": ["topic:ai-agents", "topic:agents", "topic:ai-agent", "topic:llm", "topic:mcp", "topic:mcp-server",
-                  "topic:claude-code", "topic:coding-agent", "topic:rag", "topic:local-llm", "topic:generative-ai",
-                  "topic:ai", "agent in:name,description", "llm in:name,description"]
+      "queries": [
+        "topic:ai-agents",
+        "topic:agents",
+        "topic:ai-agent",
+        "topic:llm",
+        "topic:mcp",
+        "topic:mcp-server",
+        "topic:claude-code",
+        "topic:coding-agent",
+        "topic:rag",
+        "topic:local-llm",
+        "topic:generative-ai",
+        "topic:ai",
+        "agent in:name,description",
+        "llm in:name,description"
+      ]
     },
     {
       "name": "GitHub Trending – Repo AI đang lên sao",
       "type": "github_trending",
-      "pages": ["?since=daily", "?since=weekly", "/python?since=daily", "/python?since=weekly",
-                "/typescript?since=daily", "/typescript?since=weekly", "/rust?since=weekly", "/go?since=weekly",
-                "/jupyter-notebook?since=weekly"]
+      "pages": [
+        "?since=daily",
+        "?since=weekly",
+        "/python?since=daily",
+        "/python?since=weekly",
+        "/typescript?since=daily",
+        "/typescript?since=weekly",
+        "/rust?since=weekly",
+        "/go?since=weekly",
+        "/jupyter-notebook?since=weekly"
+      ]
     },
     {
       "name": "GitHub – Bản phát hành của các dự án AI lớn",
@@ -162,6 +183,12 @@
       ]
     },
     {
+      "name": "Google News – Thế Giới Di Động (AI)",
+      "lang": "vi",
+      "url": "https://news.google.com/rss/search?q=(AI+OR+ChatGPT+OR+Gemini+OR+Claude+OR+%22tr%C3%AD+tu%E1%BB%87+nh%C3%A2n+t%E1%BA%A1o%22)+site:thegioididong.com/tin-tuc+when:30d&hl=vi&gl=VN&ceid=VN:vi",
+      "require_keyword": true
+    },
+    {
       "name": "Sforum (CellphoneS) – AI",
       "lang": "vi",
       "url": "https://cellphones.com.vn/sforum/tag/ai/feed",
@@ -172,22 +199,6 @@
       "lang": "vi",
       "url": "https://cellphones.com.vn/sforum/tag/chatgpt/feed",
       "require_keyword": false
-    },
-    {
-      "name": "Thế Giới Di Động – Tất tần tật về AI",
-      "lang": "vi",
-      "type": "tgdd",
-      "url": "https://www.thegioididong.com/tin-tuc/chu-de/tat-tan-tat-ve-ai-381",
-      "require_keyword": true,
-      "keyword_in": "title"
-    },
-    {
-      "name": "Thế Giới Di Động – Tin tức",
-      "lang": "vi",
-      "type": "tgdd",
-      "url": "https://www.thegioididong.com/tin-tuc",
-      "require_keyword": true,
-      "keyword_in": "title"
     }
   ],
   "exclude_title_regex": "^\\s*$",

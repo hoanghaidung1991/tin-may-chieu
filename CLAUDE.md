@@ -25,7 +25,7 @@ App PWA tên **"Bản tin"** (cài lên màn hình chính Android qua Chrome). M
 
 ## Cập nhật nguồn tin
 
-- Nguồn tiếng Việt từ cửa hàng: **Sforum** (trang tin của CellphoneS, RSS theo thẻ `cellphones.com.vn/sforum/tag/<thẻ>/feed`) và **Thế Giới Di Động** (không có RSS → `"type": "tgdd"` đọc HTML trang `thegioididong.com/tin-tuc`). Trang tổng hợp dùng `"keyword_in": "title"` để bài khuyến mãi không lọt vào.
+- Nguồn tiếng Việt từ cửa hàng: **Sforum** (trang tin của CellphoneS, RSS theo thẻ `cellphones.com.vn/sforum/tag/<thẻ>/feed`) và **Thế Giới Di Động** (không có RSS). TGDĐ **chặn máy chủ GitHub Actions** (quá giờ chờ, làm workflow chậm thêm ~7 phút), nên lấy bài TGDĐ qua Google News `site:thegioididong.com/tin-tuc` + từ khoá. Kiểu nguồn `"type": "tgdd"` (đọc HTML) vẫn còn trong script nhưng chỉ dùng được khi chạy từ máy ở Việt Nam; đừng đưa lại vào cấu hình. `"keyword_in": "title"` = chỉ xét từ khoá trong tiêu đề.
 
 - Thêm/bớt nguồn: sửa mảng `sources` trong `sources.json` (`name`, `lang` en/vi, `url`, `require_keyword` true/false/"brand", tuỳ chọn `official`).
 - Lọc rác: `exclude_title_regex`, `min_title_words`. Thời hạn: `max_age_days` (45), `max_age_days_by_lang.vi` (120), `max_items`.
