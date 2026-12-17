@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T09:54:56.709344+00:00",
+ "updated": "2026-12-17T10:42:39.880300+00:00",
  "sources": [
   {
    "name": "Website chính thức của hãng (Việt Nam)",
@@ -24,7 +24,7 @@
   {
    "name": "Google News – Các hãng máy chiếu",
    "ok": true,
-   "new": 1
+   "new": 0
   },
   {
    "name": "Google News – ProjectorCentral",
@@ -44,7 +44,7 @@
   {
    "name": "Google News – Đánh giá máy chiếu",
    "ok": true,
-   "new": 1
+   "new": 0
   },
   {
    "name": "Google News – Khuyến mãi máy chiếu",
@@ -54,7 +54,7 @@
   {
    "name": "Google News – Đánh giá & giá máy chiếu (tiếng Việt)",
    "ok": true,
-   "new": 21
+   "new": 20
   },
   {
    "name": "TechRadar – Projectors",
@@ -94,7 +94,22 @@
   {
    "name": "Google News – Báo công nghệ Việt Nam",
    "ok": true,
-   "new": 1
+   "new": 0
+  },
+  {
+   "name": "Sforum (CellphoneS) – Máy chiếu",
+   "ok": true,
+   "new": 18
+  },
+  {
+   "name": "Thế Giới Di Động – Tin tức",
+   "ok": false,
+   "error": "<urlopen error timed out>"
+  },
+  {
+   "name": "Google News – Thế Giới Di Động (máy chiếu)",
+   "ok": true,
+   "new": 28
   }
  ],
  "items": [
@@ -4998,6 +5013,22 @@
    "id": "4bcb7498f89a46f0"
   },
   {
+   "title": "Trên tay Eroc Muse: Máy chiếu Full HD \"bao thầu\" luôn dàn karaoke và loa vòm 3D, giá 7.9 triệu",
+   "link": "https://cellphones.com.vn/sforum/tren-tay-eroc-muse",
+   "summary": "Trên tay Eroc Muse, máy chiếu độ phân giải Full HD, âm thanh 3D, Android 12 cùng bộ đôi micro karaoke, hứa hẹn nâng tầm giải trí tại gia.",
+   "image": "",
+   "site": "Sforum (CellphoneS)",
+   "published": "2026-10-28T01:46:20+00:00",
+   "lang": "vi",
+   "official": false,
+   "brands": [
+    "Eroc"
+   ],
+   "types": [],
+   "category": "tin-khac",
+   "id": "42722b4b7df956f7"
+  },
+  {
    "title": "Đánh giá máy chiếu HY300 Pro: Máy chiếu mini Android HD 720P có gì nổi bật?",
    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxORk1wbk9mX3NJaWZoRHNCUW81aGRPSUlYeTV6Q0J3NVpwcWMtdUJ0UnBHZTZUR3RTblh2UkEycmctODltajhJSTl1TllXQXNyZkNnaE8wOExUN3FBM2JZVkF2d0xqaVBzc0lKbmYwN2l1dmRnWXdkYzBHQ3hwSjdPUg?oc=5",
    "summary": "",
@@ -5319,6 +5350,20 @@
     "4K",
     "Gaming"
    ]
+  },
+  {
+   "title": "Flashsale 19-20/9: Tai nghe không dây chỉ 1 triệu, máy lọc, máy chiếu, robot giảm cực sâu, xem ngay!",
+   "link": "https://cellphones.com.vn/sforum/flashsale-cellphones-ngay-19-20-9",
+   "summary": "Hai ngày cuối tuần này là thời điểm vàng để bạn sắm ngay gia dụng, tai nghe mới với đại tiệc Flashsale tại CellphoneS với nhiều voucher, khuyến mãi hấp dẫn.",
+   "image": "",
+   "site": "Sforum (CellphoneS)",
+   "published": "2026-09-18T14:04:24+00:00",
+   "lang": "vi",
+   "official": false,
+   "brands": [],
+   "types": [],
+   "category": "tin-khac",
+   "id": "7b2af77b62d89576"
   },
   {
    "title": "Máy chiếu Dangbei C5 Pro ra mắt với thiết kế nhỏ gọn, loa tích hợp và giá cả phải chăng",
