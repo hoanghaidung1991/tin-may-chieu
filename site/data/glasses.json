@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T10:45:45.012207+00:00",
+ "updated": "2026-12-17T11:02:25.496212+00:00",
  "sources": [
   {
    "name": "Google News – Kính thông minh ra mắt",
@@ -9,7 +9,7 @@
   {
    "name": "Google News – Các hãng kính thông minh",
    "ok": true,
-   "new": 8
+   "new": 10
   },
   {
    "name": "Google News – Đánh giá kính thông minh",
@@ -24,7 +24,7 @@
   {
    "name": "Google News – Trang VR/AR chuyên sâu",
    "ok": true,
-   "new": 6
+   "new": 5
   },
   {
    "name": "TechRadar – Smart glasses",
@@ -39,12 +39,12 @@
   {
    "name": "Google News – Kính thông minh (tiếng Việt)",
    "ok": true,
-   "new": 64
+   "new": 0
   },
   {
    "name": "Google News – Kính AI, kính AR (tiếng Việt)",
    "ok": true,
-   "new": 14
+   "new": 0
   },
   {
    "name": "Sforum (CellphoneS) – Kính thông minh",
@@ -52,9 +52,9 @@
    "new": 21
   },
   {
-   "name": "Thế Giới Di Động – Tin tức",
-   "ok": false,
-   "error": "<urlopen error timed out>"
+   "name": "Google News – Thế Giới Di Động (kính thông minh)",
+   "ok": true,
+   "new": 36
   }
  ],
  "items": [
@@ -341,6 +341,26 @@
    ],
    "category": "tin-khac",
    "id": "a1d232fa9377b0f3"
+  },
+  {
+   "title": "$1,300 VR Glasses, Ray-Ban Smart Glasses and AI-Powered Wearables: The Best Meta Tech Launching in 2027",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNOVJHVGZGNjdFNnRhOHFvb0pPRXRPWVpJVGktcWc2MEJXRXVzZHRLdzBrN1FhaHBJQUlzNXFELUM4emUzbDItdUxLNTZtdmN1ZzYtUmVCb0JKa3lNR3EwUGJOMjF1cUxPcFpjZzRIMUhLUU1pdzJTTTVFTlVxNVdBUEJXalFVenJmSm9vclpXUVk3dVJL?oc=5",
+   "summary": "",
+   "image": "",
+   "site": "Variety",
+   "published": "2026-12-16T19:16:00+00:00",
+   "lang": "en",
+   "official": false,
+   "brands": [
+    "Meta"
+   ],
+   "types": [
+    "Kính AI",
+    "Kính cận / thời trang",
+    "VR / headset"
+   ],
+   "category": "tu-van",
+   "id": "b42d2f4df4e3803f"
   },
   {
    "title": "RayNeo's 33g display smart glasses work like a smartwatch, and that's exactly what I love about them",
@@ -2647,6 +2667,24 @@
    "types": [],
    "category": "khuyen-mai",
    "id": "46d9e48cf94c5f23"
+  },
+  {
+   "title": "Xiaomi Watch 6 ra mắt với pin 1.200 mAh, vỏ titan siêu nhẹ trình làng cùng Xiaomi AI Glasses",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOczhlZFFmWEw5UDB6QjRWNTdOaWFKWmJSLWhxWG4wR3BiTllURV9iN3lxTjJqdTNuYk5lN0h5NEtSdWNKLTNUNVFqY3hscjM4MlBqbVZYdzlXQ3plOG8tSWt1anpmOXNDWXplR2R2d2hEV0QyZTVrY0MxUmt5ZFlGYm1YSnZpWFZzQXJDUFNvLTl5RUxF?oc=5",
+   "summary": "",
+   "image": "",
+   "site": "Thế Giới Di Động",
+   "published": "2026-12-11T04:13:28+00:00",
+   "lang": "vi",
+   "official": false,
+   "brands": [
+    "Xiaomi"
+   ],
+   "types": [
+    "Kính AI"
+   ],
+   "category": "ra-mat",
+   "id": "919bb8e1546b90e4"
   },
   {
    "title": "Meta Glasses, Capri AI Glasses, Crimson, Polarized discounted to $279",
@@ -5250,36 +5288,6 @@
    "id": "adc1105dec83f68a"
   },
   {
-   "title": "TOZO Puts Portable Entertainment in Focus with VIZO Z1 Pro AR Glasses",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPQk53VWg1OFEtdnhoZ2dDTVpvWmpqX01SVVprN1RQMEFFOUN3eHczdUNpVGp3UjhDNy1kM3BNNm5RT0JIeXhCVnQtNC1jaFdwMkpHNUpTN1ZaTVRRSjhkMklGSGtEZHpnLUhfSUJXaWhsMUk4U1hMTlJHSkM1OVBwWWZTSDQwcWhDcy0yMElSNV9SNlI0Q0FtQ19IZXlnMlJP?oc=5",
-   "summary": "",
-   "image": "",
-   "site": "Yahoo Finance",
-   "published": "2026-12-04T08:00:00+00:00",
-   "lang": "en",
-   "official": false,
-   "brands": [],
-   "types": [
-    "Màn hình AR"
-   ],
-   "category": "tin-khac",
-   "id": "5bc1845de0c5fc43"
-  },
-  {
-   "title": "Best Smart Glasses for Navigation and Translation",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE12VVZSaVVyZ0c3THdVaEV4QWxZWGpKXzhwWTAzNlpJWmlhVG1Jb0ltMUlQQmJ3Um05d0ZOZDFDcHVlUHBKc3VrYmJmMU5PV2NhejAwQzVwTS1penJaczdTS1FUaEZXaEk5SUpuZNIBckFVX3lxTE0xQzUyUmJ6cnoxQXRpQkYybzVLR3Z0aVdVRG1EbmJ5SmdueHNyQkkxY1lVZmdxVGcxTm1LODlNeEgtOXZwckNQbVV1My16Q28yQWpkMlEzcW1RN0pkNVhPRUthRFRTZllnSUNsNElrcFN4Zw?oc=5",
-   "summary": "",
-   "image": "",
-   "site": "Gagadget.com",
-   "published": "2026-12-04T08:00:00+00:00",
-   "lang": "en",
-   "official": false,
-   "brands": [],
-   "types": [],
-   "category": "tu-van",
-   "id": "c1b7e4343efbb883"
-  },
-  {
    "title": "Quốc hội Anh cấm kính thông minh",
    "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9iVjA2eHpCZzV2RFFRMFpQZ1lUajVVaGE0bHA0Y2U1UnZod3ZTeElXNjU3MGNEdWJXZFRsMFVjVjhLckFYdm9zbWVxZjd0Q283enNCS1hBTXFJSUdXaHlzYnJ5NS1lajFld2xnc2gwZ2lHcm1UVDFPek5n?oc=5",
    "summary": "",
@@ -5971,6 +5979,25 @@
    "id": "99f5f1d6172d608d"
   },
   {
+   "title": "Kính thông minh Samsung Android XR chốt thời điểm mở bán chính thức",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQWG0wUVVGTlJ2ZE9DMnRSVGNUQU9CTDd2cEJKMVBReHFkZmdjUWNic1Bic0M3NFlYeGs0bmxNRjRiNlplMnlYYmcyQmF3aHBSZHA0eEhiRXRYOE9lR2xPNTYwSW1tdmNBT2xidkl1Y1YxSUliV3puUDM4dC1adlgwVldqb251b2dWM1FGWjkyZ3ZSTHlWUU9TNUVoNFdvdw?oc=5",
+   "summary": "",
+   "image": "",
+   "site": "Thế Giới Di Động",
+   "published": "2026-10-31T05:51:24+00:00",
+   "lang": "vi",
+   "official": false,
+   "brands": [
+    "Google / Android XR",
+    "Samsung"
+   ],
+   "types": [
+    "Xem phim / chơi game"
+   ],
+   "category": "tin-khac",
+   "id": "74f82497961c85d2"
+  },
+  {
    "title": "Kính thông minh Rokid Glasses 2 ra mắt: Bước tiến mới về thiết kế, thời lượng pin và trải nghiệm âm thanh chuẩn Dolby",
    "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNeEIxTjNJcTBZMGhodE1DX05oaHNWMXVCZnY3WFNhaXN3ZXhQZ3c1MmZnVGVNOVpILS1mVFowQmktOG1ZZEROMnBHNnRSdndXLVlVcjJEUTdMMUJJTm11cEZkcWxVLTRJckNieXR1Yld4TDRaUWdtYUxJcU5SYWZZd1BkS1NfNFM3M0dtYXlFWWNIbWx5blZrMzNaTk1uajB5V0w2aFY4UkNNclJoeGszLXRQWExzbFAyeHZWWmdZT0RaNFQ0MUVlM1djY0E5U1pzTjhqNnF2ZHdvUQ?oc=5",
    "summary": "",
@@ -6102,6 +6129,44 @@
    ],
    "category": "tin-khac",
    "id": "ebac3d967b95da2c"
+  },
+  {
+   "title": "Kính AR Xreal One Pro Plus ra mắt: Màn hình Micro-OLED 1.200 nits",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPN19PQU9DeTRLc1k2bXNpMFFHWVZQb1RzeV9QazFFQ1hpZS1zdlJDaV9XWWVwaXFHZHR4bUVGTTFJQzlpWHJQME5pUUUyVWYxbjBHcDBqM3Y5eWJVSHdMQTFleXlXRUh5ZkIwM3hKX2N5VXlpWnRGN0QycTJlTEphNDJVZzhRTzdESG1VYTRjeGFpQmcxV0RjcjZLWQ?oc=5",
+   "summary": "",
+   "image": "",
+   "site": "Thế Giới Di Động",
+   "published": "2026-10-16T06:04:59+00:00",
+   "lang": "vi",
+   "official": false,
+   "brands": [
+    "Xreal"
+   ],
+   "types": [
+    "Màn hình AR"
+   ],
+   "category": "ra-mat",
+   "id": "ada5cd042e5c5dfa"
+  },
+  {
+   "title": "Kính thông minh Samsung lộ thiết kế thời trang, pin đến 9 giờ và tích hợp Gemini AI",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOVFJHdHBlcVoxaXZtUlZwazlPY0VVRk1SZ3h6ekJQTHUxYW1CTmw2OUVMRFNzeVdfc3JfMFhNbzVYTkdMSTdBTXRVMzB6dzZqa01WZGZvbXVrLTFaY0ZXbUJUbjVUVzVVb3pCS2QwcnA4enBqQzc3SXphV2tZNzNHVjVUYk4tdGZ4d3p6WGxSemNHMnNFWldsaHJGRTZtMHRram5DSVdsRlZpekhFaHpQZjBKN3lBOUFZUGN1X0R2V1BCdkJzM2pV?oc=5",
+   "summary": "",
+   "image": "",
+   "site": "Thế Giới Di Động",
+   "published": "2026-10-16T04:18:24+00:00",
+   "lang": "vi",
+   "official": false,
+   "brands": [
+    "Google / Android XR",
+    "Samsung"
+   ],
+   "types": [
+    "Kính AI",
+    "Kính cận / thời trang"
+   ],
+   "category": "tin-khac",
+   "id": "8c24806527b29e01"
   },
   {
    "title": "Chuỗi vụ gian lận bằng kính AI gây xôn xao trong các kỳ thi tuyển sinh tại ĐH Yonsei và Seoul",
@@ -6363,6 +6428,25 @@
    ],
    "category": "ra-mat",
    "id": "47a261135a2c6673"
+  },
+  {
+   "title": "Toàn cảnh Meta Connect 2026: Ra mắt Ray-Ban Meta Gen 3 quay video 3K và kính Meta VR siêu nhẹ 100 gram",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPYUEyR2lmRUZwSi1ZRUgyQnRVNHpLdVh1STFCSGJHbWlmN0tnay1MNFhCanhwUlVZQXVYbFd1VXFwV0lneUEwbHRsZHFIdl94T0QzUnNyc2xOR3gwdjNsbm1CSGRfODlmNFdLSk9jb3FHYUpnWVpGVHY3ZDlHTzNGMkJoUWlkb0lHTkxhTW42bDR0VW8?oc=5",
+   "summary": "",
+   "image": "",
+   "site": "Thế Giới Di Động",
+   "published": "2026-09-24T08:44:28+00:00",
+   "lang": "vi",
+   "official": false,
+   "brands": [
+    "Meta"
+   ],
+   "types": [
+    "Kính cận / thời trang",
+    "VR / headset"
+   ],
+   "category": "ra-mat",
+   "id": "ec499a2e549d9790"
   },
   {
    "title": "Meta ra mắt kính thông minh không camera giá 349 USD, xoa dịu lo ngại về quyền riêng tư",
