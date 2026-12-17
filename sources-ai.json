@@ -2,7 +2,7 @@
   "_ghi_chu": "Nguồn tin AI / AI agent (mảng AI trong app). Cách ghi giống sources.json. Ngoài RSS còn 3 loại nguồn GitHub: type 'github_search' (repo mới tạo đang lên sao, theo từng câu tìm kiếm trong 'queries'), 'github_trending' (trang github.com/trending, các 'pages' theo ngày/tuần/ngôn ngữ; chỉ giữ repo về AI) và 'github_releases' (bản phát hành mới nhất của các repo trong 'repos'). 'reserve' giữ chỗ riêng cho tin GitHub ngoài giới hạn max_items. Từ khoá, hãng, chủ đề AI nằm trong scripts/fetch_news.py (AI_*).",
   "max_age_days": 21,
   "max_items": 500,
-  "reserve": { "github": 120 },
+  "reserve": { "github": 120, "lang:vi": 150 },
   "sources": [
     {
       "name": "OpenAI News",

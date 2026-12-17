@@ -2,6 +2,7 @@
   "_ghi_chu": "Nguồn tin kính thông minh (mảng Kính thông minh trong app). Cách ghi giống sources.json. require_keyword: true = chỉ giữ bài có chữ smart glasses/kính thông minh...; \"brand\" = có chữ đó HOẶC tên hãng chuyên làm kính (Xreal, Viture, Rokid...). Từ khoá, hãng, loại kính nằm trong scripts/fetch_news.py (GLASS_*).",
   "max_age_days": 45,
   "max_items": 300,
+  "reserve": { "lang:vi": 100 },
   "sources": [
     {
       "name": "Google News – Kính thông minh ra mắt",

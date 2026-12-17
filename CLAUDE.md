@@ -16,7 +16,7 @@ App PWA tên **"Bản tin"** (cài lên màn hình chính Android qua Chrome). M
 |---|---|
 | `sources.json` | Nguồn tin (chủ yếu Google News RSS theo từ khoá + vài RSS báo), bộ lọc tiêu đề, số ngày giữ tin. |
 | `sources-kinh.json` | Nguồn tin kính thông minh. |
-| `sources-ai.json` | Nguồn tin AI. Ngoài RSS có `type: github_search` (câu tìm repo mới, ≥ `min_stars` sao), `type: github_trending` (đọc HTML trang github.com/trending theo `pages`, chỉ giữ repo khớp từ khoá AI) và `type: github_releases` (bản phát hành mới nhất). `reserve: {"github": 120}` giữ chỗ riêng cho tin GitHub ngoài `max_items`. Mỗi repo có id `gh-repo-<tên>` nên không trùng giữa các nguồn. |
+| `sources-ai.json` | Nguồn tin AI. Ngoài RSS có `type: github_search` (câu tìm repo mới, ≥ `min_stars` sao), `type: github_trending` (đọc HTML trang github.com/trending theo `pages`, chỉ giữ repo khớp từ khoá AI) và `type: github_releases` (bản phát hành mới nhất). `reserve` giữ chỗ riêng ngoài `max_items`: `"github": 120` (theo chủ đề) và `"lang:vi": 150` (tin tiếng Việt chưa lọt danh sách chính; mảng kính cũng có `"lang:vi": 100`). Lý do: tin AI tiếng Anh quá nhiều, 500 tin chỉ phủ ~3 ngày nên tin Việt bị đẩy ra. Mỗi repo có id `gh-repo-<tên>` nên không trùng giữa các nguồn. |
 | `scripts/fetch_news.py` | Gom tin → `site/data/feed.json`. Nguồn `"official": true` hiện nhãn "Từ hãng". Đối số `kinh` → `sources-kinh.json` → `site/data/glasses.json` (biến `GLASS_*`); đối số `ai` → `sources-ai.json` → `site/data/ai.json` (biến `AI_*`; cần `GITHUB_TOKEN` để gọi GitHub API thoải mái). |
 | `scripts/fetch_catalog.py` | Lấy máy đang bán + giá từ **HDradio** và **Zamaco** → `site/data/catalog.json`. Chỉ chạy lại sau ~20 giờ, trừ khi có `--force`. |
 | `scripts/make_icons.py` | Tạo icon app. |
@@ -24,6 +24,8 @@ App PWA tên **"Bản tin"** (cài lên màn hình chính Android qua Chrome). M
 | `.github/workflows/update-news.yml` | Chạy mỗi 3 giờ (cron `17 */3 * * *`), khi push lên `main`, hoặc bấm tay. Gom tin, lấy giá, commit `site/data/*.json` ("Cập nhật bản tin" bởi `news-bot`), rồi đăng Pages. |
 
 ## Cập nhật nguồn tin
+
+- Nguồn tiếng Việt từ cửa hàng: **Sforum** (trang tin của CellphoneS, RSS theo thẻ `cellphones.com.vn/sforum/tag/<thẻ>/feed`) và **Thế Giới Di Động** (không có RSS → `"type": "tgdd"` đọc HTML trang `thegioididong.com/tin-tuc`). Trang tổng hợp dùng `"keyword_in": "title"` để bài khuyến mãi không lọt vào.
 
 - Thêm/bớt nguồn: sửa mảng `sources` trong `sources.json` (`name`, `lang` en/vi, `url`, `require_keyword` true/false/"brand", tuỳ chọn `official`).
 - Lọc rác: `exclude_title_regex`, `min_title_words`. Thời hạn: `max_age_days` (45), `max_age_days_by_lang.vi` (120), `max_items`.

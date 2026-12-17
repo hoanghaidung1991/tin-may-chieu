@@ -560,11 +560,21 @@ def main() -> int:
     for i in items:
         classify(i)
     items.sort(key=lambda i: i["published"], reverse=True)
-    # "reserve": chỗ riêng cho một loại tin (vd. GitHub) để không bị tin báo chí đẩy ra khỏi giới hạn max_items
+    # "reserve": chỗ riêng, ngoài giới hạn max_items, để một loại tin không bị tin khác đẩy ra:
+    #   "github": 120   -> giữ thêm tối đa 120 tin thuộc chủ đề GitHub (tin GitHub không tính vào max_items)
+    #   "lang:vi": 150  -> giữ thêm tối đa 150 tin tiếng Việt chưa lọt vào danh sách chính
     reserve = cfg.get("reserve", {})
-    kept_items = [i for i in items if i.get("category") not in reserve][: cfg.get("max_items", 400)]
-    for cat, n in reserve.items():
-        kept_items += [i for i in items if i.get("category") == cat][:n]
+    cats = {k for k in reserve if not k.startswith("lang:")}
+    kept_items = [i for i in items if i.get("category") not in cats][: cfg.get("max_items", 400)]
+    chosen = {i["id"] for i in kept_items}
+    for key, n in reserve.items():
+        if key.startswith("lang:"):
+            lang = key[5:]
+            extra = [i for i in items if i.get("lang") == lang and i.get("category") not in cats and i["id"] not in chosen][:n]
+        else:
+            extra = [i for i in items if i.get("category") == key][:n]
+        kept_items += extra
+        chosen.update(i["id"] for i in extra)
     items = sorted(kept_items, key=lambda i: i["published"], reverse=True)
 
     OUT.parent.mkdir(parents=True, exist_ok=True)
