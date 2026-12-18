@@ -1,30 +1,30 @@
 {
- "updated": "2026-12-18T07:08:24.590100+00:00",
+ "updated": "2026-12-18T09:54:47.444797+00:00",
  "sources": [
   {
    "name": "Google News – Kính thông minh ra mắt",
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "new": 17
   },
   {
    "name": "Google News – Các hãng kính thông minh",
-   "ok": false,
-   "error": "news.google.com đang từ chối, bỏ qua lần này"
+   "ok": true,
+   "new": 8
   },
   {
    "name": "Google News – Đánh giá kính thông minh",
-   "ok": false,
-   "error": "news.google.com đang từ chối, bỏ qua lần này"
+   "ok": true,
+   "new": 31
   },
   {
    "name": "Google News – Khuyến mãi kính thông minh",
-   "ok": false,
-   "error": "news.google.com đang từ chối, bỏ qua lần này"
+   "ok": true,
+   "new": 2
   },
   {
    "name": "Google News – Trang VR/AR chuyên sâu",
-   "ok": false,
-   "error": "news.google.com đang từ chối, bỏ qua lần này"
+   "ok": true,
+   "new": 7
   },
   {
    "name": "TechRadar – Smart glasses",
@@ -34,17 +34,17 @@
   {
    "name": "Tom's Guide – Smart glasses",
    "ok": true,
-   "new": 47
+   "new": 46
   },
   {
    "name": "Google News – Kính thông minh (tiếng Việt)",
-   "ok": false,
-   "error": "news.google.com đang từ chối, bỏ qua lần này"
+   "ok": true,
+   "new": 1
   },
   {
    "name": "Google News – Kính AI, kính AR (tiếng Việt)",
-   "ok": false,
-   "error": "news.google.com đang từ chối, bỏ qua lần này"
+   "ok": true,
+   "new": 0
   },
   {
    "name": "Sforum (CellphoneS) – Kính thông minh",
@@ -53,11 +53,57 @@
   },
   {
    "name": "Google News – Thế Giới Di Động (kính thông minh)",
-   "ok": false,
-   "error": "news.google.com đang từ chối, bỏ qua lần này"
+   "ok": true,
+   "new": 31
   }
  ],
  "items": [
+  {
+   "title": "Personal Information Protection Commission Recommends Alert Sounds for AI Smart Glasses",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQc3lCYkt4ZS1aMEgtbldHVUR3dUJMNDA4OG1KUndYTlRiRWNodnJVcHpLVTJDVHVUYVplZFN6OV9SRjdpUGV2V3dKaXNrMDZ1NTBmZ0IxTWliRTJveG5aa2s0akNEM2w3OEEzdFIwNTdGRTNYc3ZXTEoxcEZ6SVZDT2xRb1hiZUJN?oc=5",
+   "summary": "",
+   "image": "",
+   "site": "조선일보",
+   "published": "2026-12-18T08:27:06+00:00",
+   "lang": "en",
+   "official": false,
+   "brands": [],
+   "types": [
+    "Kính AI"
+   ],
+   "category": "tin-khac",
+   "id": "fd148ad577623c4d"
+  },
+  {
+   "title": "“People Nearby Must Be Notified When AI Glasses Are Recording”... Personal Information Protection Commission Issues Privacy Guidelines",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5ONUplNWpRU0pENEdXVGpteUg1QzdxUUR5QVB3TUF1WlZyMU03SkxIdVpQdnNTd2ZsS04yYThuU2U0dHhQS1pkQjlLUEo4SmF5ZE44dllVM2k?oc=5",
+   "summary": "",
+   "image": "",
+   "site": "파이낸셜뉴스",
+   "published": "2026-12-18T07:00:00+00:00",
+   "lang": "en",
+   "official": false,
+   "brands": [],
+   "types": [
+    "Kính AI"
+   ],
+   "category": "tin-khac",
+   "id": "dc7c1735e4927527"
+  },
+  {
+   "title": "Hàn Quốc ban hành hướng dẫn bảo vệ dữ liệu cá nhân cho kính thông minh",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQbldlMnlGclBnRDFwaDVTdkhCYVdsWHhFTFMweTMwZmxzVTYwVWRhcWstbXZFUWR3OTJTUUxmYmYtM25mVGZndC13b3pvTGZpTFJHT1RYZ3BiMmZibll3Uk5YZDFmbEJLS2RnRGtLM3dHeGZOWUhMcW1PTUViVzdvY0V2dVNTQjJUbFRiUEpQeklma2VibFBPQklJYjByMWhpUGlidXVhLTNkNXdBenVkVmg4UExHTVFxWFdLVk1vZ1E?oc=5",
+   "summary": "",
+   "image": "",
+   "site": "디지털투데이",
+   "published": "2026-12-18T07:00:00+00:00",
+   "lang": "vi",
+   "official": false,
+   "brands": [],
+   "types": [],
+   "category": "tin-khac",
+   "id": "480791219b8d311a"
+  },
   {
    "title": "Kính thông minh Signsound Khi công nghệ thành đôi tai cho người yếu thế",
    "link": "https://news.google.com/rss/articles/CBMiQEFVX3lxTFBIaGxqLWlVTGZnWEtBdFZ5Z1ZXcDVXYVJTNXdCcU1ObXZsMUQ2cmhjZHJ6dXpvLTN3ZHdMci1LYzc?oc=5",
@@ -3211,6 +3257,25 @@
    "id": "5537890b2ebcf859"
   },
   {
+   "title": "These Smart Glasses May Be Meta Ray-Ban Display’s First Actual Competition",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE91anA4bmcta190eVlwRjV6RE5pRjFKYUZZY0pLY1lfdmxwdzBQU1FSUlo1RkZ6alJQMVpXNGFqbkEtaTJWTG12b1Q4V0dmSWVoWHowbnh4bnd4enU5NVppak1hMGxlN0xMSndXX2loMWVXU1N1cENUNmw4Q2w?oc=5",
+   "summary": "",
+   "image": "",
+   "site": "AOL.co.uk",
+   "published": "2026-12-10T17:46:19+00:00",
+   "lang": "en",
+   "official": false,
+   "brands": [
+    "Meta"
+   ],
+   "types": [
+    "Màn hình AR",
+    "Kính cận / thời trang"
+   ],
+   "category": "ra-mat",
+   "id": "b41c086423bc634a"
+  },
+  {
    "title": "Google launches Gemini AI glasses: What users need to know",
    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNQ2Jma1lDU1M5R01rUzRqQzJWcHZFalR6U3lhX1FCXzNTR29iSThiR0pwSHFVTUVFV0hlMkxLeGNxc0R3VW1BcGx0YmpSb0dmWGpvZ0djbEE1WXBXYzAtZWJvdlJpYzNUcXo2STB2cEVFN1U1WTR4OEprSlk4U3I4Ynp4TnNVcnYxQWZmWEpTTTBEbTcza0c4dm04RkRmWVJB0gGcAUFVX3lxTE9aUU5hTm1tM0RUakVpTGhPMXdJR2x0X3U1U24wbHp6QlJxTzUzWEM1VlhtVE0xZkZGa01oYng1Q2N6ZDZHeUtERzBXMUtwWl8yR3NlYVZzNkNHNy1xNEUxcVlkMktOdDhlV1J3d1phbHRoLUNURjFvaW9BQmMxaEZhOUZ1MW5uTTg5a1puYlh4ZlZSaWFrX2V1U3RsaA?oc=5",
    "summary": "",
@@ -5210,56 +5275,6 @@
    "types": [],
    "category": "danh-gia",
    "id": "b72e309ff5791276"
-  },
-  {
-   "title": "Xiaomi’s affordable smart glasses with up to 11 days of battery life now available in the UK",
-   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOdDAxV0dCZnNOTG1NWVlIVmk0X19fbGlEUzVEaEladnJoUFZZamRTTHh0OVJjS2ZkMmJXbkFQMDhCU0VpM28xQXRScTh5aHA2TlB1bEh3THlMLW1kSWpFaDNac3BUQmM2VXRvTXFGU1dxYmp2QVFlQzVHNjlRcE05TGxGTmVKLTVYcU5veWxpbE5QT0JydmJsQmxGeUc5LXJ0OXltbjRNQVp3cjNDWlBGUnpCZFNfNEk0c2ZQNi1KVXBEcUpFeVBEV0Z1eUJxUS1VRmFJ?oc=5",
-   "summary": "",
-   "image": "",
-   "site": "Notebookcheck",
-   "published": "2026-12-07T08:00:00+00:00",
-   "lang": "en",
-   "official": false,
-   "brands": [
-    "Xiaomi"
-   ],
-   "types": [],
-   "category": "tin-khac",
-   "id": "c87a755ff268c06b"
-  },
-  {
-   "title": "Verge hosts predict 2027: smart glasses fail, Google has a rocky year, and gadget prices keep climbing",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0zS1MtaVJqeXFkUHhfekZPT1BwbTZ2V1BTSFBNNFJTRWlBdDlFRm00S1NYemNBTEVpLTRXWXIxTzRXT3RENTg1RW96a0Zybk9kcDZwWmwwdjducFE?oc=5",
-   "summary": "",
-   "image": "",
-   "site": "BigGo Finance",
-   "published": "2026-12-07T08:00:00+00:00",
-   "lang": "en",
-   "official": false,
-   "brands": [
-    "Google / Android XR"
-   ],
-   "types": [],
-   "category": "tin-khac",
-   "id": "5aa052d0ac9bdedf"
-  },
-  {
-   "title": "Easily Control Multiple Screens with the Dedicated App! Trying Out the “VITURE Pro 2 XR Glasses”",
-   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9WVE9PVlo5QnlzSGdXSzZ6NTB5WEYwNk1VVnBlNlIxNy1wbmRwNmhlaDl3QUU3VVRuM3pfOWVRanZwVXBJak9kRnJVc3BNd3c1Yy03N0Vnc3Ryc3AwU05BR2d30gFnQVVfeXFMT3VXTGlPSjU1WmpUdm5qZ2Y0WmdRT1Q0WTZuMlRRZ1VOUEFmNWYtd0VqYnpwNW9zUTVqN1EzS2ptRllLa0NvVDV5YzlJTlZPNkFNR05mbzJiX2s1SE1NZzZWcW44ZjloOA?oc=5",
-   "summary": "",
-   "image": "",
-   "site": "Saiga NAK",
-   "published": "2026-12-07T08:00:00+00:00",
-   "lang": "en",
-   "official": false,
-   "brands": [
-    "Viture"
-   ],
-   "types": [
-    "Xem phim / chơi game"
-   ],
-   "category": "tin-khac",
-   "id": "5d7cb987f074fee0"
   },
   {
    "title": "Làm sao biết người đối diện đang dùng kính thông minh để quay lén?",
