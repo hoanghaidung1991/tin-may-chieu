@@ -1,30 +1,30 @@
 {
- "updated": "2026-12-18T03:54:37.901421+00:00",
+ "updated": "2026-12-18T07:08:24.590100+00:00",
  "sources": [
   {
    "name": "Google News – Kính thông minh ra mắt",
-   "ok": true,
-   "new": 17
+   "ok": false,
+   "error": "HTTP Error 503: Service Unavailable"
   },
   {
    "name": "Google News – Các hãng kính thông minh",
-   "ok": true,
-   "new": 10
+   "ok": false,
+   "error": "news.google.com đang từ chối, bỏ qua lần này"
   },
   {
    "name": "Google News – Đánh giá kính thông minh",
-   "ok": true,
-   "new": 34
+   "ok": false,
+   "error": "news.google.com đang từ chối, bỏ qua lần này"
   },
   {
    "name": "Google News – Khuyến mãi kính thông minh",
-   "ok": true,
-   "new": 1
+   "ok": false,
+   "error": "news.google.com đang từ chối, bỏ qua lần này"
   },
   {
    "name": "Google News – Trang VR/AR chuyên sâu",
-   "ok": true,
-   "new": 7
+   "ok": false,
+   "error": "news.google.com đang từ chối, bỏ qua lần này"
   },
   {
    "name": "TechRadar – Smart glasses",
@@ -34,17 +34,17 @@
   {
    "name": "Tom's Guide – Smart glasses",
    "ok": true,
-   "new": 46
+   "new": 47
   },
   {
    "name": "Google News – Kính thông minh (tiếng Việt)",
-   "ok": true,
-   "new": 1
+   "ok": false,
+   "error": "news.google.com đang từ chối, bỏ qua lần này"
   },
   {
    "name": "Google News – Kính AI, kính AR (tiếng Việt)",
-   "ok": true,
-   "new": 0
+   "ok": false,
+   "error": "news.google.com đang từ chối, bỏ qua lần này"
   },
   {
    "name": "Sforum (CellphoneS) – Kính thông minh",
@@ -53,8 +53,8 @@
   },
   {
    "name": "Google News – Thế Giới Di Động (kính thông minh)",
-   "ok": true,
-   "new": 31
+   "ok": false,
+   "error": "news.google.com đang từ chối, bỏ qua lần này"
   }
  ],
  "items": [
@@ -6685,22 +6685,6 @@
    ],
    "category": "tin-khac",
    "id": "d89faa5fd1ef5d55"
-  },
-  {
-   "title": "Những chiếc kính AI Trung Quốc đang xâm chiếm thế giới",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPWDY4bmE3VlJVS0FOMV9Db1VJaDBnR0g4M1h5TzhEMG5zNjBraHl5QXRMeWJfbm05TDktdlhpX0FCQUdQUlphNk9qQ1B3b1FVd0JSR1FveWdNYkYyWUVCOUhJaGNHaGQ3bmh3eXV5WnF0UG1rMEhBdFA1Y3NCSmtEV01mbw?oc=5",
-   "summary": "",
-   "image": "",
-   "site": "Vietnam.vn",
-   "published": "2026-08-20T07:00:00+00:00",
-   "lang": "vi",
-   "official": false,
-   "brands": [],
-   "types": [
-    "Kính AI"
-   ],
-   "category": "tin-khac",
-   "id": "d5d4a1ea0db31de0"
   }
  ]
 }
