@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-22T13:05:12.838028+00:00",
+ "updated": "2026-12-22T15:56:01.391563+00:00",
  "sources": [
   {
    "name": "OpenAI News",
    "ok": true,
-   "new": 1282
+   "new": 1287
   },
   {
    "name": "Google AI Blog",
@@ -24,37 +24,37 @@
   {
    "name": "Mistral AI",
    "ok": true,
-   "new": 60
+   "new": 61
   },
   {
    "name": "Hugging Face Blog",
    "ok": true,
-   "new": 96
+   "new": 97
   },
   {
    "name": "GitHub Blog – AI & ML",
    "ok": true,
-   "new": 6
+   "new": 7
   },
   {
    "name": "Website chính thức các hãng AI",
    "ok": true,
-   "new": 72
+   "new": 71
   },
   {
    "name": "Google News – Các hãng AI lớn",
    "ok": true,
-   "new": 44
+   "new": 42
   },
   {
    "name": "Google News – Hãng AI Trung Quốc",
    "ok": true,
-   "new": 32
+   "new": 30
   },
   {
    "name": "Google News – AI agent",
    "ok": true,
-   "new": 58
+   "new": 54
   },
   {
    "name": "Google News – Mã nguồn mở AI",
@@ -64,7 +64,7 @@
   {
    "name": "TechCrunch – AI",
    "ok": true,
-   "new": 0
+   "new": 3
   },
   {
    "name": "The Verge – AI",
@@ -79,7 +79,7 @@
   {
    "name": "The Decoder",
    "ok": true,
-   "new": 1
+   "new": 3
   },
   {
    "name": "Simon Willison",
@@ -89,17 +89,17 @@
   {
    "name": "Google News – AI (tiếng Việt)",
    "ok": true,
-   "new": 7
+   "new": 2
   },
   {
    "name": "GitHub – Repo AI/agent mới nổi",
    "ok": true,
-   "new": 82
+   "new": 86
   },
   {
    "name": "GitHub Trending – Repo AI đang lên sao",
    "ok": true,
-   "new": 28
+   "new": 13
   },
   {
    "name": "GitHub – Bản phát hành của các dự án AI lớn",
@@ -124,7 +124,502 @@
  ],
  "items": [
   {
-   "summary": "+109 sao hôm nay · ★ 26.541 sao · Python",
+   "summary": "+2.300 sao hôm nay · ★ 7.929 sao · Python — An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
+   "site": "GitHub",
+   "lang": "en",
+   "official": false,
+   "fixed_category": "github",
+   "title": "Đang lên trên GitHub: google/GNM – An open ecosystem of parametric human models and perception stacks, starting with GNM…",
+   "link": "https://github.com/google/GNM",
+   "image": "https://opengraph.githubassets.com/1/google/GNM",
+   "published": "2026-12-22T15:56:01.391563+00:00",
+   "brands": [
+    "Google",
+    "GitHub"
+   ],
+   "types": [
+    "Mô hình mới",
+    "Mã nguồn mở"
+   ],
+   "category": "github",
+   "id": "gh-repo-google/gnm"
+  },
+  {
+   "summary": "+826 sao hôm nay · ★ 54.102 sao · Python — 3,899+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
+   "site": "GitHub",
+   "lang": "en",
+   "official": false,
+   "fixed_category": "github",
+   "title": "Đang lên trên GitHub: sickn33/agentic-awesome-skills – 3,899+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core…",
+   "link": "https://github.com/sickn33/agentic-awesome-skills",
+   "image": "https://opengraph.githubassets.com/1/sickn33/agentic-awesome-skills",
+   "published": "2026-12-22T15:56:01.391563+00:00",
+   "brands": [
+    "OpenAI",
+    "Anthropic",
+    "Google",
+    "Cursor",
+    "GitHub"
+   ],
+   "types": [
+    "AI agent",
+    "Mã nguồn mở",
+    "Lập trình",
+    "MCP / công cụ"
+   ],
+   "category": "github",
+   "id": "gh-repo-sickn33/agentic-awesome-skills"
+  },
+  {
+   "summary": "+4.857 sao tuần này · ★ 75.059 sao · HTML",
+   "site": "GitHub",
+   "lang": "en",
+   "official": false,
+   "fixed_category": "github",
+   "title": "Đang lên trên GitHub: shanraisshan/claude-code-best-practice – from vibe coding to agentic engineering - practice makes claude perfect",
+   "link": "https://github.com/shanraisshan/claude-code-best-practice",
+   "image": "https://opengraph.githubassets.com/1/shanraisshan/claude-code-best-practice",
+   "published": "2026-12-22T15:56:01.391563+00:00",
+   "brands": [
+    "Anthropic",
+    "GitHub"
+   ],
+   "types": [
+    "AI agent",
+    "Mã nguồn mở",
+    "Lập trình"
+   ],
+   "category": "github",
+   "id": "gh-repo-shanraisshan/claude-code-best-practice"
+  },
+  {
+   "summary": "+8.514 sao tuần này · ★ 22.385 sao · Python",
+   "site": "GitHub",
+   "lang": "en",
+   "official": false,
+   "fixed_category": "github",
+   "title": "Đang lên trên GitHub: BitterSecurity/Decepticon – Autonomous Hacking Agent for Red Team",
+   "link": "https://github.com/BitterSecurity/Decepticon",
+   "image": "https://opengraph.githubassets.com/1/BitterSecurity/Decepticon",
+   "published": "2026-12-22T15:56:01.391563+00:00",
+   "brands": [
+    "GitHub"
+   ],
+   "types": [
+    "AI agent",
+    "Mã nguồn mở",
+    "An toàn / chính sách"
+   ],
+   "category": "github",
+   "id": "gh-repo-bittersecurity/decepticon"
+  },
+  {
+   "summary": "+573 sao tuần này · ★ 20.525 sao · Python",
+   "site": "GitHub",
+   "lang": "en",
+   "official": false,
+   "fixed_category": "github",
+   "title": "Đang lên trên GitHub: Wan-Video/Wan2.2 – Wan: Open and Advanced Large-Scale Video Generative Models",
+   "link": "https://github.com/Wan-Video/Wan2.2",
+   "image": "https://opengraph.githubassets.com/1/Wan-Video/Wan2.2",
+   "published": "2026-12-22T15:56:01.391563+00:00",
+   "brands": [
+    "GitHub"
+   ],
+   "types": [
+    "Mô hình mới",
+    "Mã nguồn mở",
+    "Hình ảnh / video"
+   ],
+   "category": "github",
+   "id": "gh-repo-wan-video/wan2.2"
+  },
+  {
+   "summary": "+460 sao tuần này · ★ 44.031 sao · Python — Plugins, agents, skills, and commands for Claude Code, Codex CLI, Cursor, OpenCode, Antigravity CLI, GitHub Copilot, and Pi, written once in Markdown and adapted to each tool by generators with validation and evals.",
+   "site": "GitHub",
+   "lang": "en",
+   "official": false,
+   "fixed_category": "github",
+   "title": "Đang lên trên GitHub: wshobson/agents – Plugins, agents, skills, and commands for Claude Code, Codex CLI, Cursor, OpenCode,…",
+   "link": "https://github.com/wshobson/agents",
+   "image": "https://opengraph.githubassets.com/1/wshobson/agents",
+   "published": "2026-12-22T15:56:01.391563+00:00",
+   "brands": [
+    "OpenAI",
+    "Anthropic",
+    "Microsoft",
+    "Cursor",
+    "GitHub"
+   ],
+   "types": [
+    "AI agent",
+    "Mã nguồn mở",
+    "Lập trình",
+    "MCP / công cụ"
+   ],
+   "category": "github",
+   "id": "gh-repo-wshobson/agents"
+  },
+  {
+   "summary": "+2.978 sao hôm nay · ★ 204.362 sao · TypeScript — Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+   "site": "GitHub",
+   "lang": "en",
+   "official": false,
+   "fixed_category": "github",
+   "title": "Đang lên trên GitHub: stablyai/orca – Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok,…",
+   "link": "https://github.com/stablyai/orca",
+   "image": "https://opengraph.githubassets.com/1/stablyai/orca",
+   "published": "2026-12-22T15:56:01.391563+00:00",
+   "brands": [
+    "OpenAI",
+    "Anthropic",
+    "xAI",
+    "GitHub"
+   ],
+   "types": [
+    "Mã nguồn mở",
+    "Lập trình"
+   ],
+   "category": "github",
+   "id": "gh-repo-stablyai/orca"
+  },
+  {
+   "summary": "+1.345 sao tuần này · ★ 145.376 sao · TypeScript — Ship agent-written code you can trust: review, QA, a destructive-command guard and PRs that carry their own evidence, for Claude Code and other coding agents.",
+   "site": "GitHub",
+   "lang": "en",
+   "official": false,
+   "fixed_category": "github",
+   "title": "Đang lên trên GitHub: garrytan/gstack – Ship agent-written code you can trust: review, QA, a destructive-command guard and PRs…",
+   "link": "https://github.com/garrytan/gstack",
+   "image": "https://opengraph.githubassets.com/1/garrytan/gstack",
+   "published": "2026-12-22T15:56:01.391563+00:00",
+   "brands": [
+    "Anthropic",
+    "GitHub"
+   ],
+   "types": [
+    "AI agent",
+    "Mã nguồn mở",
+    "Lập trình"
+   ],
+   "category": "github",
+   "id": "gh-repo-garrytan/gstack"
+  },
+  {
+   "summary": "+4.335 sao tuần này · ★ 24.214 sao · Rust — Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
+   "site": "GitHub",
+   "lang": "en",
+   "official": false,
+   "fixed_category": "github",
+   "title": "Đang lên trên GitHub: magnitudedev/magnitude – Open source inference engine that spreads models across your GPU, RAM, and SSD so they…",
+   "link": "https://github.com/magnitudedev/magnitude",
+   "image": "https://opengraph.githubassets.com/1/magnitudedev/magnitude",
+   "published": "2026-12-22T15:56:01.391563+00:00",
+   "brands": [
+    "NVIDIA",
+    "Apple",
+    "GitHub"
+   ],
+   "types": [
+    "Mô hình mới",
+    "Mã nguồn mở"
+   ],
+   "category": "github",
+   "id": "gh-repo-magnitudedev/magnitude"
+  },
+  {
+   "summary": "+950 sao tuần này · ★ 191.059 sao · Go — Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.",
+   "site": "GitHub",
+   "lang": "en",
+   "official": false,
+   "fixed_category": "github",
+   "title": "Đang lên trên GitHub: ollama/ollama – Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and…",
+   "link": "https://github.com/ollama/ollama",
+   "image": "https://opengraph.githubassets.com/1/ollama/ollama",
+   "published": "2026-12-22T15:56:01.391563+00:00",
+   "brands": [
+    "Google",
+    "DeepSeek",
+    "Alibaba / Qwen",
+    "Moonshot / Kimi",
+    "MiniMax",
+    "GitHub"
+   ],
+   "types": [
+    "Mô hình mới",
+    "Mã nguồn mở"
+   ],
+   "category": "github",
+   "id": "gh-repo-ollama/ollama"
+  },
+  {
+   "summary": "+196 sao tuần này · ★ 51.079 sao · Go — LocalAI is the open-source AI engine. Run any model - LLMs, vision, voice, image, video - on any hardware. No GPU required.",
+   "site": "GitHub",
+   "lang": "en",
+   "official": false,
+   "fixed_category": "github",
+   "title": "Đang lên trên GitHub: mudler/LocalAI – LocalAI is the open-source AI engine. Run any model - LLMs, vision, voice, image, video…",
+   "link": "https://github.com/mudler/LocalAI",
+   "image": "https://opengraph.githubassets.com/1/mudler/LocalAI",
+   "published": "2026-12-22T15:56:01.391563+00:00",
+   "brands": [
+    "GitHub"
+   ],
+   "types": [
+    "Mô hình mới",
+    "Mã nguồn mở",
+    "Hình ảnh / video",
+    "Giọng nói"
+   ],
+   "category": "github",
+   "id": "gh-repo-mudler/localai"
+  },
+  {
+   "summary": "+142 sao tuần này · ★ 6.856 sao · Go",
+   "site": "GitHub",
+   "lang": "en",
+   "official": false,
+   "fixed_category": "github",
+   "title": "Đang lên trên GitHub: vllm-project/semantic-router – An open, programmable decision layer for models and compute.",
+   "link": "https://github.com/vllm-project/semantic-router",
+   "image": "https://opengraph.githubassets.com/1/vllm-project/semantic-router",
+   "published": "2026-12-22T15:56:01.391563+00:00",
+   "brands": [
+    "GitHub"
+   ],
+   "types": [
+    "Mô hình mới",
+    "Mã nguồn mở"
+   ],
+   "category": "github",
+   "id": "gh-repo-vllm-project/semantic-router"
+  },
+  {
+   "summary": "+46 sao tuần này · ★ 19.598 sao · Jupyter Notebook",
+   "site": "GitHub",
+   "lang": "en",
+   "official": false,
+   "fixed_category": "github",
+   "title": "Đang lên trên GitHub: mrdbourke/pytorch-deep-learning – Materials for the Learn PyTorch for Deep Learning: Zero to Mastery course.",
+   "link": "https://github.com/mrdbourke/pytorch-deep-learning",
+   "image": "https://opengraph.githubassets.com/1/mrdbourke/pytorch-deep-learning",
+   "published": "2026-12-22T15:56:01.391563+00:00",
+   "brands": [
+    "GitHub"
+   ],
+   "types": [
+    "Mã nguồn mở"
+   ],
+   "category": "github",
+   "id": "gh-repo-mrdbourke/pytorch-deep-learning"
+  },
+  {
+   "title": "Have your Muse talk to my Muse, and we’ll get something on the calendar",
+   "link": "https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/",
+   "summary": "Meta's vision for the future of social networking involves your AI agent making connections with those of your friends and family.",
+   "image": "",
+   "site": "TechCrunch",
+   "published": "2026-12-22T15:45:15+00:00",
+   "lang": "en",
+   "official": false,
+   "brands": [
+    "Meta"
+   ],
+   "types": [
+    "AI agent"
+   ],
+   "category": "tin-khac",
+   "id": "a14ff97d04cbe94f"
+  },
+  {
+   "title": "Are we in the middle of the next crypto war?",
+   "link": "https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/",
+   "summary": "Restrictions on cryptanalysis recently introduced by major AI labs have riled the American cryptography community. Many see it as the latest iteration in a longstanding fight over who controls encryption.",
+   "image": "",
+   "site": "TechCrunch",
+   "published": "2026-12-22T15:00:00+00:00",
+   "lang": "en",
+   "official": false,
+   "brands": [],
+   "types": [],
+   "category": "tin-khac",
+   "id": "ea55ef497bcb36dd"
+  },
+  {
+   "title": "Anthropic filters out select training data that could turn Claude against the company",
+   "link": "https://the-decoder.com/anthropic-filters-out-select-training-data-that-could-turn-claude-against-the-company/",
+   "summary": "Anthropic says in its own system card that it filters out training data that \"could turn Claude against Anthropic.\" That includes criticism of the company's stance on model welfare. Anthropic researcher Samuel Marks says the filters are meant to catch only AI-generated attempts to manipulate…",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/12/anthropic_logo_wall_pink.png",
+   "site": "The Decoder",
+   "published": "2026-12-22T14:47:18+00:00",
+   "lang": "en",
+   "official": false,
+   "brands": [
+    "Anthropic"
+   ],
+   "types": [
+    "Mô hình mới",
+    "Nghiên cứu"
+   ],
+   "category": "tin-khac",
+   "id": "c6d7691f4e05dc08"
+  },
+  {
+   "title": "‘DeClaude’ Boycott Explained as Anthropic Launches New Models",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNaFRRR25hOXUtRzh1M1BsQU96RHZWN0hrd2doSEhCYjFOckVzVFJWRE9Zc1N3UjJGNW5RRmg4NF9GQURDeWt1X2J6NVdGVFJhdFQ5VXU0ejFVR3NCdWxCNHBJU2hSVXRoajhrTm5qQmsyQWRVOGtDdmF6a280RjEyNUJXRlJXTFRxbGVsZDhQMFdJdEN3Ym5rNg?oc=5",
+   "summary": "",
+   "image": "",
+   "site": "Newsweek",
+   "published": "2026-12-22T14:31:00+00:00",
+   "lang": "en",
+   "official": false,
+   "brands": [
+    "Anthropic"
+   ],
+   "types": [
+    "Mô hình mới"
+   ],
+   "category": "ra-mat",
+   "id": "0cef4390b5d7d3ac"
+  },
+  {
+   "title": "Amazon opens its product catalog to AI assistant Instinct",
+   "link": "https://the-decoder.com/amazon-opens-its-product-catalog-to-ai-assistant-instinct/",
+   "summary": "US startup Instinct is bringing Amazon's \"Alexa for Shopping\" AI service to iMessage and RCS to deliver product recommendations right in the chat. The suggestions draw on personal details from past conversations, like your budget and preferences, and reportedly include ads. You'll still have to…",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/12/amazon_instinct.jpg",
+   "site": "The Decoder",
+   "published": "2026-12-22T14:16:48+00:00",
+   "lang": "en",
+   "official": false,
+   "brands": [
+    "Amazon"
+   ],
+   "types": [],
+   "category": "tin-khac",
+   "id": "486cb8219e19d896"
+  },
+  {
+   "title": "Moonshot's Kimi K3.2 Flash matches Pro in benchmarks but burns through far more tokens",
+   "link": "https://the-decoder.com/moonshots-kimi-k3-2-flash-matches-pro-in-benchmarks-but-burns-through-far-more-tokens/",
+   "summary": "Moonshot's Kimi K3.2 Flash scores 43 points on the Intelligence Index, matching the company's Pro model. Moonshot plans to charge just $0.30 per million input tokens, but Flash generates an average of 277,000 output tokens per task, eating into much of that cost advantage. The article Moonshot's…",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/06/kimi_logo.png",
+   "site": "The Decoder",
+   "published": "2026-12-22T14:12:59+00:00",
+   "lang": "en",
+   "official": false,
+   "brands": [
+    "Moonshot / Kimi"
+   ],
+   "types": [
+    "Mô hình mới",
+    "Nghiên cứu"
+   ],
+   "category": "tin-khac",
+   "id": "332e86ce67b82a3f"
+  },
+  {
+   "title": "Moonshot Launches Kimi Flash Model With Sharply Lower Prices",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOQmVUTHRCZDhGcFVraTA0YnFwR2Z0QjBpUzlQcE1Fd1NqcWVuQXpRbkNLczRSTGFyMkstVksyZ1pxZ2tIY08yVTBrRXZKQzZESnBDLXpiVmZpSDRYMVZzdW8xQnJJdEJELTE4SENRZ0lHLVhpSXAwZkJ0TXBHaWtlZmVESTJDdkpzR05mVklBWm5meWE1NWZMeDltTDlKS1h5Y0VWc2xYU3c5WmF4c05acFQ3bWpOdw?oc=5",
+   "summary": "",
+   "image": "",
+   "site": "Caixin Global",
+   "published": "2026-12-22T14:09:00+00:00",
+   "lang": "en",
+   "official": false,
+   "brands": [
+    "Moonshot / Kimi"
+   ],
+   "types": [
+    "Mô hình mới"
+   ],
+   "category": "ra-mat",
+   "id": "3403cd5319e156d7"
+  },
+  {
+   "title": "Freight Technologies launches AI agent service and Madrid subsidiary",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNelNjWWVXeVVuMHhYNTJQTngtV0xOSEpXaVVkRDlBc1hpeEtZVm1XTHVHd0dQWGh2ZjY3akJMOVM5LWFibzJKSHVfNWhwRmVaeHkza1VMUktTdk1fXzJ6OC1sSEl2ZEU0LVh5R0g4QlBXbU5mSks0Qm8zN3BVRnVPQ1p4YUJoNzVyZmQ3TEYwNHV3cjU5ZEl4MGxNbGdPQ3poVEZzWTFVcFEtdnZ4Q045eUR2UnVUQXVvQk1LaGNuLTI5Q0lnVnc?oc=5",
+   "summary": "",
+   "image": "",
+   "site": "StreetInsider",
+   "published": "2026-12-22T14:03:24+00:00",
+   "lang": "en",
+   "official": false,
+   "brands": [],
+   "types": [
+    "AI agent"
+   ],
+   "category": "ra-mat",
+   "id": "1a445ab6c3ac7d94"
+  },
+  {
+   "title": "Freight Technologies, Inc. (FRGT) Launches AI Agent Service and Forms Spanish Subsidiary",
+   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOMUZjak41dEhwcF9ZOGQxR1V5TnlxamlrQWphWE5sVWhTNEhMNkI5QmdUdFJiRk5ISU9DNlRXY3NCQldkRS1faG51RVNaSVd3Qkc0X0tnVkNCUHRfRXBYRjMwWGhLSW5VbnF5bnF5dGI1M3ZKYVpzRUZSRjRQWDRZQVdqU3NKRlM0UmNrRVpyZVNaUkxGbmNXbkdqN1RFT0k4ZTBiZ2UtRHdXNHBOMzVKekdIaGtLYzl5bExzRlJTVmUyQUJrYnd6RWNiYmx0MmtGOTBualZwb1JQYmhzRXVv?oc=5",
+   "summary": "",
+   "image": "",
+   "site": "TradingView",
+   "published": "2026-12-22T14:00:00+00:00",
+   "lang": "en",
+   "official": false,
+   "brands": [],
+   "types": [
+    "AI agent"
+   ],
+   "category": "ra-mat",
+   "id": "24ed151c3f646073"
+  },
+  {
+   "title": "Abstract Security launches Agentic Detection and Response to stop cyberattacks run by AI agents",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOUzF1ZFFUbDZ2TlU0MloxaGVBbjdJbzdxWldzUEwzYm5aT0xUU1lRMTN2WFJfZk5qMTdXNFNETnR2NWlwV283MWxRTGs0OWM2WVh5N1ozOG1QaldaZkphT09JcmRMVmdsN3NLT0FIN25rN3lLZmtTUnVJQjY3eWZoVi1lTjBpMUswY2NVQU10aU5sQzAtSzk4by1DU05kTW1sZ3hwTXIxOEFuNkw2d252UkdteWg5Y2Q3ZGdCWlVlamdlNnNoa1lBN1pESWY?oc=5",
+   "summary": "",
+   "image": "",
+   "site": "SiliconANGLE",
+   "published": "2026-12-22T13:55:00+00:00",
+   "lang": "en",
+   "official": false,
+   "brands": [],
+   "types": [
+    "AI agent",
+    "An toàn / chính sách"
+   ],
+   "category": "ra-mat",
+   "id": "1b478f2fd70d6d4f"
+  },
+  {
+   "title": "Google admits AI search is making ‘far fewer people’ visit websites",
+   "link": "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites",
+   "summary": "Google has acknowledged that AI search features are actively reducing traffic to the publishers and websites they're sourcing information from. In a now-deleted Google Cloud blog post, published on December 15th and spotted by Search Engine Roundtable, Google representatives Vinod Muralidhar and…",
+   "image": "",
+   "site": "The Verge",
+   "published": "2026-12-22T13:41:39+00:00",
+   "lang": "en",
+   "official": false,
+   "brands": [
+    "Google"
+   ],
+   "types": [],
+   "category": "tin-khac",
+   "id": "b85cd02458d89e56"
+  },
+  {
+   "title": "Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed",
+   "link": "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/",
+   "summary": "Meta’s Muse faces an antitrust challenge in India just days after its debut.",
+   "image": "",
+   "site": "TechCrunch",
+   "published": "2026-12-22T13:33:18+00:00",
+   "lang": "en",
+   "official": false,
+   "brands": [
+    "Meta"
+   ],
+   "types": [
+    "An toàn / chính sách"
+   ],
+   "category": "tin-khac",
+   "id": "2a2199dce02d80f8"
+  },
+  {
+   "summary": "+109 sao hôm nay · ★ 26.591 sao · Python",
    "site": "GitHub",
    "lang": "en",
    "official": false,
@@ -145,7 +640,7 @@
    "id": "gh-repo-google/skills"
   },
   {
-   "summary": "+55 sao hôm nay · ★ 59.828 sao · Go — Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection),…",
+   "summary": "+55 sao hôm nay · ★ 59.876 sao · Go — Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection),…",
    "site": "GitHub",
    "lang": "en",
    "official": false,
@@ -170,7 +665,7 @@
    "id": "gh-repo-alibaba/open-code-review"
   },
   {
-   "summary": "+415 sao hôm nay · ★ 166.765 sao · Python — An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
+   "summary": "+415 sao hôm nay · ★ 166.917 sao · Python — An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
    "site": "GitHub",
    "lang": "en",
    "official": false,
@@ -189,7 +684,7 @@
    "id": "gh-repo-nextlevelbuilder/ui-ux-pro-max-skill"
   },
   {
-   "summary": "+310 sao hôm nay · ★ 128.313 sao · TypeScript",
+   "summary": "+310 sao hôm nay · ★ 128.382 sao · TypeScript",
    "site": "GitHub",
    "lang": "en",
    "official": false,
@@ -211,7 +706,7 @@
    "id": "gh-repo-earendil-works/pi"
   },
   {
-   "summary": "+110 sao hôm nay · ★ 7.246 sao · HTML",
+   "summary": "+110 sao hôm nay · ★ 7.306 sao · HTML",
    "site": "GitHub",
    "lang": "en",
    "official": false,
@@ -231,7 +726,7 @@
    "id": "gh-repo-jakubantalik/transitions.dev"
   },
   {
-   "summary": "+105 sao hôm nay · ★ 1.436 sao · Python",
+   "summary": "+105 sao hôm nay · ★ 1.441 sao · Python",
    "site": "GitHub",
    "lang": "en",
    "official": false,
@@ -252,7 +747,7 @@
    "id": "gh-repo-sirkirby/unifi-mcp"
   },
   {
-   "summary": "+10 sao hôm nay · ★ 15.336 sao · Python — TensorRT LLM provides users with an easy-to-use Python API to define Large Language Models (LLMs) and supports state-of-the-art optimizations to perform inference efficiently on NVIDIA GPUs. TensorRT LLM also contains components to create…",
+   "summary": "+10 sao hôm nay · ★ 15.337 sao · Python — TensorRT LLM provides users with an easy-to-use Python API to define Large Language Models (LLMs) and supports state-of-the-art optimizations to perform inference efficiently on NVIDIA GPUs. TensorRT LLM also contains components to create…",
    "site": "GitHub",
    "lang": "en",
    "official": false,
@@ -274,7 +769,7 @@
    "id": "gh-repo-nvidia/tensorrt-llm"
   },
   {
-   "summary": "+79 sao hôm nay · ★ 15.353 sao · Python — Qwen3-TTS is an open-source series of TTS models developed by the Qwen team at Alibaba Group, supporting stable, expressive, and streaming speech generation, free-form voice design, and vivid voice cloning.",
+   "summary": "+79 sao hôm nay · ★ 15.362 sao · Python — Qwen3-TTS is an open-source series of TTS models developed by the Qwen team at Alibaba Group, supporting stable, expressive, and streaming speech generation, free-form voice design, and vivid voice cloning.",
    "site": "GitHub",
    "lang": "en",
    "official": false,
@@ -296,7 +791,7 @@
    "id": "gh-repo-qwenlm/qwen3-tts"
   },
   {
-   "summary": "+336 sao hôm nay · ★ 86.653 sao · Python — The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
+   "summary": "+336 sao hôm nay · ★ 86.688 sao · Python — The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
    "site": "GitHub",
    "lang": "en",
    "official": false,
@@ -317,7 +812,7 @@
    "id": "gh-repo-mvanhorn/last30days-skill"
   },
   {
-   "summary": "+126 sao hôm nay · ★ 13.029 sao · Python",
+   "summary": "+126 sao hôm nay · ★ 13.042 sao · Python",
    "site": "GitHub",
    "lang": "en",
    "official": false,
@@ -338,7 +833,7 @@
    "id": "gh-repo-mdx-tom/gpt-instruct"
   },
   {
-   "summary": "+206 sao hôm nay · ★ 81.648 sao · Python",
+   "summary": "+206 sao hôm nay · ★ 81.675 sao · Python",
    "site": "GitHub",
    "lang": "en",
    "official": false,
@@ -358,7 +853,7 @@
    "id": "gh-repo-usestrix/strix"
   },
   {
-   "summary": "+154 sao hôm nay · ★ 61.346 sao · Python — Turn any AI agent into an AI Scientist. The #1 Agent Skills library for science, used by 250,000+ scientists worldwide. 177 ready-to-use validated skills plus 100+ scientific databases covering biology, chemistry, medicine, and drug…",
+   "summary": "+154 sao hôm nay · ★ 61.361 sao · Python — Turn any AI agent into an AI Scientist. The #1 Agent Skills library for science, used by 250,000+ scientists worldwide. 177 ready-to-use validated skills plus 100+ scientific databases covering biology, chemistry, medicine, and drug…",
    "site": "GitHub",
    "lang": "en",
    "official": false,
@@ -378,7 +873,7 @@
    "id": "gh-repo-k-dense-ai/scientific-agent-skills"
   },
   {
-   "summary": "+50 sao hôm nay · ★ 4.595 sao · TypeScript — AI-native note-taking app & Notion/Obsidian/Evernote alternative. Instant all-platform sync, rich notes (tables, whiteboards, mind maps, diagrams, posters), web clipper & MCP. 100% free on Cloudflare or Docker.",
+   "summary": "+50 sao hôm nay · ★ 4.599 sao · TypeScript — AI-native note-taking app & Notion/Obsidian/Evernote alternative. Instant all-platform sync, rich notes (tables, whiteboards, mind maps, diagrams, posters), web clipper & MCP. 100% free on Cloudflare or Docker.",
    "site": "GitHub",
    "lang": "en",
    "official": false,
@@ -398,7 +893,7 @@
    "id": "gh-repo-tianma-if/edgeever"
   },
   {
-   "summary": "+102 sao hôm nay · ★ 12.379 sao · TypeScript",
+   "summary": "+102 sao hôm nay · ★ 12.390 sao · TypeScript",
    "site": "GitHub",
    "lang": "en",
    "official": false,
@@ -419,7 +914,7 @@
    "id": "gh-repo-elie222/rakazo"
   },
   {
-   "summary": "+28 sao hôm nay · ★ 18.597 sao · TypeScript — 🎬 火宝短剧 - 基于AI的一站式短剧生成平台 《一句话生成完整短剧，从剧本到成片全自动化》 Huobao Drama - An AI-Powered End-to-End Short Drama Generator \"One Sentence to Complete Drama: Fully Automated from Script to Final Video\"",
+   "summary": "+28 sao hôm nay · ★ 18.601 sao · TypeScript — 🎬 火宝短剧 - 基于AI的一站式短剧生成平台 《一句话生成完整短剧，从剧本到成片全自动化》 Huobao Drama - An AI-Powered End-to-End Short Drama Generator \"One Sentence to Complete Drama: Fully Automated from Script to Final Video\"",
    "site": "GitHub",
    "lang": "en",
    "official": false,
@@ -439,7 +934,7 @@
    "id": "gh-repo-chatfire-ai/huobao-drama"
   },
   {
-   "summary": "+117 sao hôm nay · ★ 44.643 sao · TypeScript",
+   "summary": "+117 sao hôm nay · ★ 44.671 sao · TypeScript",
    "site": "GitHub",
    "lang": "en",
    "official": false,
@@ -460,7 +955,7 @@
    "id": "gh-repo-vercel-labs/skills"
   },
   {
-   "summary": "+53 sao hôm nay · ★ 64.643 sao · TypeScript — ⭐AI-driven public opinion & trend monitor with multi-platform aggregation, RSS, web search, MCP & smart alerts.🎯 告别信息过载，你的 AI 舆情监控助手与热点筛选工具！聚合多平台热点 + RSS 订阅 + 定时联网搜索，支持关键词与 AI 智能筛选。AI 翻译 + AI 分析简报直推手机，支持接入 MCP 架构，赋能 AI…",
+   "summary": "+53 sao hôm nay · ★ 64.656 sao · TypeScript — ⭐AI-driven public opinion & trend monitor with multi-platform aggregation, RSS, web search, MCP & smart alerts.🎯 告别信息过载，你的 AI 舆情监控助手与热点筛选工具！聚合多平台热点 + RSS 订阅 + 定时联网搜索，支持关键词与 AI 智能筛选。AI 翻译 + AI 分析简报直推手机，支持接入 MCP 架构，赋能 AI…",
    "site": "GitHub",
    "lang": "en",
    "official": false,
@@ -480,7 +975,7 @@
    "id": "gh-repo-sansan0/trendradar"
   },
   {
-   "summary": "+302 sao hôm nay · ★ 48.655 sao · TypeScript — Open Multi-Agent Interactive Classroom — Get an immersive, multi-agent learning experience in just one click",
+   "summary": "+302 sao hôm nay · ★ 48.686 sao · TypeScript — Open Multi-Agent Interactive Classroom — Get an immersive, multi-agent learning experience in just one click",
    "site": "GitHub",
    "lang": "en",
    "official": false,
@@ -500,7 +995,7 @@
    "id": "gh-repo-thu-maic/openmaic"
   },
   {
-   "summary": "+81 sao hôm nay · ★ 773 sao · TypeScript",
+   "summary": "+81 sao hôm nay · ★ 776 sao · TypeScript",
    "site": "GitHub",
    "lang": "en",
    "official": false,
@@ -520,7 +1015,7 @@
    "id": "gh-repo-brijr/gui"
   },
   {
-   "summary": "+200 sao hôm nay · ★ 80.831 sao · TypeScript — Pre-indexed code knowledge graph, auto syncs on code changes, for Claude Code, Codex, Gemini, Cursor, OpenCode, AntiGravity, Kiro, CoPilot, and Hermes Agent — fewer tokens, fewer tool calls, 100% local",
+   "summary": "+200 sao hôm nay · ★ 80.839 sao · TypeScript — Pre-indexed code knowledge graph, auto syncs on code changes, for Claude Code, Codex, Gemini, Cursor, OpenCode, AntiGravity, Kiro, CoPilot, and Hermes Agent — fewer tokens, fewer tool calls, 100% local",
    "site": "GitHub",
    "lang": "en",
    "official": false,
@@ -547,7 +1042,7 @@
    "id": "gh-repo-colbymchenry/codegraph"
   },
   {
-   "summary": "+114 sao tuần này · ★ 8.044 sao · TypeScript",
+   "summary": "+114 sao tuần này · ★ 8.046 sao · TypeScript",
    "site": "GitHub",
    "lang": "en",
    "official": false,
@@ -567,7 +1062,7 @@
    "id": "gh-repo-anomalyco/models.dev"
   },
   {
-   "summary": "+245 sao tuần này · ★ 7.845 sao · Rust — OP Studio (formerly OpenPencil) is an open-source AI-native editor for vector design, prototypes and editable 3D scenes. Built with Rust and Jian, with a built-in MCP server and GLB export.",
+   "summary": "+245 sao tuần này · ★ 7.854 sao · Rust — OP Studio (formerly OpenPencil) is an open-source AI-native editor for vector design, prototypes and editable 3D scenes. Built with Rust and Jian, with a built-in MCP server and GLB export.",
    "site": "GitHub",
    "lang": "en",
    "official": false,
@@ -587,7 +1082,7 @@
    "id": "gh-repo-zseven-w/op-studio"
   },
   {
-   "summary": "+354 sao tuần này · ★ 21.754 sao · Rust",
+   "summary": "+354 sao tuần này · ★ 21.757 sao · Rust",
    "site": "GitHub",
    "lang": "en",
    "official": false,
@@ -606,7 +1101,7 @@
    "id": "gh-repo-cube-js/cube"
   },
   {
-   "summary": "+141 sao tuần này · ★ 30.758 sao · Jupyter Notebook — This repository is maintained by Omar Santos ( @santosomar ) and includes thousands of resources related to ethical hacking, bug bounties, digital forensics and incident response (DFIR), AI security, vulnerability research, exploit…",
+   "summary": "+141 sao tuần này · ★ 30.762 sao · Jupyter Notebook — This repository is maintained by Omar Santos ( @santosomar ) and includes thousands of resources related to ethical hacking, bug bounties, digital forensics and incident response (DFIR), AI security, vulnerability research, exploit…",
    "site": "GitHub",
    "lang": "en",
    "official": false,
@@ -670,7 +1165,7 @@
    "id": "gh-repo-microsoft/omniparser"
   },
   {
-   "summary": "+63 sao tuần này · ★ 3.145 sao · Jupyter Notebook",
+   "summary": "+63 sao tuần này · ★ 3.148 sao · Jupyter Notebook",
    "site": "GitHub",
    "lang": "en",
    "official": false,
@@ -747,6 +1242,26 @@
    "id": "6bb49e87d403afaa"
   },
   {
+   "title": "Mistral Discovery: Frontier AI in the hands of scientists",
+   "link": "https://mistral.ai/news/mistral-discovery/",
+   "summary": "Mistral Discovery is our new research team for science. Open models, datasets and tools built with scientists in physics, chemistry and mathematics.",
+   "image": "",
+   "site": "Mistral AI",
+   "published": "2026-12-22T12:00:42+00:00",
+   "lang": "en",
+   "official": true,
+   "brands": [
+    "Mistral"
+   ],
+   "types": [
+    "Mô hình mới",
+    "MCP / công cụ",
+    "Nghiên cứu"
+   ],
+   "category": "tin-khac",
+   "id": "07fd5130332376ea"
+  },
+  {
    "title": "Meta launches Muse Network to let AI agents communicate and coordinate tasks",
    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNWDlrbzBncnpaMDhZcGRtNENLR2ZXMXNOTFkxTzBNY2x1X291dFVkRmVlN2kxQTZacGJEVW9IdmRWZ0s3dFhMLW91ZDQzZm1GbWRGallvWHhOSy1hUFktRVljODRRT2MxTU1Ua0ZJWmMtRE9rM3R3bGh0ZHU5QkZ3UnNOaEhYNUp5Z1NkSFo1Q2I2VUZGaEg2akdVSUp6cER0TUhOX19BX3VhbFJkczU0VXZjT2lCelMtSmc?oc=5",
    "summary": "",
@@ -796,6 +1311,24 @@
    "types": [],
    "category": "tin-khac",
    "id": "6cc2402b9383c3df"
+  },
+  {
+   "title": "‘Five minutes to break into web apps’ : DeepSeek AI's Flash model is openweight, cheap, Chinese, and available in India. Who's checking?",
+   "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxQNWxVYmtVWTZoNkYybUcxRmhQeVBXVEUyRF85LVVsaU13VkYyR0h3MFZxYzFqTWc1TnVkaWt6Z1NCUGVnRDZUZzVUMFJUNTQ5ZkFSZDVSV0JDbm1Nc0NwS0ZPQzh3YnBCZ01nbHFUYWhZNGlCWGNaQ0EyeWp5UFZSYXVFN0JHZWtXbUdWbzZsQmFSSWVXT0lsUHZxd3lnb0NxOGRvRFZTMzJ6Ql9GN2g2SWZRQzh3SjRSby1OVFB4a2FIQ0FVajA2Z19iekx3UVZMZmlqd1NQMjJWSVBJVnFMNVdacHg1bXF4NkNCODl5YVVSRFVpTWpXWFdIRWRaZnJzWk41VjlNNNIBjAJBVV95cUxNcmxSQ0tQTGdIM2s5ZGRnWGZfZ2tnVnVodGhGQzQ0Q09OZkdyLVVwaG5zLW9INDBONkNsTm40WWxKc01Cajc5YXdSN0dvdldpOFp6U1k5bnMzMFRyUVlDbUNQWVlzMHRuNlNxcHE0N2xscUQxdlV3enFJUV9fZkNQU3dpT3pXYzA3bFRJSzZycDZyRk10d2syMzNmNTBSLUNDc3hZSDlMM3FWMHBKRFcwZ1BGbWJ3UmtyQ0x3T1ZRX1Q3bmFyc0ZqbnJrSUxRM1pfMTBqcUVENXdTS3BPaWxhYzk0N1BBUkNpaGdJRnY0Z3J4c1ZyZk85M201VkwyQmZpcFozVXk4S0NudFVZ?oc=5",
+   "summary": "",
+   "image": "",
+   "site": "WION",
+   "published": "2026-12-22T11:58:00+00:00",
+   "lang": "en",
+   "official": false,
+   "brands": [
+    "DeepSeek"
+   ],
+   "types": [
+    "Mô hình mới"
+   ],
+   "category": "tin-khac",
+   "id": "6413a659aa13ff19"
   },
   {
    "title": "Meta Launches Muse Network So Your AI Agent Can Talk to Your Friends’ Agents",
@@ -1001,7 +1534,7 @@
    "id": "eaab9b1d8bb0f96b"
   },
   {
-   "summary": "+973 sao tuần này · ★ 5.234 sao · Go — SSH, SFTP, port forwarding, VNC/RDP and an AI assistant、MCP in one native window — a Go desktop app built on Viva, with no webview.",
+   "summary": "+973 sao tuần này · ★ 5.246 sao · Go — SSH, SFTP, port forwarding, VNC/RDP and an AI assistant、MCP in one native window — a Go desktop app built on Viva, with no webview.",
    "site": "GitHub",
    "lang": "en",
    "official": false,
@@ -1344,7 +1877,7 @@
    "id": "gh-repo-p-e-w/heretic"
   },
   {
-   "summary": "+181 sao hôm nay · ★ 26.669 sao · TypeScript — Open-source 3D architecture software for AECO, scan-to-BIM. Agent-friendly, browser-first, MCP, CLI.",
+   "summary": "+181 sao hôm nay · ★ 26.685 sao · TypeScript — Open-source 3D architecture software for AECO, scan-to-BIM. Agent-friendly, browser-first, MCP, CLI.",
    "site": "GitHub",
    "lang": "en",
    "official": false,
@@ -1705,7 +2238,7 @@
    "id": "b2f14987d0462a7b"
   },
   {
-   "summary": "+450 sao hôm nay · ★ 23.732 sao · TypeScript",
+   "summary": "+450 sao hôm nay · ★ 23.746 sao · TypeScript",
    "site": "GitHub",
    "lang": "en",
    "official": false,
@@ -1725,7 +2258,7 @@
    "id": "gh-repo-ag-ui-protocol/ag-ui"
   },
   {
-   "summary": "+321 sao tuần này · ★ 15.035 sao · TypeScript — Free unlimited AI coding agent for desktop, terminal (CLI), browser, and full-stack app deployment — plus Buffy personal AI assistant. Used by 1M+ developers.",
+   "summary": "+321 sao tuần này · ★ 15.039 sao · TypeScript — Free unlimited AI coding agent for desktop, terminal (CLI), browser, and full-stack app deployment — plus Buffy personal AI assistant. Used by 1M+ developers.",
    "site": "GitHub",
    "lang": "en",
    "official": false,
@@ -1746,7 +2279,7 @@
    "id": "gh-repo-codebuffai/freebuff"
   },
   {
-   "summary": "+314 sao tuần này · ★ 54.705 sao · TypeScript",
+   "summary": "+314 sao tuần này · ★ 54.709 sao · TypeScript",
    "site": "GitHub",
    "lang": "en",
    "official": false,
@@ -2009,7 +2542,7 @@
    "id": "220e20c1cc2ffd7f"
   },
   {
-   "summary": "+243 sao tuần này · ★ 3.794 sao · Go — Open-source autonomous AI pentester (the open-source XBOW alternative). A swarm of recon, exploit and report agents tests web apps and REST/GraphQL APIs, checks findings with non-LLM verification oracles, and runs on Claude, Gemini,…",
+   "summary": "+243 sao tuần này · ★ 3.799 sao · Go — Open-source autonomous AI pentester (the open-source XBOW alternative). A swarm of recon, exploit and report agents tests web apps and REST/GraphQL APIs, checks findings with non-LLM verification oracles, and runs on Claude, Gemini,…",
    "site": "GitHub",
    "lang": "en",
    "official": false,
@@ -2195,6 +2728,22 @@
    "types": [],
    "category": "tin-khac",
    "id": "899e8aabe5c290ca"
+  },
+  {
+   "title": "Opening an OpenAI Office in Canada",
+   "link": "https://openai.com/index/opening-an-openai-office-in-canada",
+   "summary": "OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial documents.",
+   "image": "",
+   "site": "OpenAI News",
+   "published": "2026-12-22T00:00:00+00:00",
+   "lang": "en",
+   "official": true,
+   "brands": [
+    "OpenAI"
+   ],
+   "types": [],
+   "category": "tin-khac",
+   "id": "d04e892d4de171f8"
   },
   {
    "title": "Piloting a speed limit on AI self-improvement",
@@ -2547,7 +3096,7 @@
    "id": "gh-repo-vshulcz/deja-vu"
   },
   {
-   "summary": "+63 sao tuần này · ★ 8.322 sao · Jupyter Notebook",
+   "summary": "+63 sao tuần này · ★ 8.323 sao · Jupyter Notebook",
    "site": "GitHub",
    "lang": "en",
    "official": false,
@@ -3336,7 +3885,7 @@
    "id": "0f1aaa65c3acbf1c"
   },
   {
-   "summary": "+803 sao hôm nay · ★ 12.941 sao · Rust — Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
+   "summary": "+803 sao hôm nay · ★ 13.041 sao · Rust — Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
    "site": "GitHub",
    "lang": "en",
    "official": false,
@@ -3355,7 +3904,7 @@
    "id": "gh-repo-fastrepl/anarlog"
   },
   {
-   "summary": "+7.815 sao tuần này · ★ 355.118 sao · Shell",
+   "summary": "+7.815 sao tuần này · ★ 355.244 sao · Shell",
    "site": "GitHub",
    "lang": "en",
    "official": false,
@@ -3375,7 +3924,7 @@
    "id": "gh-repo-mattpocock/skills"
   },
   {
-   "summary": "+182 sao tuần này · ★ 2.799 sao · Go — Connect your company's data, let an agent draft an ontology over it, and load it into HelixDB as one graph you can explore and ask questions of. Hosted at foundry.helix-db.com, or run it on your own machine.",
+   "summary": "+182 sao tuần này · ★ 2.801 sao · Go — Connect your company's data, let an agent draft an ontology over it, and load it into HelixDB as one graph you can explore and ask questions of. Hosted at foundry.helix-db.com, or run it on your own machine.",
    "site": "GitHub",
    "lang": "en",
    "official": false,
@@ -3416,7 +3965,7 @@
    "id": "gh-repo-googlecloudplatform/generative-ai"
   },
   {
-   "summary": "+412 sao tuần này · ★ 110.373 sao · Jupyter Notebook",
+   "summary": "+412 sao tuần này · ★ 110.383 sao · Jupyter Notebook",
    "site": "GitHub",
    "lang": "en",
    "official": false,
@@ -3923,7 +4472,7 @@
    "id": "2792e9b416ede477"
   },
   {
-   "summary": "+829 sao hôm nay · ★ 42.137 sao · Python",
+   "summary": "+829 sao hôm nay · ★ 42.213 sao · Python",
    "site": "GitHub",
    "lang": "en",
    "official": false,
@@ -3943,7 +4492,7 @@
    "id": "gh-repo-hkuds/vibe-trading"
   },
   {
-   "summary": "+2.247 sao tuần này · ★ 7.696 sao · Python",
+   "summary": "+2.247 sao tuần này · ★ 7.712 sao · Python",
    "site": "GitHub",
    "lang": "en",
    "official": false,
@@ -3966,7 +4515,7 @@
    "id": "gh-repo-google-gemini/gemini-skills"
   },
   {
-   "summary": "+1.265 sao tuần này · ★ 50.487 sao · Python",
+   "summary": "+1.265 sao tuần này · ★ 50.496 sao · Python",
    "site": "GitHub",
    "lang": "en",
    "official": false,
@@ -3987,7 +4536,7 @@
    "id": "gh-repo-shiyu-coder/kronos"
   },
   {
-   "summary": "+1.794 sao tuần này · ★ 16.338 sao · Python — HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150+ cybersecurity tools for automated pentesting, vulnerability discovery, bug bounty automation, and security research.…",
+   "summary": "+1.794 sao tuần này · ★ 16.370 sao · Python — HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150+ cybersecurity tools for automated pentesting, vulnerability discovery, bug bounty automation, and security research.…",
    "site": "GitHub",
    "lang": "en",
    "official": false,
@@ -4013,7 +4562,7 @@
    "id": "gh-repo-0x4m4/hexstrike-ai"
   },
   {
-   "summary": "+1.070 sao tuần này · ★ 3.793 sao · Python — Open-source, end-to-end platform for evaluating, observing, and improving LLM and AI agent applications. Tracing · Evals · Simulations · Datasets · Gateway · Guardrails. Self-hostable. Apache 2.0.",
+   "summary": "+1.070 sao tuần này · ★ 3.809 sao · Python — Open-source, end-to-end platform for evaluating, observing, and improving LLM and AI agent applications. Tracing · Evals · Simulations · Datasets · Gateway · Guardrails. Self-hostable. Apache 2.0.",
    "site": "GitHub",
    "lang": "en",
    "official": false,
@@ -4034,7 +4583,7 @@
    "id": "gh-repo-future-agi/future-agi"
   },
   {
-   "summary": "+2.154 sao tuần này · ★ 25.397 sao · Python — Experiential is the open source, zero markup gateway for BYOK, self-hosted and 1000+ marketplace models. It learns from your traffic to cut costs, recommend better models, and train a specialized model you own.",
+   "summary": "+2.154 sao tuần này · ★ 25.432 sao · Python — Experiential is the open source, zero markup gateway for BYOK, self-hosted and 1000+ marketplace models. It learns from your traffic to cut costs, recommend better models, and train a specialized model you own.",
    "site": "GitHub",
    "lang": "en",
    "official": false,
@@ -4074,7 +4623,7 @@
    "id": "gh-repo-keygraphhq/shannon"
   },
   {
-   "summary": "+342 sao tuần này · ★ 2.892 sao · TypeScript — Cloud agents for any harness. Claude Code, Codex, Pi, and OpenCode run in isolated sandboxes, and live sessions move between your Mac and the cloud.",
+   "summary": "+342 sao tuần này · ★ 2.894 sao · TypeScript — Cloud agents for any harness. Claude Code, Codex, Pi, and OpenCode run in isolated sandboxes, and live sessions move between your Mac and the cloud.",
    "site": "GitHub",
    "lang": "en",
    "official": false,
@@ -4097,7 +4646,7 @@
    "id": "gh-repo-davidondrej/cloudroom"
   },
   {
-   "summary": "+7.969 sao tuần này · ★ 111.872 sao · TypeScript — Open-source AI video editor: edit your footage, create and remake any video with Claude Code, Codex or HyperFrames Studio app. Write HTML, render MP4. By HeyGen.",
+   "summary": "+7.969 sao tuần này · ★ 111.975 sao · TypeScript — Open-source AI video editor: edit your footage, create and remake any video with Claude Code, Codex or HyperFrames Studio app. Write HTML, render MP4. By HeyGen.",
    "site": "GitHub",
    "lang": "en",
    "official": false,
@@ -4768,7 +5317,7 @@
    "id": "gh-rel-modelcontextprotocol/python-sdk"
   },
   {
-   "summary": "+1.024 sao hôm nay · ★ 12.276 sao · Python",
+   "summary": "+1.024 sao hôm nay · ★ 12.354 sao · Python",
    "site": "GitHub",
    "lang": "en",
    "official": false,
@@ -4839,7 +5388,7 @@
    "id": "gh-repo-affaan-m/ecc"
   },
   {
-   "summary": "+568 sao hôm nay · ★ 11.932 sao · C++ — A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
+   "summary": "+568 sao hôm nay · ★ 11.993 sao · C++ — A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
    "site": "GitHub",
    "lang": "en",
    "official": false,
@@ -4859,7 +5408,7 @@
    "id": "gh-repo-deepseek-ai/3fs"
   },
   {
-   "summary": "+708 sao hôm nay · ★ 78.511 sao · Python — LLM 驱动的多市场股票智能分析系统：多源行情、实时新闻、决策看板与自动推送，支持零成本定时运行。 LLM-powered multi-market stock analysis system with multi-source market data, real-time news, decision dashboard, automated notifications, and cost-free scheduled runs.",
+   "summary": "+708 sao hôm nay · ★ 78.528 sao · Python — LLM 驱动的多市场股票智能分析系统：多源行情、实时新闻、决策看板与自动推送，支持零成本定时运行。 LLM-powered multi-market stock analysis system with multi-source market data, real-time news, decision dashboard, automated notifications, and cost-free scheduled runs.",
    "site": "GitHub",
    "lang": "en",
    "official": false,
@@ -4879,7 +5428,7 @@
    "id": "gh-repo-zhulinsen/daily_stock_analysis"
   },
   {
-   "summary": "+918 sao hôm nay · ★ 12.897 sao · HTML — Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents. At DesignCode, I teach courses on using AI tools to build apps and games.",
+   "summary": "+918 sao hôm nay · ★ 12.970 sao · HTML — Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents. At DesignCode, I teach courses on using AI tools to build apps and games.",
    "site": "GitHub",
    "lang": "en",
    "official": false,
@@ -4904,7 +5453,7 @@
    "id": "gh-repo-mengto/skills"
   },
   {
-   "summary": "+73 sao hôm nay · ★ 1.294 sao · Python — Free AI video generator — open-source & self-hosted. Text/image to 4–12s 720P clips and multi-shot stories with free TTS narration + subtitles. No subscription, no watermark, no GPU. Powered by Agnes AI.",
+   "summary": "+84 sao hôm nay · ★ 1.305 sao · Python — Free AI video generator — open-source & self-hosted. Text/image to 4–12s 720P clips and multi-shot stories with free TTS narration + subtitles. No subscription, no watermark, no GPU. Powered by Agnes AI.",
    "site": "GitHub",
    "lang": "en",
    "official": false,
@@ -4924,7 +5473,7 @@
    "id": "gh-repo-lcy362/agnes-video-generator"
   },
   {
-   "summary": "+3.282 sao hôm nay · ★ 7.345 sao · Python — NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
+   "summary": "+2.494 sao hôm nay · ★ 7.789 sao · Python — NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
    "site": "GitHub",
    "lang": "en",
    "official": false,
@@ -5008,7 +5557,7 @@
    "id": "gh-repo-invoke-ai/invokeai"
   },
   {
-   "summary": "+175 sao hôm nay · ★ 160.096 sao · TypeScript — Claude Code is an agentic coding tool that lives in your terminal, understands your codebase, and helps you code faster by executing routine tasks, explaining complex code, and handling git workflows - all through natural language commands.",
+   "summary": "+175 sao hôm nay · ★ 160.107 sao · TypeScript — Claude Code is an agentic coding tool that lives in your terminal, understands your codebase, and helps you code faster by executing routine tasks, explaining complex code, and handling git workflows - all through natural language commands.",
    "site": "GitHub",
    "lang": "en",
    "official": false,
@@ -5052,7 +5601,7 @@
    "id": "gh-repo-bennettxai/founderos"
   },
   {
-   "summary": "+123 sao hôm nay · ★ 41.764 sao · TypeScript",
+   "summary": "+123 sao hôm nay · ★ 41.784 sao · TypeScript",
    "site": "GitHub",
    "lang": "en",
    "official": false,
@@ -5073,7 +5622,7 @@
    "id": "gh-repo-can1357/oh-my-pi"
   },
   {
-   "summary": "+227 sao hôm nay · ★ 16.350 sao · TypeScript — The IDE you know, rebuilt in Rust. IntelliJ IDEA–style keymap, tool windows and search-everywhere in a fast native app: editor, code insight, debugger, Git, terminal, database and HTTP clients for 60+ languages.",
+   "summary": "+227 sao hôm nay · ★ 16.373 sao · TypeScript — The IDE you know, rebuilt in Rust. IntelliJ IDEA–style keymap, tool windows and search-everywhere in a fast native app: editor, code insight, debugger, Git, terminal, database and HTTP clients for 60+ languages.",
    "site": "GitHub",
    "lang": "en",
    "official": false,
@@ -5094,7 +5643,7 @@
    "id": "gh-repo-l0ng-ai/openidea"
   },
   {
-   "summary": "+242 sao tuần này · ★ 7.511 sao · TypeScript",
+   "summary": "+242 sao tuần này · ★ 7.517 sao · TypeScript",
    "site": "GitHub",
    "lang": "en",
    "official": false,
@@ -5116,7 +5665,7 @@
    "id": "gh-repo-elder-plinius/t3mp3st"
   },
   {
-   "summary": "+1.115 sao tuần này · ★ 5.491 sao · Rust — Free, open-source Chromium browser with Arc's sidebar, Dia's polish, uBlock Origin, and a CLI for your own agents. Mac, Windows, Linux, iOS & Android.",
+   "summary": "+1.115 sao tuần này · ★ 5.549 sao · Rust — Free, open-source Chromium browser with Arc's sidebar, Dia's polish, uBlock Origin, and a CLI for your own agents. Mac, Windows, Linux, iOS & Android.",
    "site": "GitHub",
    "lang": "en",
    "official": false,
@@ -5136,7 +5685,7 @@
    "id": "gh-repo-ardia-browser/ardia"
   },
   {
-   "summary": "+10 sao tuần này · ★ 7.392 sao · Jupyter Notebook",
+   "summary": "+10 sao tuần này · ★ 7.393 sao · Jupyter Notebook",
    "site": "GitHub",
    "lang": "en",
    "official": false,
@@ -5516,7 +6065,7 @@
    "id": "70aeceaa97b80977"
   },
   {
-   "summary": "+66 sao tuần này · ★ 7.968 sao · Jupyter Notebook — LLM Zoomcamp - a free online course about real-life applications of LLMs. In 10 weeks you will learn how to build an AI system that answers questions about your knowledge base. Register here 👇🏼",
+   "summary": "+66 sao tuần này · ★ 7.970 sao · Jupyter Notebook — LLM Zoomcamp - a free online course about real-life applications of LLMs. In 10 weeks you will learn how to build an AI system that answers questions about your knowledge base. Register here 👇🏼",
    "site": "GitHub",
    "lang": "en",
    "official": false,
@@ -5898,6 +6447,23 @@
    ],
    "category": "ra-mat",
    "id": "efab78464629d9d5"
+  },
+  {
+   "title": "Real-time security oversight for autonomous AI agents",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxONUpDQ3NQTmdQYmFfcnBUSFdhbjFnNTRLM0lnQ2h5bHo1UXpLN0R1TlNxU3VGakVwbmVGZWI2aGItTWlORkpWcktHTGloUTRiemdlOGVEYUltVVE5NGlQM2M3akxqckE0MGVfdko1bXVXX0daRkl1SHlQOGFkdUFDaWhLRTRvWHM?oc=5",
+   "summary": "",
+   "image": "",
+   "site": "Google DeepMind",
+   "published": "2026-12-21T08:00:00+00:00",
+   "lang": "en",
+   "official": true,
+   "brands": [],
+   "types": [
+    "AI agent",
+    "An toàn / chính sách"
+   ],
+   "category": "tin-khac",
+   "id": "5b8823072e17e135"
   },
   {
    "title": "Gemini Helium là gì? Google tối ưu AI, giảm 30% chi phí lập trình",
@@ -6536,7 +7102,7 @@
    "id": "ce66f8847c773842"
   },
   {
-   "summary": "★ 239 sao · TypeScript · ai-agent, aichat, customer-service, faq-portal, fastapi — AIChat — 开源企业级多站点 AI Agent 智能客服、营销留资与人机协同系统（浮窗挂件 + 独立对话页 + Hybrid RAG + FAQ 门户 + CLI 零停机热发布），可通过 www.liekan.com 在线体验",
+   "summary": "★ 243 sao · TypeScript · ai-agent, aichat, customer-service, faq-portal, fastapi — AIChat — 开源企业级多站点 AI Agent 智能客服、营销留资与人机协同系统（浮窗挂件 + 独立对话页 + Hybrid RAG + FAQ 门户 + CLI 零停机热发布），可通过 www.liekan.com 在线体验",
    "site": "GitHub",
    "lang": "en",
    "official": false,
@@ -6657,7 +7223,7 @@
    "id": "0af6189b7c0c3b85"
   },
   {
-   "summary": "+1.932 sao hôm nay · ★ 9.880 sao · TypeScript",
+   "summary": "+1.932 sao hôm nay · ★ 10.067 sao · TypeScript",
    "site": "GitHub",
    "lang": "en",
    "official": false,
@@ -6678,7 +7244,7 @@
    "id": "gh-repo-leonxlnx/cinetic"
   },
   {
-   "summary": "+1.651 sao tuần này · ★ 30.872 sao · TypeScript",
+   "summary": "+1.651 sao tuần này · ★ 30.881 sao · TypeScript",
    "site": "GitHub",
    "lang": "en",
    "official": false,
@@ -6748,7 +7314,7 @@
    "id": "37bd59e5c89aaf07"
   },
   {
-   "summary": "+486 sao tuần này · ★ 6.073 sao · TypeScript",
+   "summary": "+486 sao tuần này · ★ 6.074 sao · TypeScript",
    "site": "GitHub",
    "lang": "en",
    "official": false,
@@ -6769,7 +7335,7 @@
    "id": "gh-repo-monid-ai/monid"
   },
   {
-   "summary": "+173 sao tuần này · ★ 12.153 sao · TypeScript — Agent workspace built on Cloudflare Workers for creating documents, building apps, and running agents with your company’s context and systems.",
+   "summary": "+173 sao tuần này · ★ 12.158 sao · TypeScript — Agent workspace built on Cloudflare Workers for creating documents, building apps, and running agents with your company’s context and systems.",
    "site": "GitHub",
    "lang": "en",
    "official": false,
@@ -6839,7 +7405,7 @@
    "id": "151e353fb7f38cad"
   },
   {
-   "summary": "★ 683 sao · Rust · adb, ai-agent, android, chatgpt, cli — Talk to your Android phone: a single-binary Rust CLI that streams your phone screen to ChatGPT's Skydive realtime computer-use engine over WebRTC and executes voice or text commands in real time.",
+   "summary": "★ 735 sao · Rust · adb, ai-agent, android, chatgpt, cli — Talk to your Android phone: a single-binary Rust CLI that streams your phone screen to ChatGPT's Skydive realtime computer-use engine over WebRTC and executes voice or text commands in real time.",
    "site": "GitHub",
    "lang": "en",
    "official": false,
@@ -6980,115 +7546,6 @@
    "id": "gh-repo-mksglu/context-mode"
   },
   {
-   "summary": "+3.412 sao tuần này · ★ 275.378 sao · Python",
-   "site": "GitHub",
-   "lang": "en",
-   "official": false,
-   "fixed_category": "github",
-   "title": "Đang lên trên GitHub: NousResearch/hermes-agent – The agent that grows with you",
-   "link": "https://github.com/NousResearch/hermes-agent",
-   "image": "https://opengraph.githubassets.com/1/NousResearch/hermes-agent",
-   "published": "2026-12-20T15:45:59.171283+00:00",
-   "brands": [
-    "GitHub"
-   ],
-   "types": [
-    "AI agent",
-    "Mã nguồn mở",
-    "Nghiên cứu"
-   ],
-   "category": "github",
-   "id": "gh-repo-nousresearch/hermes-agent"
-  },
-  {
-   "summary": "+1.868 sao tuần này · ★ 26.594 sao · Python — AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT Astra),…",
-   "site": "GitHub",
-   "lang": "en",
-   "official": false,
-   "fixed_category": "github",
-   "title": "Đang lên trên GitHub: langbot-app/LangBot – AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins /…",
-   "link": "https://github.com/langbot-app/LangBot",
-   "image": "https://opengraph.githubassets.com/1/langbot-app/LangBot",
-   "published": "2026-12-20T15:45:59.171283+00:00",
-   "brands": [
-    "OpenAI",
-    "GitHub"
-   ],
-   "types": [
-    "AI agent",
-    "Mã nguồn mở",
-    "MCP / công cụ"
-   ],
-   "category": "github",
-   "id": "gh-repo-langbot-app/langbot"
-  },
-  {
-   "summary": "+1.992 sao tuần này · ★ 95.902 sao · TypeScript — Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
-   "site": "GitHub",
-   "lang": "en",
-   "official": false,
-   "fixed_category": "github",
-   "title": "Đang lên trên GitHub: koala73/worldmonitor – Open-source real-time global intelligence dashboard, REST API, and MCP server — live…",
-   "link": "https://github.com/koala73/worldmonitor",
-   "image": "https://opengraph.githubassets.com/1/koala73/worldmonitor",
-   "published": "2026-12-20T15:45:59.171283+00:00",
-   "brands": [
-    "GitHub"
-   ],
-   "types": [
-    "Mã nguồn mở",
-    "Lập trình",
-    "MCP / công cụ"
-   ],
-   "category": "github",
-   "id": "gh-repo-koala73/worldmonitor"
-  },
-  {
-   "summary": "+116 sao tuần này · ★ 5.319 sao · Go — GOWA - WhatsApp REST API with support for UI, Voice & Video Call, Webhooks, Multi Account, MCP, and Chatwoot. Built with Golang for efficient memory use.",
-   "site": "GitHub",
-   "lang": "en",
-   "official": false,
-   "fixed_category": "github",
-   "title": "Đang lên trên GitHub: aldinokemal/go-whatsapp-web-multidevice – GOWA - WhatsApp REST API with support for UI, Voice & Video Call, Webhooks, Multi…",
-   "link": "https://github.com/aldinokemal/go-whatsapp-web-multidevice",
-   "image": "https://opengraph.githubassets.com/1/aldinokemal/go-whatsapp-web-multidevice",
-   "published": "2026-12-20T15:45:59.171283+00:00",
-   "brands": [
-    "GitHub"
-   ],
-   "types": [
-    "Mã nguồn mở",
-    "Lập trình",
-    "MCP / công cụ",
-    "Hình ảnh / video",
-    "Giọng nói"
-   ],
-   "category": "github",
-   "id": "gh-repo-aldinokemal/go-whatsapp-web-multidevice"
-  },
-  {
-   "summary": "+84 sao tuần này · ★ 2.744 sao · Jupyter Notebook — Developer Asset Hub for NVIDIA Nemotron — A one-stop resource for training recipes, usage cookbooks, datasets, and full end-to-end reference examples to build with Nemotron models",
-   "site": "GitHub",
-   "lang": "en",
-   "official": false,
-   "fixed_category": "github",
-   "title": "Đang lên trên GitHub: NVIDIA-NeMo/Nemotron – Developer Asset Hub for NVIDIA Nemotron — A one-stop resource for training recipes,…",
-   "link": "https://github.com/NVIDIA-NeMo/Nemotron",
-   "image": "https://opengraph.githubassets.com/1/NVIDIA-NeMo/Nemotron",
-   "published": "2026-12-20T15:45:59.171283+00:00",
-   "brands": [
-    "NVIDIA",
-    "GitHub"
-   ],
-   "types": [
-    "Mô hình mới",
-    "Mã nguồn mở",
-    "Lập trình"
-   ],
-   "category": "github",
-   "id": "gh-repo-nvidia-nemo/nemotron"
-  },
-  {
    "title": "Anthropic built Rattle for a world ‘when LLMs write most code’",
    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNZXNqMm1tc3RBZ1NJREd4c3QtRFZYd3ZpNFluTGhFY3dMdFhXV3lPNVVQczczX3JVYTRKNzkwcDNPQlBITUs1bDZ1aGQ5dVUwVGNQeFJCMHlLMWc3SGo2aVdLaXc0eUdhZDcySE1iN2NDNmlYaEpLWERROVliMTRhUnRBbzFCYURnMEhjdWt3?oc=5",
    "summary": "",
@@ -7201,177 +7658,6 @@
    ],
    "category": "tin-khac",
    "id": "ee83ca80b2d1237b"
-  },
-  {
-   "summary": "+336 sao hôm nay · ★ 23.620 sao · Rust — High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows",
-   "site": "GitHub",
-   "lang": "en",
-   "official": false,
-   "fixed_category": "github",
-   "title": "Đang lên trên GitHub: 1jehuang/jcode – High performance coding agent harness written in Rust, built for heavy multi-agent dev…",
-   "link": "https://github.com/1jehuang/jcode",
-   "image": "https://opengraph.githubassets.com/1/1jehuang/jcode",
-   "published": "2026-12-20T12:59:35.796660+00:00",
-   "brands": [
-    "GitHub"
-   ],
-   "types": [
-    "AI agent",
-    "Mã nguồn mở",
-    "Lập trình"
-   ],
-   "category": "github",
-   "id": "gh-repo-1jehuang/jcode"
-  },
-  {
-   "summary": "+188 sao hôm nay · ★ 13.193 sao · Python — claude-red is a curated library of offensive security skills designed for the Claude skills system. Each skill is a structured SKILL.md file that primes Claude with expert-level methodology for a specific attack surface — from SQLi to…",
-   "site": "GitHub",
-   "lang": "en",
-   "official": false,
-   "fixed_category": "github",
-   "title": "Đang lên trên GitHub: SnailSploit/Claude-Red – claude-red is a curated library of offensive security skills designed for the Claude…",
-   "link": "https://github.com/SnailSploit/Claude-Red",
-   "image": "https://opengraph.githubassets.com/1/SnailSploit/Claude-Red",
-   "published": "2026-12-20T12:59:35.796660+00:00",
-   "brands": [
-    "Anthropic",
-    "GitHub"
-   ],
-   "types": [
-    "Mã nguồn mở",
-    "An toàn / chính sách"
-   ],
-   "category": "github",
-   "id": "gh-repo-snailsploit/claude-red"
-  },
-  {
-   "summary": "+341 sao hôm nay · ★ 7.038 sao · Python — Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
-   "site": "GitHub",
-   "lang": "en",
-   "official": false,
-   "fixed_category": "github",
-   "title": "Đang lên trên GitHub: kalil0321/reverse-api-engineer – Reverse engineer any website into a typed API client. Works with Claude Code, Codex,…",
-   "link": "https://github.com/kalil0321/reverse-api-engineer",
-   "image": "https://opengraph.githubassets.com/1/kalil0321/reverse-api-engineer",
-   "published": "2026-12-20T12:59:35.796660+00:00",
-   "brands": [
-    "OpenAI",
-    "Anthropic",
-    "Cursor",
-    "GitHub"
-   ],
-   "types": [
-    "Mã nguồn mở",
-    "Lập trình"
-   ],
-   "category": "github",
-   "id": "gh-repo-kalil0321/reverse-api-engineer"
-  },
-  {
-   "summary": "+384 sao tuần này · ★ 15.977 sao · Python",
-   "site": "GitHub",
-   "lang": "en",
-   "official": false,
-   "fixed_category": "github",
-   "title": "Đang lên trên GitHub: livekit/agents – A framework for building realtime voice AI agents 🤖🎙️📹",
-   "link": "https://github.com/livekit/agents",
-   "image": "https://opengraph.githubassets.com/1/livekit/agents",
-   "published": "2026-12-20T12:59:35.796660+00:00",
-   "brands": [
-    "GitHub"
-   ],
-   "types": [
-    "AI agent",
-    "Mã nguồn mở",
-    "MCP / công cụ",
-    "Giọng nói"
-   ],
-   "category": "github",
-   "id": "gh-repo-livekit/agents"
-  },
-  {
-   "summary": "+10 sao hôm nay · ★ 5.691 sao · Python",
-   "site": "GitHub",
-   "lang": "en",
-   "official": false,
-   "fixed_category": "github",
-   "title": "Đang lên trên GitHub: mistralai/mistral-vibe – Minimal CLI coding agent by Mistral",
-   "link": "https://github.com/mistralai/mistral-vibe",
-   "image": "https://opengraph.githubassets.com/1/mistralai/mistral-vibe",
-   "published": "2026-12-20T12:59:35.796660+00:00",
-   "brands": [
-    "Mistral",
-    "GitHub"
-   ],
-   "types": [
-    "AI agent",
-    "Mã nguồn mở",
-    "Lập trình"
-   ],
-   "category": "github",
-   "id": "gh-repo-mistralai/mistral-vibe"
-  },
-  {
-   "summary": "+807 sao tuần này · ★ 11.317 sao · Python",
-   "site": "GitHub",
-   "lang": "en",
-   "official": false,
-   "fixed_category": "github",
-   "title": "Đang lên trên GitHub: jamwithai/production-agentic-rag-course",
-   "link": "https://github.com/jamwithai/production-agentic-rag-course",
-   "image": "https://opengraph.githubassets.com/1/jamwithai/production-agentic-rag-course",
-   "published": "2026-12-20T12:59:35.796660+00:00",
-   "brands": [
-    "GitHub"
-   ],
-   "types": [
-    "AI agent",
-    "Mã nguồn mở"
-   ],
-   "category": "github",
-   "id": "gh-repo-jamwithai/production-agentic-rag-course"
-  },
-  {
-   "summary": "+363 sao hôm nay · ★ 67.987 sao · TypeScript — 10.1 billion tokens per month. 87 free LLM providers. 1,313 free model endpoints. All behind one /v1 endpoint, plus any custom OpenAI-compatible endpoint. Smart routing, automatic failover, encrypted keys. Personal experimentation only.",
-   "site": "GitHub",
-   "lang": "en",
-   "official": false,
-   "fixed_category": "github",
-   "title": "Đang lên trên GitHub: tashfeenahmed/freellmapi – 10.1 billion tokens per month. 87 free LLM providers. 1,313 free model endpoints. All…",
-   "link": "https://github.com/tashfeenahmed/freellmapi",
-   "image": "https://opengraph.githubassets.com/1/tashfeenahmed/freellmapi",
-   "published": "2026-12-20T12:59:35.796660+00:00",
-   "brands": [
-    "OpenAI",
-    "GitHub"
-   ],
-   "types": [
-    "Mô hình mới",
-    "Mã nguồn mở"
-   ],
-   "category": "github",
-   "id": "gh-repo-tashfeenahmed/freellmapi"
-  },
-  {
-   "summary": "+225 sao tuần này · ★ 72.295 sao · TypeScript",
-   "site": "GitHub",
-   "lang": "en",
-   "official": false,
-   "fixed_category": "github",
-   "title": "Đang lên trên GitHub: cline/cline – Autonomous coding agent as an SDK, IDE extension, or CLI assistant.",
-   "link": "https://github.com/cline/cline",
-   "image": "https://opengraph.githubassets.com/1/cline/cline",
-   "published": "2026-12-20T12:59:35.796660+00:00",
-   "brands": [
-    "GitHub"
-   ],
-   "types": [
-    "AI agent",
-    "Mã nguồn mở",
-    "Lập trình"
-   ],
-   "category": "github",
-   "id": "gh-repo-cline/cline"
   },
   {
    "title": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
@@ -11094,26 +11380,6 @@
    "id": "137b57d884841827"
   },
   {
-   "title": "GitHub MCP Adds Code Quality Findings Discovery",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNQ08ycGRKTHk5Qjh0N0ZYczI1aDVxRk5aSWg4SXNNREs1LVY3SVF2V0lwd3hhMHB4aTdJd2NPTFJIalQ4bU9LMzZ4WjVCZ2JESURJSzk0clkzVmJwT3M5dFJHX1U1VGRFYkFGUGRLaGEzZ091SlhpdHRYVkNsNlZYMURZOA?oc=5",
-   "summary": "",
-   "image": "",
-   "site": "remio",
-   "published": "2026-12-18T04:28:50+00:00",
-   "lang": "en",
-   "official": false,
-   "brands": [
-    "GitHub"
-   ],
-   "types": [
-    "Mã nguồn mở",
-    "Lập trình",
-    "MCP / công cụ"
-   ],
-   "category": "ra-mat",
-   "id": "47db2bbf9912cc76"
-  },
-  {
    "title": "Hướng dẫn tạo file âm thanh hiệu ứng gió thổi với ChatGPT chi tiết",
    "link": "https://cellphones.com.vn/sforum/tao-file-am-thanh-hieu-ung-gio-thoi-voi-chatgpt",
    "summary": "Khám phá cách tạo file âm thanh hiệu ứng gió thổi bằng ChatGPT nhanh chóng. Hướng dẫn chi tiết giúp bạn có file âm thanh chất lượng mà không cần thu âm.",
@@ -11144,58 +11410,6 @@
    ],
    "category": "tin-khac",
    "id": "125c39c82500bd13"
-  },
-  {
-   "title": "Anthropic unveils hundreds of potential biological AI discoveries",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOZGl1dVdvcWFrcldPT3E3WXUwek9wS2VReTduVWItUjBQc0FjRzhNcjRET1JFaWdwazlnYnY5QTZSNzZlbmdwLWhwVjJTSV9PY0QzXy10VUxMUEJxNzhSbE1rVEVYeFhKTXctaDVjLWRfbHQ5YUV3NEZwYno0bE42S1pickxmQ2R2YUVvWlVWcnp0bnRmWDFGbGdZbXVGcXluQUE2QUVkX2MtUQ?oc=5",
-   "summary": "",
-   "image": "",
-   "site": "Yahoo",
-   "published": "2026-12-18T03:17:00+00:00",
-   "lang": "en",
-   "official": false,
-   "brands": [
-    "Anthropic"
-   ],
-   "types": [],
-   "category": "ra-mat",
-   "id": "5b53aae5d443a7c4"
-  },
-  {
-   "title": "Anthropic launches Claude Conjectures with $100M biology grants",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNV1Q3N1F6Yy1EVy1SUEh4TmVrN05wdVRzNDBLanl3b2tVWW9OUzE3VGdHRTc3N2dNVHZNQWJLalJPclczZ3oyTFFpeVU0aG5qQ3hTQm1Td2VlcmZELU40c18wZEhLVnFXRlYzaVVGY09fdjFZeWtSQkFuTElDcGRKUHFUZnE2WC1QcGJFRU5hUGY4b1E?oc=5",
-   "summary": "",
-   "image": "",
-   "site": "AI Weekly",
-   "published": "2026-12-18T03:12:01+00:00",
-   "lang": "en",
-   "official": false,
-   "brands": [
-    "Anthropic"
-   ],
-   "types": [],
-   "category": "ra-mat",
-   "id": "6d2cd07503cab231"
-  },
-  {
-   "title": "CopilotKit Releases OpenBot: A Free Grok Bot alternative for Enterprises",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOTHJNY1B6elpKWkhSNTRhVTZnbGUyLW5YQ1FFUm1xblJlbloyNmJybnlUMXBheDh2ZWZKTDg0aTVVbW1DeEIxcnhVQTg4R1hNbVdfRFVyd3dyWkxUZThCVE9wclBFRGpfTGFnTFV1cUF2aWY5NmtMV04zZFlhYnZ5OTdURDV2M3VqX2h3N19VeTF4YjlobmFZ0gGXAUFVX3lxTE5Mck1jUHp6WkpaSFI1NGFVNmdsZTItblhDUUVSbXFuUmVuWjI2YnJueVQxcGF4OHZlZkpMODRpNVVtbUN4QjFyeFVBODhHWE1tV19EVXJ3d3JaTFRlOEJUT3ByUEVEal9MYWdMVXVxQXZpZjk2a0xXTjNkWWFidnk5N1RENXYzdWpfaHc3X1V5MXhiOWhuYVk?oc=5",
-   "summary": "",
-   "image": "",
-   "site": "MarkTechPost",
-   "published": "2026-12-18T02:26:21+00:00",
-   "lang": "en",
-   "official": false,
-   "brands": [
-    "Microsoft",
-    "xAI"
-   ],
-   "types": [
-    "Lập trình",
-    "Doanh nghiệp"
-   ],
-   "category": "ra-mat",
-   "id": "a28dc72bf5cfd425"
   },
   {
    "title": "Hướng dẫn triển khai, quản trị và sử dụng trí tuệ nhân tạo trong các cơ quan Đảng",
@@ -11258,24 +11472,6 @@
    "id": "a60fedbe6e3f186e"
   },
   {
-   "title": "Meta’s massive AI data center is putting Congress’ new permitting law to the test",
-   "link": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law",
-   "summary": "To power Meta's planned data center in rural Louisiana, local utility Entergy wants to build seven new gas-fired power plants. It's an egregious example of how energy-hungry AI could saddle nearby residents with higher electricity bills when utilities try to recoup the costs of building new…",
-   "image": "",
-   "site": "The Verge",
-   "published": "2026-12-18T02:01:55+00:00",
-   "lang": "en",
-   "official": false,
-   "brands": [
-    "Meta"
-   ],
-   "types": [
-    "An toàn / chính sách"
-   ],
-   "category": "ra-mat",
-   "id": "cfd8613b136987f0"
-  },
-  {
    "title": "Claude bổ sung tính năng đọc chính tả và dịch trực tiếp bằng AI",
    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxObjAzUlBFQUZBcS1JY3ZiazNQRzhMQnhMRHVlbjZ1SHpwcU83cVhPV09TQm5JbGtGUFhSNkxWY0wya19iZHpWVmVNd2NoaXY3bmtJLU0yY3NmaU9DdWhvQkFZejd1Y0xYSmFKSlFVVl9rcDBxN3BOTUtZaC1KVU5FYk5KUk4tTHl1bGhTQmpJcWVnUXpjWksxOTQ1cjF5Q2hjR0VwN1NIRQ?oc=5",
    "summary": "",
@@ -11292,23 +11488,6 @@
    "id": "49a5fc024157bbb2"
   },
   {
-   "title": "Open-source AI model to boost drug innovation",
-   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE16T2FBYkFRQy1tUHlSV3FJeHdrNXBEdFlTai0ySDhBSGo0OGUwdEpPUGljMWJyQ3J4ckZUakkxczlyS25reGt3NDlZbU9CbWpPMGtWWkJpckZFalk3TFBDRlNvaVJUdHBxdXhfQzFpMTNNekRSeEcwdVJGWUt2dw?oc=5",
-   "summary": "",
-   "image": "",
-   "site": "China Daily",
-   "published": "2026-12-18T01:51:29+00:00",
-   "lang": "en",
-   "official": false,
-   "brands": [],
-   "types": [
-    "Mô hình mới",
-    "Mã nguồn mở"
-   ],
-   "category": "tin-khac",
-   "id": "a20ced628e858e99"
-  },
-  {
    "title": "Cẩn thận khi để ChatGPT tự điều khiển máy tính",
    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQZ0c5Wk9za0gwMU10SmtOajlRZVppWGluZ2pGTnpQMnBXcUFLQ2FBT1dwaWsydVFtcHJMUVpiWHFUUmlzOXppODM2eWk1bjdzMDlEYVFtaHl1OFZ2TUs3enVNSEtLYmhXQVVPSFo2Q2RXdXBaOTh5bWF6TmZ2bnRKME42NW9nNVdwaEY4dWhKUl9pZmM?oc=5",
    "summary": "",
@@ -11323,38 +11502,6 @@
    "types": [],
    "category": "tin-khac",
    "id": "e2e7775636cef8d5"
-  },
-  {
-   "title": "Thinking Machines launches its real-time AI model in limited preview, about seven months after first showing it",
-   "link": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
-   "summary": "After a bumpy year, Murati's Thinking Machines delivered a small but real win -- the real-time AI model it said was coming.",
-   "image": "",
-   "site": "TechCrunch",
-   "published": "2026-12-18T01:32:25+00:00",
-   "lang": "en",
-   "official": false,
-   "brands": [],
-   "types": [
-    "Mô hình mới"
-   ],
-   "category": "ra-mat",
-   "id": "f8b576a9abcfa8c9"
-  },
-  {
-   "title": "Thinking Machines launches its real-time AI model in limited preview",
-   "link": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
-   "summary": "After a bumpy year, Murati's Thinking Machines delivered a small but real win -- the real-time AI model it said was coming.",
-   "image": "",
-   "site": "TechCrunch",
-   "published": "2026-12-18T01:32:25+00:00",
-   "lang": "en",
-   "official": false,
-   "brands": [],
-   "types": [
-    "Mô hình mới"
-   ],
-   "category": "ra-mat",
-   "id": "d3f73f9f770cf944"
   },
   {
    "title": "Duy trì hoạt động của AI agent: Cập nhật, đổi tên và loại bỏ",
@@ -13675,133 +13822,6 @@
    "types": [],
    "category": "tin-khac",
    "id": "8f5e425954f9028f"
-  },
-  {
-   "title": "Xiaomi đầu tiên dùng bộ đồng xử lý AI Qualcomm Firewheel mới",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQbHR3NlZvajNmZXJYeGFWaThadVpVLVlGU25HX3E1WDdaU0YzNHBSaVEza3YyU2RSWFJ0VDNMUnlxaTNKWU1leVV3bnlnMHA0VkNta1NjbTlWN0xwNVdmMzROY2RQNE4xTFdoZGNKVFR4T2FBOEtuQlN2RTNMVm1KcmNoWU14Z1hXSlVjSFNLM3Z6U0tXNXVTQ0l0N3pqLWQzVGpsdDBoRldHakVUYm5aaEhZclFpaUNvX0N5c3BScUhXOU81?oc=5",
-   "summary": "",
-   "image": "",
-   "site": "Thế Giới Di Động",
-   "published": "2026-12-12T05:07:54+00:00",
-   "lang": "vi",
-   "official": false,
-   "brands": [],
-   "types": [],
-   "category": "ra-mat",
-   "id": "94281a901e75b941"
-  },
-  {
-   "title": "OpenAI ra mắt GPT-6.3 Astra: AI mới có thể xử lý âm thanh, video trực tiếp vượt trội",
-   "link": "https://cellphones.com.vn/sforum/openai-ra-mat-gpt-63-astra",
-   "summary": "OpenAI vừa chính thức ra mắt GPT-6.3 Astra, mô hình flagship mới dành cho ChatGPT với khả năng xử lý âm thanh và video trực tiếp vượt trội.",
-   "image": "",
-   "site": "Sforum (CellphoneS)",
-   "published": "2026-12-11T23:09:38+00:00",
-   "lang": "vi",
-   "official": false,
-   "brands": [
-    "OpenAI"
-   ],
-   "types": [
-    "Mô hình mới",
-    "Hình ảnh / video"
-   ],
-   "category": "ra-mat",
-   "id": "d2f44beeef74eef7"
-  },
-  {
-   "title": "Giới thiệu về GPT-6.3 Astra – Bước tiến mới của OpenAI trong kỷ nguyên trí tuệ nhân tạo tự chủ",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxONDkyekRuekZjcDhiZktTd0Z0R1pjdVZTcXBvZnhZWDVfM25RMDlpNGc5bGhjb09HaF9MUDZjc2pPNjJDVFhkelRwWXctaTdHai1pdFc3a0JoSV9BLVNYLUUwOTk5b0RkOFJBNHA4b1lqbTM5Zlo2NExnZXBPbDNyTkZNMXhvYjV5RXBtWVJRUUZqbTNIZTRkWU1Ec2FfdzJ2cU1hRmFTYktjTkNxMGp1d3BsRXF3dw?oc=5",
-   "summary": "",
-   "image": "",
-   "site": "Vietnam.vn",
-   "published": "2026-12-11T08:00:00+00:00",
-   "lang": "vi",
-   "official": false,
-   "brands": [
-    "OpenAI"
-   ],
-   "types": [
-    "Mô hình mới"
-   ],
-   "category": "ra-mat",
-   "id": "1bc2242a266bd3f4"
-  },
-  {
-   "title": "Cách dùng ChatGPT lập kế hoạch content hiệu quả từ A-Z",
-   "link": "https://cellphones.com.vn/sforum/prompt-chatgpt-lap-ke-hoach-content",
-   "summary": "",
-   "image": "",
-   "site": "Sforum (CellphoneS)",
-   "published": "2026-12-11T06:28:21+00:00",
-   "lang": "vi",
-   "official": false,
-   "brands": [
-    "OpenAI"
-   ],
-   "types": [],
-   "category": "tin-khac",
-   "id": "39c842518c00647f"
-  },
-  {
-   "title": "Tiến sĩ người Việt sinh năm 1992 từng làm việc cho tỷ phú Elon Musk, nay về đầu quân cho Techcombank, hiến kế phát triển AI Việt Nam",
-   "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNcDVYTEc2TnRIMllJeEM5d2gzUXk0UEZzV2I1R2pxYlpjVVBDcVdyc3BRWEpXdEFkanhPV2dEb09wTXU4TmdIUEtFb3FlM3VMZWxpYmJIc2F4NXZlYkd5cmI5ZV9rRkRybV9fS3pyVVk4Z2xzQk80QkZaSFdNdURKUUJlTkdHZ0lscHBGcGluM01jUjBjS3RQLUZnblZlLTlQSnB6UXJSX1QyenpLaDNfcTZ4ZU9HRDlNX3lxOXhfVWZaaWhlSXNFOVJvMUhleHFJZUtXejd4MWNvM2FMOHlhS2NNWDFwQ29qMXJLRUV2cmgteGZJQlpSWTdNd2x3Ym8?oc=5",
-   "summary": "",
-   "image": "",
-   "site": "CafeF",
-   "published": "2026-12-11T04:59:00+00:00",
-   "lang": "vi",
-   "official": false,
-   "brands": [],
-   "types": [],
-   "category": "tin-khac",
-   "id": "fc5651c82f00b897"
-  },
-  {
-   "title": "Xiaomi Watch 6 ra mắt với pin 1.200 mAh, vỏ titan siêu nhẹ trình làng cùng Xiaomi AI Glasses",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOczhlZFFmWEw5UDB6QjRWNTdOaWFKWmJSLWhxWG4wR3BiTllURV9iN3lxTjJqdTNuYk5lN0h5NEtSdWNKLTNUNVFqY3hscjM4MlBqbVZYdzlXQ3plOG8tSWt1anpmOXNDWXplR2R2d2hEV0QyZTVrY0MxUmt5ZFlGYm1YSnZpWFZzQXJDUFNvLTl5RUxF?oc=5",
-   "summary": "",
-   "image": "",
-   "site": "Thế Giới Di Động",
-   "published": "2026-12-11T04:13:28+00:00",
-   "lang": "vi",
-   "official": false,
-   "brands": [],
-   "types": [],
-   "category": "ra-mat",
-   "id": "919bb8e1546b90e4"
-  },
-  {
-   "title": "Claude Duet chính thức mở cửa: Trợ lý AI biết tự nhắn tin cho bạn trước",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPOFA4bmNxa0h6bk9KZ2NBUHF0QXJHN2tnLUFZT2NfYU9meDQzYTN1MllCSkJSaE5maEcxVXpSMHNsMEdZVFhaYVRqWWZTOTBXdFJFczdqelA5bXBGZkZ0emY0dlY2VG1RY1lMZnVnQmlSSUJSTkw5TmpJQlJIeVd6R0V5VU5nTEJ5YTY4TmszRWtLbkx3NG1uc2g5dWJpR001ZXFCOVl5VDZyd0JaVEE?oc=5",
-   "summary": "",
-   "image": "",
-   "site": "GenK.vn",
-   "published": "2026-12-11T03:10:00+00:00",
-   "lang": "vi",
-   "official": false,
-   "brands": [
-    "Anthropic"
-   ],
-   "types": [],
-   "category": "tin-khac",
-   "id": "80530e5b4a3e8ab0"
-  },
-  {
-   "title": "OpenAI tuyên bố AI giải bài toán trăm năm: Con người sắp mất khả năng kiểm chứng?",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNQjFFSEZLamFiWVdjZ0dUTi1Ka3VJZ09uRWNfMS1jOVZGdmdDRmNSbnYyVHpHMnUwazZhaWp0QS14QVNaQno5bm56VWY3YXR3c05aYk1FaWNfZklKbVlnZ3QyY0c4S2w2cFBvd1Z6VU16SzJRZ1paU000YjVvLVJsOWdVQWQ1RmhMMEszVFl4RTVKS3FuZUlhS0M4Uy1penNyZ2F2UTl6a2NuZmdibFl4c01hWWEzNk5RVzBvR3ln?oc=5",
-   "summary": "",
-   "image": "",
-   "site": "Báo Tuổi Trẻ",
-   "published": "2026-12-11T02:14:00+00:00",
-   "lang": "vi",
-   "official": false,
-   "brands": [
-    "OpenAI"
-   ],
-   "types": [],
-   "category": "ra-mat",
-   "id": "4db85c9ed7f772c8"
   }
  ]
 }
