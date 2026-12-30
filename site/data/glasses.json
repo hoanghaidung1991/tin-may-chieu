@@ -1,30 +1,30 @@
 {
- "updated": "2026-12-29T21:50:30.895952+00:00",
+ "updated": "2026-12-30T01:07:28.228302+00:00",
  "sources": [
   {
    "name": "Google News – Kính thông minh ra mắt",
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "new": 42
   },
   {
    "name": "Google News – Các hãng kính thông minh",
-   "ok": false,
-   "error": "news.google.com đang từ chối, bỏ qua lần này"
+   "ok": true,
+   "new": 12
   },
   {
    "name": "Google News – Đánh giá kính thông minh",
-   "ok": false,
-   "error": "news.google.com đang từ chối, bỏ qua lần này"
+   "ok": true,
+   "new": 52
   },
   {
    "name": "Google News – Khuyến mãi kính thông minh",
-   "ok": false,
-   "error": "news.google.com đang từ chối, bỏ qua lần này"
+   "ok": true,
+   "new": 1
   },
   {
    "name": "Google News – Trang VR/AR chuyên sâu",
-   "ok": false,
-   "error": "news.google.com đang từ chối, bỏ qua lần này"
+   "ok": true,
+   "new": 7
   },
   {
    "name": "TechRadar – Smart glasses",
@@ -34,17 +34,17 @@
   {
    "name": "Tom's Guide – Smart glasses",
    "ok": true,
-   "new": 46
+   "new": 45
   },
   {
    "name": "Google News – Kính thông minh (tiếng Việt)",
-   "ok": false,
-   "error": "news.google.com đang từ chối, bỏ qua lần này"
+   "ok": true,
+   "new": 8
   },
   {
    "name": "Google News – Kính AI, kính AR (tiếng Việt)",
-   "ok": false,
-   "error": "news.google.com đang từ chối, bỏ qua lần này"
+   "ok": true,
+   "new": 1
   },
   {
    "name": "Sforum (CellphoneS) – Kính thông minh",
@@ -53,11 +53,45 @@
   },
   {
    "name": "Google News – Thế Giới Di Động (kính thông minh)",
-   "ok": false,
-   "error": "news.google.com đang từ chối, bỏ qua lần này"
+   "ok": true,
+   "new": 36
   }
  ],
  "items": [
+  {
+   "title": "Best AR Glasses for Travel 2027: Planes, Hotel Rooms and Switch 2",
+   "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5xQXM3dEp3aF9xWklnVWdTUTRSWV9wTTVVN1paTmVsVGdfb21GWC1NQnByOFUtWXB6eGlFTjhMdE0tdVlvOFdJWnNHUkE?oc=5",
+   "summary": "",
+   "image": "",
+   "site": "vr.org",
+   "published": "2026-12-29T21:52:57+00:00",
+   "lang": "en",
+   "official": false,
+   "brands": [],
+   "types": [
+    "Màn hình AR"
+   ],
+   "category": "tu-van",
+   "id": "eef8458ad580ee4e"
+  },
+  {
+   "title": "HTC Vive Eagle AI Glasses Square Clear now selling for $210.12",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOWXM0dXMtcWl2emxSbldQS0hNSmhKUzBEci1TaW9rYkVnMHpWLW4xWVhKOGhvV3lGUHVLeWQwOHBXU3YwSTdQYmtpMUdEUmNhODVpUkNMSndZMWlmYUlvSEM4bVB6dW84NDRycEZuTTRYdG42S0FyRzk1ZlRmUkdiN242WmlNQUF6WmwwOHotV0NqVmJEX0h3Sw?oc=5",
+   "summary": "",
+   "image": "",
+   "site": "Technobezz",
+   "published": "2026-12-29T19:09:07+00:00",
+   "lang": "en",
+   "official": false,
+   "brands": [
+    "HTC"
+   ],
+   "types": [
+    "Kính AI"
+   ],
+   "category": "tin-khac",
+   "id": "0bff9e279ac802ff"
+  },
   {
    "title": "Samsung Display's First AR Glasses Partner Doesn't Use a Waveguide",
    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxObEE2ZEFIRmV2M0k5dTJOcUU2YnFZVkI1OFI2WjZRd2Nub0lUeDRzTXVrZzRESlN0QWJ5RTRBNXV5QjdzQjZxQjFVemlYZjU2LTVIMGF0eFcxR21sOXRUSzRCWDJjckl6RGd0X01kY0QxNEVuYzdQR3VtVTRHTGFMblpaaw?oc=5",
@@ -5089,42 +5123,6 @@
    "types": [],
    "category": "tin-khac",
    "id": "a6b1cc485995acbe"
-  },
-  {
-   "title": "Samsung Smart Glasses vs Ray-Ban Meta Gen 3: AI Battle",
-   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1taDVHeHFzMzZKdGZmckpNcHZva2QyTUpzbFV0bUlaT0hoV0dBYXhkZkd1T2luQzlfQV9TZzlIMHZRTTdiMkZ5Vzd1eW9DaDl0MzRPcnFXSmF0T2llVFltQ01XYUZJVG14TTdTcjJkQ1BobGs?oc=5",
-   "summary": "",
-   "image": "",
-   "site": "Memeburn",
-   "published": "2026-12-16T06:06:05+00:00",
-   "lang": "en",
-   "official": false,
-   "brands": [
-    "Meta",
-    "Samsung"
-   ],
-   "types": [
-    "Kính AI",
-    "Kính cận / thời trang"
-   ],
-   "category": "danh-gia",
-   "id": "295328ccd59cf734"
-  },
-  {
-   "title": "Meta's Adventurer glasses drop to $194 and come with a free $50 gift card",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNTnk1SFU4blY0T3IwZzluVUw4TVFFNWpnbklhNUduYWg4MTFKRFEydmlEamVDQ2ExcDdJZV9aOUplQ0VxbXA1NmFteURMTTJnbUFkOTJ4cXQwYW9tOUFxQjlWazBuYVlEeW1DMmEtUDJFMVM1bGUtR251a1drTDJ0Z3NZd1ZwZU9GNEhfMWVIRTJFR2c?oc=5",
-   "summary": "",
-   "image": "",
-   "site": "Android Police",
-   "published": "2026-12-16T03:03:00+00:00",
-   "lang": "en",
-   "official": false,
-   "brands": [
-    "Meta"
-   ],
-   "types": [],
-   "category": "tin-khac",
-   "id": "d1cc3290ec1db0df"
   },
   {
    "title": "Tin nóng công nghệ 16/12: Kính AI 12 triệu đồng dịch được 53 ngôn ngữ",
